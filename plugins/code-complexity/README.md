@@ -1,4 +1,4 @@
-# design-review
+# code-complexity
 
 <!-- description:start -->
 
@@ -14,7 +14,7 @@ Reviews a software design for complexity with the red flags and principles of Ou
 
 ```
 /plugin marketplace add Akurganow/pegboard
-/plugin install design-review@pegboard
+/plugin install code-complexity@pegboard
 ```
 
 CI installs it on Ubuntu, macOS and Windows.
@@ -23,7 +23,7 @@ CI installs it on Ubuntu, macOS and Windows.
 
 ```
 codex plugin marketplace add Akurganow/pegboard --ref main
-codex plugin add design-review@pegboard
+codex plugin add code-complexity@pegboard
 ```
 
 CI installs it on Ubuntu, macOS and Windows.
@@ -32,7 +32,7 @@ CI installs it on Ubuntu, macOS and Windows.
 
 ```
 omp plugin marketplace add Akurganow/pegboard
-omp plugin install design-review@pegboard
+omp plugin install code-complexity@pegboard
 ```
 
 CI installs it on Ubuntu, macOS and Windows.
@@ -40,12 +40,12 @@ CI installs it on Ubuntu, macOS and Windows.
 ### Hermes
 
 ```
-hermes plugins install Akurganow/pegboard/plugins/design-review --no-enable
+hermes plugins install Akurganow/pegboard/plugins/code-complexity --no-enable
 hermes plugins list
-hermes plugins enable design-review
+hermes plugins enable code-complexity
 ```
 
-Keep the `plugins/design-review` suffix: without it Hermes copies the whole repository, and its two-level scan finds no package.
+Keep the `plugins/code-complexity` suffix: without it Hermes copies the whole repository, and its two-level scan finds no package.
 
 CI installs it on Ubuntu and macOS.
 
@@ -55,21 +55,21 @@ Cursor's documentation names no command that installs from a repository. It name
 
 - Public marketplace: open **Customize**, find the plugin, select **Install**. A plugin appears there only after Cursor reviews a submitted repository, and this repository claims no listing.
 - Team marketplace, on Teams and Enterprise plans: in **Dashboard**, **Plugins & MCPs**, **Team Marketplaces**, select **Add Marketplace**, then **Import from Repo**, and paste `https://github.com/Akurganow/pegboard`. Developers then install from **Customize**.
-- Local: copy `bundles/design-review` to `~/.cursor/plugins/local/design-review`, then restart Cursor or run **Developer: Reload Window**.
+- Local: copy `bundles/code-complexity` to `~/.cursor/plugins/local/code-complexity`, then restart Cursor or run **Developer: Reload Window**.
 
 CI does not install it.
 
 ### OpenClaw
 
 ```
-openclaw plugins install design-review --marketplace Akurganow/pegboard
+openclaw plugins install code-complexity --marketplace Akurganow/pegboard
 ```
 
 OpenClaw reads this repository's `.claude-plugin/marketplace.json`. CI does not install it.
 
 ### Kiro
 
-No install command is given. Kiro's documentation says Powers follow the Agent Plugins specification, and `plugins/design-review/plugin.json` carries every field the documentation requires. The documentation does not say how Kiro finds several packages in one repository. CI does not install it.
+No install command is given. Kiro's documentation says Powers follow the Agent Plugins specification, and `plugins/code-complexity/plugin.json` carries every field the documentation requires. The documentation does not say how Kiro finds several packages in one repository. CI does not install it.
 
 <!-- install:end -->
 
@@ -100,7 +100,7 @@ change and what the change costs. At most three questions come at the end.
 | [`skills/red-flags/references/decisions.md`](skills/red-flags/references/decisions.md) | the criteria for together or apart, errors, design it twice, comments and names |
 | [`skills/red-flags/references/positions.md`](skills/red-flags/references/positions.md) | where the book takes a side, the other side, and the evidence on TDD and method length |
 | [`skills/red-flags/references/sources.md`](skills/red-flags/references/sources.md) | where each text was read, its kind and date, and what was not read |
-| `plugin.json` in `plugins/design-review/`; `.claude-plugin/`, `.codex-plugin/` and `.cursor-plugin/` manifests in `bundles/design-review/` | the Agent Plugins 1.0.0 manifest in the first build, one manifest per client in the second |
+| `plugin.json` in `plugins/code-complexity/`; `.claude-plugin/`, `.codex-plugin/` and `.cursor-plugin/` manifests in `bundles/code-complexity/` | the Agent Plugins 1.0.0 manifest in the first build, one manifest per client in the second |
 | [`LICENSE`](LICENSE) | the MIT license |
 
 The package has no script, hook, rule file or network access.

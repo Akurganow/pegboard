@@ -36,8 +36,8 @@ do" and "nothing reaches it". An objection with no symptom is withdrawn.
 - **Repetition:** a nontrivial piece is modelled in several places. Repeating a
   trivial line is not this symptom.
 
-The `design-review` package states the first four with chapter references, in
-`plugins/design-review/skills/red-flags/references/red-flags.md`.
+The `code-complexity` package states the first four with chapter references, in
+`plugins/code-complexity/skills/red-flags/references/red-flags.md`.
 
 ## Rules of judgement
 

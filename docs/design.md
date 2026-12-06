@@ -121,8 +121,8 @@ The directories under `src/*/skills/` hold the names in use:
 
 | Package | Skills |
 | :-- | :-- |
+| code-complexity | `red-flags` |
 | cognitive-load | `extraneous` |
-| design-review | `red-flags` |
 | distilled-research | `triangulate`, `vet-sources` |
 | prose-discipline | `house-style` |
 | toc-thinking | `root-cause` |

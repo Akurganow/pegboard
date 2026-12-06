@@ -15,7 +15,7 @@ holds its sources, and `scripts/compose-banner.py` writes the banner from them.
 | Part | Package |
 | :-- | :-- |
 | `wrench` | `triz-thinking` |
-| `compass` | `design-review` |
+| `compass` | `code-complexity` |
 | `book` | `prose-discipline` |
 | `backpack` | `cognitive-load` |
 | `bottle` | `toc-thinking` |

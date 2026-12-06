@@ -49,8 +49,8 @@ contract_version: 4
 - .cursor-plugin/marketplace.json
 - bundles
 - plugins
+- src/code-complexity/CHANGELOG.md
 - src/cognitive-load/CHANGELOG.md
-- src/design-review/CHANGELOG.md
 - src/distilled-research/CHANGELOG.md
 - src/prose-discipline/CHANGELOG.md
 - src/toc-thinking/CHANGELOG.md
