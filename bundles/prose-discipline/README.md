@@ -220,7 +220,7 @@ Three rules have no published source: the severity words, the quoted cuts and th
 - It governs how text is written and checks no fact.
 - It governs replies and progress updates as well as artifacts.
 - It is not a code linter. Behaviour-level checks belong to a linter. For
-  the design of the code itself, use `design-review` or `cognitive-load`.
+  the design of the code itself, use `code-complexity` or `cognitive-load`.
 - It never blocks a reply and has no checker script: enforcement is model
   judgement over rule texts a person can read and argue with.
 
