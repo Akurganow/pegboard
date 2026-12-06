@@ -61,7 +61,7 @@ their interactions."
 
 In this skill's terms, a deep module keeps the task's elements behind its
 interface, and a shallow one hands them to every caller as extraneous elements.
-The `design-review` package of this marketplace, when installed, judges depth
+The `code-complexity` package of this marketplace, when installed, judges depth
 for each module. This skill counts what the reader must hold.
 
 ## Responsible for one thing
@@ -112,7 +112,7 @@ Hexagonal and onion layering, in the essay's experience: "Abstraction is
 supposed to hide complexity, here it just adds indirection." Its rule: "Do not
 add layers of abstractions for the sake of an architecture. Add them whenever
 you need an extension point that is justified for practical reasons." The
-`design-review` package's Pass-Through Method flag is the same finding from the
+`code-complexity` package's Pass-Through Method flag is the same finding from the
 design side.
 
 ## Domain-driven design
