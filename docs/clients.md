@@ -61,7 +61,8 @@ The reasons built on these facts are in [About this repository's design](design.
 - With `--strict`, a manifest that carries `category` fails with `Field 'category' belongs in the marketplace entry (marketplace.json), not plugin.json`.
   A catalogue entry that carries Codex's `policy` or `interface` warns as an unknown field.
 - A top-level `renames` map in the catalogue maps a former plugin name to its current name, or to `null` for a removed plugin.
-  Claude Code then loads an install of the former name under the current one and rewrites the key in `enabledPlugins` and `pluginConfigs`.
+  Claude Code then loads an install of the former name under the current one and rewrites the key in `enabledPlugins` and `pluginConfigs` in the user, project and local settings.
+  It cannot rewrite managed settings, so there its notice recurs until an administrator updates `enabledPlugins`.
   The map is append-only, and `claude plugin validate` rejects a chain that ends neither in `null` nor in a listed plugin.
 - `.codex-plugin/` and `.cursor-plugin/` folders beside `.claude-plugin/` raised no warning.
 - `icon` is the path to an image file inside the plugin, such as `./logo.png`: "Icon for the plugin's listing in Anthropic's directory. Claude Code doesn't read it".
