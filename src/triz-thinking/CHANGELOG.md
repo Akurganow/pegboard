@@ -3,6 +3,16 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## triz-thinking--v0.4.1 - 2026-12-06
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+#### Documentation
+- (**triz-thinking**) remove a read date from the README and one reference (135fae6)
+- remove sources from the install template (6f81165)
+
+- - -
+
+
 ## triz-thinking--v0.4.0 - 2026-11-11
 #### Features
 - (**triz-thinking**) answer in one reply (3eafd0c)

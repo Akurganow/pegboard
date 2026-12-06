@@ -3,6 +3,19 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.2 - 2026-12-06
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+#### Documentation
+- (**prose-discipline**) name code-complexity in the scope list (abefa07)
+- (**prose-discipline**) drop an inference the evals do not support (60931c5)
+- (**prose-discipline**) say when the evals showed the drift (9b5f934)
+- (**prose-discipline**) remove sources from the README and one reference (7bcbb80)
+- remove sources from the install template (6f81165)
+
+- - -
+
+
 ## prose-discipline--v2.3.1 - 2026-11-13
 #### Bug Fixes
 - (**prose-discipline**) resolve merge conflict (6b64802)

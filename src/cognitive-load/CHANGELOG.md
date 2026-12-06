@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## cognitive-load--v0.4.1 - 2026-12-06
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+#### Documentation
+- (**cognitive-load**) point the hand-overs at code-complexity (1ddae95)
+- (**cognitive-load**) remove inline source notes from two references (6c02a35)
+- remove sources from the install template (6f81165)
+
+- - -
+
+
 ## cognitive-load--v0.4.0 - 2026-11-11
 #### Features
 - (**cognitive-load**) read the code before asking (95887dd)

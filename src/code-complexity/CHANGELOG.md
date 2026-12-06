@@ -3,6 +3,15 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## code-complexity--v0.5.0 - 2026-12-06
+#### Features
+- BREAKING: (**code-complexity**) rename the design-review package to code-complexity (d474c6b)
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+
+- - -
+
+
 ## design-review--v0.4.0 - 2026-11-11
 #### Features
 - (**design-review**) read the code before asking (2e56506)

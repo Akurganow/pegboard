@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.1 - 2026-12-06
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+#### Documentation
+- (**distilled-research**) state the fetch limit as the documentation does (c371a36)
+- (**distilled-research**) state the fetch limit without its source (324d65b)
+- remove sources from the install template (6f81165)
+
+- - -
+
+
 ## distilled-research--v0.3.0 - 2026-11-11
 #### Features
 - (**distilled-research**) choose records by method, not from a list (69773dd)

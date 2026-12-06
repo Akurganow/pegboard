@@ -3,6 +3,16 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## toc-thinking--v0.4.1 - 2026-12-06
+#### Bug Fixes
+- ship no image in the bundles (912b6c7)
+#### Documentation
+- (**toc-thinking**) remove read dates from two references (46561bd)
+- remove sources from the install template (6f81165)
+
+- - -
+
+
 ## toc-thinking--v0.4.0 - 2026-11-11
 #### Features
 - (**toc-thinking**) check each link by its effect (7dfed87)
