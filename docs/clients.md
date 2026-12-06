@@ -385,7 +385,10 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - The portal's Validate wants a square PNG or JPEG, 512 to 2048 px a side and under 2 MB, at `.claude-plugin/icon.png` or named by `icon`, and accepts no SVG or WebP.
   The file "may become the listing icon only once: the first time the plugin is saved or submitted in the developer portal".
 - With `icon` set in `.claude-plugin/plugin.json`, Validate warns "Field from another tool's manifest": "The plugin directory reads 'icon' for the listing; Claude Code itself ignores it at load time."
-  So the bundles keep the file at `.claude-plugin/icon.png` and set no `icon`.
+- The directory refuses a version that carries an image or a font while the plugin has no live version.
+  Its finding "Images or fonts that can't be checked" advises: "Remove the images and fonts the plugin doesn't need, or keep them as they are in the live version."
+  The submission's Listing page takes an uploaded icon instead (Icon → Replace).
+  So the bundles ship no image, and `claude plugin validate --profile directory` reports `ICON_MISSING` for each.
 - The plugin folder "can be the repository root or a subfolder".
 - A repository with several plugins is submitted one plugin folder at a time.
   With a plugin path set, "the directory reads and scans only that folder".

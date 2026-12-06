@@ -377,10 +377,13 @@ jobs:
       # before it accepts a submission. The plain command runs fewer. The profile exits 1
       # on a finding that blocks a submission, and on a check it cannot make, such
       # as a hooks file that is not valid JSON. This step fails on either,
-      # and on any other finding, so a bundle without its icon fails with ICON_MISSING.
-      # The directory also runs a safety scan and a policy review that this command
-      # does not, and its Validate blocks files this step passes (docs/clients.md,
-      # "Anthropic plugin directory"). So a passing step does not clear a submission.
+      # and on any other finding but ICON_MISSING, a warning the profile exits 0
+      # on. The bundles raise it by design: they ship no image, because the
+      # directory refuses one for a plugin with no live version, and the listing
+      # icon is uploaded in the portal. The directory also runs a safety scan and a
+      # policy review that this command does not, and its Validate blocks files
+      # this step passes (docs/clients.md, "Anthropic plugin directory"). So a
+      # passing step does not clear a submission.
       - name: claude plugin validate --profile directory, per bundle
         run: |
           status=0
@@ -390,7 +393,7 @@ jobs:
             rc=0
             out=$(claude plugin validate --profile directory --json "$name") || rc=$?
             printf '%s\n' "$out"
-            blocking=$(jq -r '.directory.findings[]? | "\(.code) \(.file): \(.message)"' <<<"$out")
+            blocking=$(jq -r '.directory.findings[]? | select(.code != "ICON_MISSING") | "\(.code) \(.file): \(.message)"' <<<"$out")
             if [ -n "$blocking" ] || [ "$rc" -ne 0 ]; then
               printf '%s\n' "$blocking"
               echo "::error::$name fails the plugin directory check (exit $rc)."

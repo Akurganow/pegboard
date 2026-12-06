@@ -11,9 +11,5 @@
     "root-cause",
     "goldratt"
   ],
-  "interface": {
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png"
-  },
   "skills": "./skills/"
 }
