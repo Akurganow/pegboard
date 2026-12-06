@@ -231,6 +231,10 @@ package into each client that
 12. Run `bash tools/regenerate.sh`, then the checks above, and commit the builds with the source.
 13. After the merge, a maintainer pushes the seed tag `<name>--v<version>` at the merge commit.
 
+A renamed package needs a seed tag too, carrying the version the package held
+under its old name. The maintainer pushes it on the last commit before the
+rename's pull request, so the release counts the rename's breaking commit.
+
 In a package README, link a file outside the package by its full GitHub URL,
 and a file inside it by a relative path. A package installs alone, and the
 Hermes catalogue renders its README at the pinned commit.
