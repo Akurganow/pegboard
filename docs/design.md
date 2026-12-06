@@ -86,26 +86,15 @@ The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
 So the [README](../README.md#install) gives each client its own install command.
 
-## Icons are rendered from SVG
+## The listing icon is uploaded, not shipped
 
-Each bundle ships one listing icon, `.claude-plugin/icon.png`.
-The Anthropic directory finds it there without a manifest field, and it reports the `icon` field as a field from another tool's manifest ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
-Codex reads it through `interface.composerIcon` and `interface.logo`, and Cursor through `logo` ([Codex](clients.md#codex), [Cursor](clients.md#cursor)).
-The directory accepts a PNG or a JPEG and no SVG ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)), so the shipped file is the one binary in the tree.
-Its source is `src/<name>/icon.svg`, which a diff can show, and the builder renders it on every run like every other build file.
-The Agent Plugins build carries no icon, because the 1.0.0 manifest has no field for one.
-
-The builder accepts one resvg version, the one it pins, and refuses any other.
-Another version renders other PNG bytes, and a commit that carries them releases every package, because cocogitto counts a package's builds.
-CI installs that version from its release archive, checked by a SHA-256 digest committed in the workflow.
-CI still leaves `bundles/*/.claude-plugin/icon.png` out of both tree comparisons.
-Whether one resvg version writes the same bytes on every system is unknown, and a comparison would fail on a difference nobody made.
-The directory profile in CI fails a bundle whose icon is missing.
+No build ships an image, because the Anthropic directory refuses a version that carries one while the plugin has no live version ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
+Codex and Cursor therefore show no icon.
+The source is `src/<name>/icon.svg`, rendered to a 1024 by 1024 px PNG and uploaded on the submission's Listing page.
 
 The icons follow the plugin list of claude.ai, where every plugin is drawn as one glyph of the app's own icon font in a dark tile.
 The tile colour, the line colour and the stroke width are taken from that page, and each icon draws its own object in that frame.
 A hand-drawn PNG as the source would make every change invisible in a diff and need an image editor.
-A renderer that runs only by hand would leave the builder unable to write the whole bundle.
 
 ## Skill names carry no plugin prefix
 
@@ -121,8 +110,8 @@ The directories under `src/*/skills/` hold the names in use:
 
 | Package | Skills |
 | :-- | :-- |
+| code-complexity | `red-flags` |
 | cognitive-load | `extraneous` |
-| design-review | `red-flags` |
 | distilled-research | `triangulate`, `vet-sources` |
 | prose-discipline | `house-style` |
 | toc-thinking | `root-cause` |
@@ -385,9 +374,9 @@ The guide's ten of each kind would cost more on every release, and positive sess
 A release runs only the sessions its changes can affect.
 `run` copies a session from the latest complete run of the same skill, client and repeat when the session's inputs are equal and it did not fail.
 The inputs of a session without the package are the client command, which holds the prompt, the model and the flags.
-A session with the package adds the package tree the client installs, less the manifests' `version`, the listing icon, README and LICENSE.
+A session with the package adds the package tree the client installs, less the manifests' `version`, README and LICENSE.
 The tree covers the whole package, because a skill reads its siblings' files: `triangulate` reads `../vet-sources/SKILL.md`, and Codex counts that read as a load of `vet-sources`.
-So a release that changed only a README or an icon runs no session, and a skill edit reruns the sessions with the package of every skill in its package.
+So a release that changed only a README runs no session, and a skill edit reruns the sessions with the package of every skill in its package.
 The sessions without the package rerun when their prompt or the client command changes, or when the last run's session failed.
 When the fresh sessions ran on another model than the copied ones, the copied ones run again, so a record holds one model.
 Jev's scores of a copied answer stay while the rubric and the Jev model are the same, and otherwise Jev grades the answer again.

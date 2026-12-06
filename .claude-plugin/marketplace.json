@@ -5,19 +5,22 @@
     "url": "https://github.com/Akurganow"
   },
   "description": "Agent plugins for writing engineering prose, grading claims across vetted sources, and reasoning about software design, root causes and trade-offs.",
+  "renames": {
+    "design-review": "code-complexity"
+  },
   "plugins": [
+    {
+      "name": "code-complexity",
+      "source": "./bundles/code-complexity",
+      "description": "Reviews a software design for complexity with the red flags and principles of Ousterhout's A Philosophy of Software Design, each finding cited by chapter.",
+      "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/code-complexity",
+      "category": "Developer Tools"
+    },
     {
       "name": "cognitive-load",
       "source": "./bundles/cognitive-load",
       "description": "Separates the cognitive load a task needs from the load a code base's structure adds, and names the change that removes the second.",
       "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/cognitive-load",
-      "category": "Developer Tools"
-    },
-    {
-      "name": "design-review",
-      "source": "./bundles/design-review",
-      "description": "Reviews a software design for complexity with the red flags and principles of Ousterhout's A Philosophy of Software Design, each finding cited by chapter.",
-      "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/design-review",
       "category": "Developer Tools"
     },
     {

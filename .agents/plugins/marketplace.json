@@ -2,10 +2,10 @@
   "name": "pegboard",
   "plugins": [
     {
-      "name": "cognitive-load",
+      "name": "code-complexity",
       "source": {
         "source": "local",
-        "path": "./bundles/cognitive-load"
+        "path": "./bundles/code-complexity"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -14,10 +14,10 @@
       "category": "Developer Tools"
     },
     {
-      "name": "design-review",
+      "name": "cognitive-load",
       "source": {
         "source": "local",
-        "path": "./bundles/design-review"
+        "path": "./bundles/cognitive-load"
       },
       "policy": {
         "installation": "AVAILABLE",

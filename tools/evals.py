@@ -454,7 +454,7 @@ def grade(request_text: str, answer: str, questions: dict, send=jev_request) -> 
 
 
 # The tree a client installs, by path and content, less what changes on every
-# release or no session reads: the manifests' `version`, the listing icon in a
+# release or no session reads: the manifests' `version`, any other file in a
 # manifest folder, README.md and LICENSE. The rest of a manifest stays in: the
 # Codex manifest names the hooks file, and whether a client shows the
 # description to the model was not checked.

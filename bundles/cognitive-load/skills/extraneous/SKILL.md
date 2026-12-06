@@ -190,7 +190,7 @@ the rest of the code base, when it limits the conclusion.
 Hand over when the situation is present, and only to a skill that is installed:
 
 - A module whose interface is as wide as what it hides, or one change that must
-  touch many places: `red-flags` of this marketplace's `design-review` package.
+  touch many places: `red-flags` of this marketplace's `code-complexity` package.
 - A trade-off between load and a measured quality such as performance:
   `contradiction` of `triz-thinking`, which hands a hard case to `ariz`.
 - Many complaints with one unclear cause, or a decided change that needs

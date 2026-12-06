@@ -113,7 +113,7 @@ Artem Zakirullin's essay "Cognitive load is what matters", under CC BY 4.0.
   the code, not a measurement of a human reader.
 - An interface as wide as what it hides, or one change that touches many places,
   belongs to the `red-flags` skill of
-  [`design-review`](https://github.com/Akurganow/pegboard/tree/main/plugins/design-review).
+  [`code-complexity`](https://github.com/Akurganow/pegboard/tree/main/plugins/code-complexity).
   A trade-off between two measured qualities belongs to `contradiction` in
   [`triz-thinking`](https://github.com/Akurganow/pegboard/tree/main/plugins/triz-thinking).
   Many complaints with one unclear cause belong to `root-cause` in

@@ -16,6 +16,5 @@
     "code-review",
     "conventional-comments",
     "commit-messages"
-  ],
-  "logo": ".claude-plugin/icon.png"
+  ]
 }

@@ -86,9 +86,10 @@ jobs:
       - name: Install jq
         run: command -v jq >/dev/null || { sudo apt-get update && sudo apt-get install -y jq; }
 
-      # The builder renders every icon with resvg and accepts only the version it
-      # names (RESVG_VERSION in tools/build.sh). This is that version's sha256-pinned
-      # Linux release archive, which holds the one binary.
+      # A pull request can hold commits whose builder still renders an icon with
+      # resvg and accepts only the version it names (RESVG_VERSION in that
+      # commit's tools/build.sh). This is that version's sha256-pinned Linux
+      # release archive, which holds the one binary.
       - name: Install resvg
         env:
           RESVG_URL: https://github.com/linebender/resvg/releases/download/v0.48.1/resvg-linux-x86_64.tar.gz
@@ -105,7 +106,8 @@ jobs:
       # A commit that changes src/ or a shared file must carry the builds
       # tools/build.sh writes from it. Without this, its builds land in a later
       # commit, and the release counts that commit's builds, so the earlier
-      # commit releases nothing. Rendered icons are left out, as in the check job.
+      # commit releases nothing. An icon such a commit renders is left out,
+      # because resvg may write other bytes on another system.
       - name: Build each commit that changes src/ or a shared file
         env:
           RANGE: ${{ github.event.pull_request.base.sha }}..${{ github.sha }}

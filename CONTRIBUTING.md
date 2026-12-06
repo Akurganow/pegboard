@@ -50,7 +50,7 @@ so that every manifest carries the new version.
 ```
 src/<name>/                       the hand-written source; no client reads it
   source.json                     name, version, description and the other metadata
-  icon.svg                        the listing icon, which the builder renders to a PNG
+  icon.svg                        the listing icon's source, uploaded in the directory portal
   README.md                       what the plugin does and how to use it
   CHANGELOG.md                    written by the release
   skills/<skill>/SKILL.md         a skill, Agent Skills format
@@ -116,17 +116,13 @@ nothing to release.
 
 The script needs `jq`, Node.js with `npm`, and `shasum` or `sha256sum`. It
 installs doctoc from `tools/package-lock.json` when `tools/node_modules` does
-not match it. That install needs the npm registry. The builder needs `jq`,
-resvg and POSIX tools, so `bash tools/build.sh` runs alone when no README
-region changes. It accepts only the resvg version it pins, `RESVG_VERSION`
-in `tools/build.sh`, because another version renders other PNG bytes, and a
-commit that carries them releases every package. Install that version from
-resvg's [release page](https://github.com/linebender/resvg/releases), or
-build it with `cargo install resvg --version <version> --locked`.
+not match it. That install needs the npm registry. The builder needs `jq` and
+POSIX tools, so `bash tools/build.sh` runs alone when no README region changes.
 
-Each package's listing icon is `src/<name>/icon.svg`. Change the SVG and run
-the builder, which renders `bundles/<name>/.claude-plugin/icon.png` at 1024 by 1024 px.
-CI does not compare that PNG with a fresh render, so commit it with the SVG.
+Each package's listing icon is `src/<name>/icon.svg`, and no build ships it.
+To change the listing icon, render the SVG with
+`resvg -w 1024 -h 1024 src/<name>/icon.svg icon.png` and upload `icon.png` on
+the submission's Listing page (Icon → Replace).
 The icons follow the plugin list of claude.ai: one everyday object, outline
 only, a `#969696` line of width 1.56 on a 24-unit grid with 2 units of padding,
 scaled into the centre 26 units of a 48-unit `#0b0b0b` tile with radius 8.
@@ -213,9 +209,10 @@ profile runs some of the checks the Anthropic plugin directory applies before
 it accepts a submission, and an older Claude Code has no `--profile` option. The
 directory's own Validate blocks files that the profile passes
 ([Anthropic plugin directory](docs/clients.md#anthropic-plugin-directory)). CI fails on any
-finding of that profile, so a bundle without its icon fails with
-`ICON_MISSING`. CI also runs the Agent Skills and Hermes validators on
-`plugins/<name>`. It installs every package into each client that
+finding of that profile except `ICON_MISSING`, which the bundles raise by design:
+they ship no image, and the listing icon is uploaded in the portal. CI also runs
+the Agent Skills and Hermes validators on `plugins/<name>`. It installs every
+package into each client that
 [`integration.yml`](.github/workflows/integration.yml) lists.
 
 ## Propose a new package
@@ -233,6 +230,10 @@ finding of that profile, so a bundle without its icon fails with
 11. For each skill, write `evals/<name>/<skill>/cases.yaml` and `rubric.yaml` by [these rules](#write-a-skills-evals-cases).
 12. Run `bash tools/regenerate.sh`, then the checks above, and commit the builds with the source.
 13. After the merge, a maintainer pushes the seed tag `<name>--v<version>` at the merge commit.
+
+A renamed package needs a seed tag too, carrying the version the package held
+under its old name. The maintainer pushes it on the last commit before the
+rename's pull request, so the release counts the rename's breaking commit.
 
 In a package README, link a file outside the package by its full GitHub URL,
 and a file inside it by a relative path. A package installs alone, and the

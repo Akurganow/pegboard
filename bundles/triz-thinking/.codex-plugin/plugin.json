@@ -12,9 +12,5 @@
     "trade-offs",
     "problem-solving"
   ],
-  "interface": {
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png"
-  },
   "skills": "./skills/"
 }

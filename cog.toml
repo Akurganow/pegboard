@@ -38,8 +38,8 @@ package_template = "tools/templates/changelog.tera"
 
 # Each package writes its own CHANGELOG.md in its directory, src/<name>/ (the default).
 [monorepo.packages]
+code-complexity = { path = "src/code-complexity", include = ["bundles/code-complexity/**", "plugins/code-complexity/**"] }
 cognitive-load = { path = "src/cognitive-load", include = ["bundles/cognitive-load/**", "plugins/cognitive-load/**"] }
-design-review = { path = "src/design-review", include = ["bundles/design-review/**", "plugins/design-review/**"] }
 distilled-research = { path = "src/distilled-research", include = ["bundles/distilled-research/**", "plugins/distilled-research/**"] }
 prose-discipline = { path = "src/prose-discipline", include = ["bundles/prose-discipline/**", "plugins/prose-discipline/**"] }
 toc-thinking = { path = "src/toc-thinking", include = ["bundles/toc-thinking/**", "plugins/toc-thinking/**"] }

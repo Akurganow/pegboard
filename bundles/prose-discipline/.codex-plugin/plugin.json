@@ -11,10 +11,6 @@
     "conventional-comments",
     "commit-messages"
   ],
-  "interface": {
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png"
-  },
   "skills": "./skills/",
   "hooks": "./hooks/codex.json"
 }
