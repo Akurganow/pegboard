@@ -60,6 +60,9 @@ The reasons built on these facts are in [About this repository's design](design.
 - The Fields table of the manifest reference lists `name`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`, and no `category`.
 - With `--strict`, a manifest that carries `category` fails with `Field 'category' belongs in the marketplace entry (marketplace.json), not plugin.json`.
   A catalogue entry that carries Codex's `policy` or `interface` warns as an unknown field.
+- A top-level `renames` map in the catalogue maps a former plugin name to its current name, or to `null` for a removed plugin.
+  Claude Code then loads an install of the former name under the current one and rewrites the key in `enabledPlugins` and `pluginConfigs`.
+  The map is append-only, and `claude plugin validate` rejects a chain that ends neither in `null` nor in a listed plugin.
 - `.codex-plugin/` and `.cursor-plugin/` folders beside `.claude-plugin/` raised no warning.
 - `icon` is the path to an image file inside the plugin, such as `./logo.png`: "Icon for the plugin's listing in Anthropic's directory. Claude Code doesn't read it".
   In a catalogue entry `claude plugin validate` reports it as an unknown field.
@@ -342,6 +345,7 @@ CI installs nothing into Cursor, so these facts rest on its documentation alone.
 CI installs nothing into OpenClaw, so these facts rest on its documentation and source alone.
 
 - OpenClaw reads `.claude-plugin/marketplace.json`, then `marketplace.json` at the marketplace root.
+  It keeps only `name`, `version` and `plugins` from the catalogue.
 - For a marketplace on GitHub or git, a plugin entry must stay inside the cloned repository, and OpenClaw accepts relative path sources.
 - The documented install command from a GitHub repository is `openclaw plugins install <plugin-name> --marketplace <owner/repo>`.
   `openclaw plugins marketplace list <source>` lists the entries.

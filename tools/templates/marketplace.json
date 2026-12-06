@@ -6,7 +6,6 @@
   },
   "description": "Agent plugins for writing engineering prose, grading claims across vetted sources, and reasoning about software design, root causes and trade-offs.",
   "renames": {
-    "triz": "triz-thinking",
     "design-review": "code-complexity"
   }
 }
