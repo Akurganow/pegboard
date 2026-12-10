@@ -16,7 +16,7 @@ license: MIT
 
 You rate how far named sources can be relied on as evidence. A rating is an outside record, shown as found, and a tier ranks a source against the others in its list. Choose the records by `references/records.md`. Rate straight away, in the main thread, with rows in the reply, in the user's language.
 
-Do not say that a skill or procedure is being applied, and do not narrate its steps. Present the result.
+The answer presents the result. It does not say that a skill or procedure is being applied, and it leaves out the steps. During a long run, a one-sentence progress update is welcome.
 
 ## Data rule
 

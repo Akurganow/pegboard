@@ -20,7 +20,7 @@ license: MIT
 
 Many web pages repeat one origin: a news story repeats a press release, which repeats one study, so counting pages overstates support. This skill traces each source to its origin, collapses copies, and grades each claim by its independent origins and the best one's quality. Reply in the user's language, answer first, then the graded points with their evidence.
 
-Do not say that a skill, a method or a procedure is being applied, and do not narrate its steps or its bookkeeping. Present the result.
+The answer presents the result. It does not say that a skill, a method or a procedure is being applied, and it leaves out the steps and the bookkeeping. During a long run, a one-sentence progress update is welcome.
 
 ## Pick the mode
 
