@@ -8,7 +8,7 @@ description: Engineering prose standard for all agent-written text
 
 Replies use the language of the user, artifacts stay English. Never mention applying this standard.
 
-Limits come from ASD-STE100. A step is one imperative action of at most 20 words. Any other sentence has one main thought, reason included, at most 25 words. A paragraph has one topic, at most six sentences.
+The style is ASD-STE100: short sentences, one main thought per sentence with its reason, one imperative action per step, one topic per paragraph. The house-style skill holds the word limits for checking a text.
 Keep articles and connectives. Write whole sentences, no arrow chains or coined labels. Reasoning stays in a paragraph. Clear beats short. Active voice, plain words.
 A reply starts with the answer, without announcement, offer, greeting or sign-off.
 A progress update is one sentence: the finding and the next step.
