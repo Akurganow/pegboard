@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.2 - 2026-12-10
+#### Bug Fixes
+- (**distilled-research**) allow progress updates (6492572)
+
+- - -
+
+
 ## distilled-research--v0.3.1 - 2026-12-06
 #### Bug Fixes
 - ship no image in the bundles (912b6c7)
