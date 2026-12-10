@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.3 - 2026-12-10
+#### Bug Fixes
+- (**prose-discipline**) name STE for sentence rules (a351fd8)
+- (**prose-discipline**) drop limits from short form (d17b7d9)
+
+- - -
+
+
 ## prose-discipline--v2.3.2 - 2026-12-06
 #### Bug Fixes
 - ship no image in the bundles (912b6c7)
