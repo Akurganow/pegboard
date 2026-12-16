@@ -1,7 +1,7 @@
 # How each client loads a package
 
 This page says what each client reads from a package in this repository.
-Install commands and install-time notes are in the [README](../README.md#install).
+Install commands and install-time notes are in [Get a plugin](get-a-plugin.md).
 The reasons built on these facts are in [About this repository's design](design.md).
 
 ## Claude Code
@@ -403,4 +403,13 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - `claude plugin validate --profile directory` reports no finding for the same two files.
 - The checklist states neither Verified-only rule, and no page read says how an organization becomes Verified.
   The pages read were the checklist, Submit your plugin, Publish to the directory, Plugin structure and testing, Plugin feature support across platforms and Connector verification.
+- After a commit to `main`, the directory scans every submission of this repository again, with no button pressed.
+  Each scan is a new row in the submission's version list, and the plugin's version number stays when the commit did not change it.
+- The same files can pass one scan and be refused by the next.
+- The finding "Commands in the plugin's text" names files, each under a category, and names no matched word.
+  Its categories include install; download, web address, or link; and settings, credentials, hooks, or agents.
+  Its list of files is not known to be complete.
+- A web address does not stop a plugin that has no live version.
+  Once the plugin is live, a web address can stop an update that changes its text, unless it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+- `claude plugin validate --profile directory` does not report that finding.
 - The validator is not published.

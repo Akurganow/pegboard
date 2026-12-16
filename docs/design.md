@@ -12,7 +12,7 @@ Cursor loads rules and hooks from a plugin that has `.cursor-plugin/plugin.json`
 Codex shows the category `Other` unless the catalogue entry supplies one ([Codex](clients.md#codex)).
 Claude Code documents `category` on a catalogue entry and not in the manifest ([Claude Code](clients.md#claude-code)).
 So one package has three client manifests and four catalogues, and each repeats a description.
-Every package README repeats the install commands, and every build carries its own `LICENSE`.
+Every build carries its own `LICENSE`.
 A package installs alone, and Agent Plugins 1.0.0 §4.1 keeps every path it supplies inside its root.
 So each build carries its own copy, not a path to a root file.
 
@@ -84,7 +84,10 @@ A client that implements Agent Plugins 1.0.0 can load `plugins/<name>` directly.
 
 The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
-So the [README](../README.md#install) gives each client its own install command.
+So [Get a plugin](get-a-plugin.md) gives each client its own install command.
+A package README links to that page and holds no install command.
+The README of a package submitted to the Anthropic plugin directory also names no file and holds no code block.
+The directory scans only a submission's plugin folder, and its finding "Commands in the plugin's text" can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
 
 ## The listing icon is uploaded, not shipped
 
@@ -347,7 +350,7 @@ Three clients have no install check.
 The `cursor` job only reports the check as not run, and it cannot fail.
 Cursor's documentation names no command that installs a plugin from a catalogue, and the CLI's API-key route reads `CURSOR_API_KEY` ([Cursor](clients.md#cursor)).
 A step that could fail without that route would assert nothing about Cursor.
-No job installs OpenClaw or Kiro, so their rows in the README rest on documentation and source alone.
+No job installs OpenClaw or Kiro, so their sections in [Get a plugin](get-a-plugin.md) rest on documentation and source alone.
 Nothing in CI catches a change in either client that falsifies them.
 
 ## Behavioural evals run after each release
