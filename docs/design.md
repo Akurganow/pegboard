@@ -84,7 +84,7 @@ A client that implements Agent Plugins 1.0.0 can load `plugins/<name>` directly.
 
 The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
-So [Get a plugin](get-a-plugin.md) gives each client its own install command.
+So [Get a plugin](get-a-plugin.md) has a section for each client, with its install command where one is known.
 A package README links to that page and holds no install command.
 The README of a package submitted to the Anthropic plugin directory also names no file and holds no code block.
 The directory scans only a submission's plugin folder, and its finding "Commands in the plugin's text" can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
