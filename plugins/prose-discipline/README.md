@@ -163,4 +163,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Help
 
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) gives the steps for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
