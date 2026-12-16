@@ -120,7 +120,7 @@ jobs:
       - name: Install the client
         run: |
           case "$CLIENT" in
-            claude) npm install -g @anthropic-ai/claude-code@2.1.305 && claude --version ;;
+            claude) npm install -g @anthropic-ai/claude-code@2.1.341 && claude --version ;;
             codex)  npm install -g @openai/codex@0.155.1 && codex --version ;;
             omp)    bun install -g @oh-my-pi/pi-coding-agent@18.2.8 && omp --version ;;
             hermes)
@@ -355,7 +355,7 @@ jobs:
       # `claude plugin validate` has that option.
       - name: Install Claude Code
         run: |
-          npm install -g @anthropic-ai/claude-code@2.1.305
+          npm install -g @anthropic-ai/claude-code@2.1.341
           claude --version
 
       # --strict treats the warnings as errors, so an unrecognised field or a

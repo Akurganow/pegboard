@@ -6,73 +6,6 @@ An engineering prose standard for agent-written text: short active sentences, pl
 
 <!-- description:end -->
 
-## Install
-
-<!-- install:start -->
-
-### Claude Code
-
-```
-/plugin marketplace add Akurganow/pegboard
-/plugin install prose-discipline@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Codex
-
-```
-codex plugin marketplace add Akurganow/pegboard --ref main
-codex plugin add prose-discipline@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Oh-My-Pi
-
-```
-omp plugin marketplace add Akurganow/pegboard
-omp plugin install prose-discipline@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Hermes
-
-```
-hermes plugins install Akurganow/pegboard/plugins/prose-discipline --no-enable
-hermes plugins list
-hermes plugins enable prose-discipline
-```
-
-Keep the `plugins/prose-discipline` suffix: without it Hermes copies the whole repository, and its two-level scan finds no package.
-
-CI installs it on Ubuntu and macOS.
-
-### Cursor
-
-Cursor's documentation names no command that installs from a repository. It names three routes:
-
-- Public marketplace: open **Customize**, find the plugin, select **Install**. A plugin appears there only after Cursor reviews a submitted repository, and this repository claims no listing.
-- Team marketplace, on Teams and Enterprise plans: in **Dashboard**, **Plugins & MCPs**, **Team Marketplaces**, select **Add Marketplace**, then **Import from Repo**, and paste `https://github.com/Akurganow/pegboard`. Developers then install from **Customize**.
-- Local: copy `bundles/prose-discipline` to `~/.cursor/plugins/local/prose-discipline`, then restart Cursor or run **Developer: Reload Window**.
-
-CI does not install it.
-
-### OpenClaw
-
-```
-openclaw plugins install prose-discipline --marketplace Akurganow/pegboard
-```
-
-OpenClaw reads this repository's `.claude-plugin/marketplace.json`. CI does not install it.
-
-### Kiro
-
-No install command is given. Kiro's documentation says Powers follow the Agent Plugins specification, and `plugins/prose-discipline/plugin.json` carries every field the documentation requires. The documentation does not say how Kiro finds several packages in one repository. CI does not install it.
-
-<!-- install:end -->
-
 ## Usage
 
 The standard needs no prompt once the client loads it by the route in the table below.
@@ -230,4 +163,4 @@ MIT. See [LICENSE](LICENSE).
 
 ## Help
 
-See [SUPPORT.md](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md). The [pegboard marketplace](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.

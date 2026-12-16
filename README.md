@@ -8,14 +8,14 @@ A toolkit of engineering methods for coding agents, such as design review and ro
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 A plugin here is a package of skills in the [Agent Skills](https://agentskills.io/specification) format that you install into an agent.
-[Install](#install) covers seven clients: Claude Code, Codex, Oh-My-Pi, Hermes, Cursor, OpenClaw and Kiro.
+[Get a plugin](docs/get-a-plugin.md) covers seven clients: Claude Code, Codex, Oh-My-Pi, Hermes, Cursor, OpenClaw and Kiro.
 [docs/design.md](docs/design.md) explains the two builds that serve them.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
 - [Plugins](#plugins)
-- [Install](#install)
+- [Get a plugin](#get-a-plugin)
 - [Trust](#trust)
 - [Documentation](#documentation)
 - [Contributing and support](#contributing-and-support)
@@ -40,85 +40,9 @@ Each name links to the plugin's README.
 
 <!-- plugins:end -->
 
-## Install
+## Get a plugin
 
-Read [Trust](#trust) before you install, and replace `<name>` in a command with a name from [Plugins](#plugins).
-
-| Client | Install | What it reads |
-| :-- | :-- | :-- |
-| Claude Code | [steps](#claude-code) | [notes](docs/clients.md#claude-code) |
-| Codex | [steps](#codex) | [notes](docs/clients.md#codex) |
-| Oh-My-Pi | [steps](#oh-my-pi) | [notes](docs/clients.md#oh-my-pi) |
-| Hermes | [steps](#hermes) | [notes](docs/clients.md#hermes) |
-| Cursor | [steps](#cursor) | [notes](docs/clients.md#cursor) |
-| OpenClaw | [steps](#openclaw) | [notes](docs/clients.md#openclaw) |
-| Kiro | [steps](#kiro) | [notes](docs/clients.md#kiro) |
-
-<!-- install:start -->
-
-### Claude Code
-
-```
-/plugin marketplace add Akurganow/pegboard
-/plugin install <name>@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Codex
-
-```
-codex plugin marketplace add Akurganow/pegboard --ref main
-codex plugin add <name>@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Oh-My-Pi
-
-```
-omp plugin marketplace add Akurganow/pegboard
-omp plugin install <name>@pegboard
-```
-
-CI installs it on Ubuntu, macOS and Windows.
-
-### Hermes
-
-```
-hermes plugins install Akurganow/pegboard/plugins/<name> --no-enable
-hermes plugins list
-hermes plugins enable <name>
-```
-
-Keep the `plugins/<name>` suffix: without it Hermes copies the whole repository, and its two-level scan finds no package.
-
-CI installs it on Ubuntu and macOS.
-
-### Cursor
-
-Cursor's documentation names no command that installs from a repository. It names three routes:
-
-- Public marketplace: open **Customize**, find the plugin, select **Install**. A plugin appears there only after Cursor reviews a submitted repository, and this repository claims no listing.
-- Team marketplace, on Teams and Enterprise plans: in **Dashboard**, **Plugins & MCPs**, **Team Marketplaces**, select **Add Marketplace**, then **Import from Repo**, and paste `https://github.com/Akurganow/pegboard`. Developers then install from **Customize**.
-- Local: copy `bundles/<name>` to `~/.cursor/plugins/local/<name>`, then restart Cursor or run **Developer: Reload Window**.
-
-CI does not install it.
-
-### OpenClaw
-
-```
-openclaw plugins install <name> --marketplace Akurganow/pegboard
-```
-
-OpenClaw reads this repository's `.claude-plugin/marketplace.json`. CI does not install it.
-
-### Kiro
-
-No install command is given. Kiro's documentation says Powers follow the Agent Plugins specification, and `plugins/<name>/plugin.json` carries every field the documentation requires. The documentation does not say how Kiro finds several packages in one repository. CI does not install it.
-
-<!-- install:end -->
-
+Read [Trust](#trust) first, then follow [Get a plugin](docs/get-a-plugin.md) with a name from [Plugins](#plugins).
 [docs/clients.md](docs/clients.md) lists the facts that differ between clients.
 
 ## Trust
