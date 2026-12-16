@@ -32,7 +32,7 @@ Every quotation in `patterns.md` is from its `README.md` at that commit.
 On 2026-11-11 the head was
 <https://github.com/zakirullin/cognitive-load/tree/cb0ca8643e7d625de0705aae631f23f07dbd5a04>
 (2026-10-26). Its `README.md` differs by one line, a link to a French
-translation, and no quoted sentence changed. `README.agents.md` is identical.
+translation, and no quoted sentence changed. The summary file is identical.
 
 The essay's "roughly four such chunks" links to
 [issue 16](https://github.com/zakirullin/cognitive-load/issues/16). The author's
