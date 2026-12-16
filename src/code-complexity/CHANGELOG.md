@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## code-complexity--v0.5.1 - 2026-12-16
+#### Bug Fixes
+- (**code-complexity**) keep commands and file names out of the README (9a30e53)
+- say what the linked page holds for each client (15cb50f)
+
+- - -
+
+
 ## code-complexity--v0.5.0 - 2026-12-06
 #### Features
 - BREAKING: (**code-complexity**) rename the design-review package to code-complexity (d474c6b)

@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.3 - 2026-12-16
+#### Bug Fixes
+- (**distilled-research**) link the steps for each client instead of repeating them (aef9a1a)
+- say what the linked page holds for each client (15cb50f)
+
+- - -
+
+
 ## distilled-research--v0.3.2 - 2026-12-10
 #### Bug Fixes
 - (**distilled-research**) allow progress updates (6492572)

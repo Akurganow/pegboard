@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## toc-thinking--v0.4.2 - 2026-12-16
+#### Bug Fixes
+- (**toc-thinking**) keep commands and file names out of the README (6e46acb)
+- say what the linked page holds for each client (15cb50f)
+
+- - -
+
+
 ## toc-thinking--v0.4.1 - 2026-12-06
 #### Bug Fixes
 - ship no image in the bundles (912b6c7)

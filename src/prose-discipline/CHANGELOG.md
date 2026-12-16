@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.4 - 2026-12-16
+#### Bug Fixes
+- (**prose-discipline**) link the steps for each client instead of repeating them (b1dbe91)
+- say what the linked page holds for each client (15cb50f)
+
+- - -
+
+
 ## prose-discipline--v2.3.3 - 2026-12-10
 #### Bug Fixes
 - (**prose-discipline**) name STE for sentence rules (a351fd8)
