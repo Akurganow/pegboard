@@ -38,11 +38,6 @@ cd "$(dirname "$0")/.." || die "cannot enter the repository root above $0"
 WORK=$(mktemp -d) || die "mktemp -d failed; check the temporary directory is writable"
 trap 'rm -rf "$WORK"' EXIT
 
-# render_template TEMPLATE NAME: TEMPLATE with every `{{name}}` replaced.
-render_template() {
-  sed -e "s|{{name}}|$2|g" "$1"
-}
-
 # hermes_namespace NAME: the skill namespace a package placed by
 # `hermes plugins install` gets from the Hermes that integration.yml pins,
 # `agent-plugin-<slug>-<first 8 hex of sha256(NAME)>`.
@@ -95,24 +90,15 @@ jq -rn '
   die "jq cannot build the plugin table from src/*/source.json; the file it names above is not valid JSON"
 replace_region README.md plugins "$WORK/plugins.md"
 
-# 2. Per package: the description and install regions of its README.
+# 2. Per package: the description region of its README.
 for source in "${sources[@]}"; do
   dir=${source%/source.json}
-  name=$(jq -r .name "$source") || die "jq cannot read .name from $source; fix its JSON"
   jq -r .description "$source" >"$WORK/description.md" ||
     die "jq cannot read .description from $source; fix its JSON"
   replace_region "$dir/README.md" description "$WORK/description.md"
-  render_template tools/templates/install.md "$name" >"$WORK/install.md" ||
-    die "sed cannot render tools/templates/install.md for $name"
-  replace_region "$dir/README.md" install "$WORK/install.md"
 done
 
-# 3. The install region of the root README, for any package.
-render_template tools/templates/install.md '<name>' >"$WORK/install.md" ||
-  die "sed cannot render tools/templates/install.md for the root README"
-replace_region README.md install "$WORK/install.md"
-
-# 4. A table of contents at the top of every reference longer than 100 lines,
+# 3. A table of contents at the top of every reference longer than 100 lines,
 #    and of every reference that already has one. Then the root README's table
 #    of contents, two levels deep, once the README carries doctoc's markers.
 tocs=()
@@ -128,7 +114,7 @@ if grep -q '^<!-- START doctoc ' README.md; then
   run_doctoc --maxlevel 2 README.md
 fi
 
-# 5. prose-discipline: the full rules in the house-style skill, because Hermes
+# 4. prose-discipline: the full rules in the house-style skill, because Hermes
 #    loads nothing else from the package. Then the Hermes auto_load lines, in
 #    the README.
 rules=src/prose-discipline/rules/prose-discipline.md
@@ -143,5 +129,5 @@ printf '```yaml\nskills:\n  auto_load:\n    - %s:house-style\n```\n' "$namespace
   die "cannot write $WORK/auto-load.md"
 replace_region src/prose-discipline/README.md hermes-auto-load "$WORK/auto-load.md"
 
-# 6. The builds and the catalogues, from the files above.
+# 5. The builds and the catalogues, from the files above.
 bash tools/build.sh
