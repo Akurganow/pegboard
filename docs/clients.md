@@ -412,4 +412,7 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - A web address does not stop a plugin that has no live version.
   Once the plugin is live, a web address can stop an update that changes its text, unless it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
 - `claude plugin validate --profile directory` does not report that finding.
+- For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".
+  The advice is no finding, and the command exits 0.
+  The directory's finding can name, under the category install, a README that holds such a line.
 - The validator is not published.
