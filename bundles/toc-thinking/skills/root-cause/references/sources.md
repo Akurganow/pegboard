@@ -19,7 +19,7 @@ The works the references rest on, each with the part it supports and how much wa
   4, 5, 6 and 7 read. Chapter 2 supports the categories of legitimate reservation, chapter 4 the
   undesirable effects, root causes, core problems and loops, chapter 5 the assumptions under the
   arrows of a cloud, chapter 6 the scrutiny of a future reality tree and its negative branches, and
-  chapter 7 the transition tree. Supports every Dettmer quotation.
+  chapter 7 the original set of tools and the transition tree. Supports every Dettmer quotation.
 - **Andreas Zeller, "Introduction to Debugging", section "The Scientific Method", in *The
   Debugging Book*, CISPA Helmholtz Center for Information Security, 2024** (online text). Supports
   the hypothesis, prediction and experiment loop in `references/clr.md`.
@@ -33,9 +33,19 @@ The works the references rest on, each with the part it supports and how much wa
   Murphy, O'Reilly Media, 2016, ISBN 978-1-491-92912-4** (online text). Supports the plural "root
   cause(s)" in `references/tools.md`.
 
-## Not read
+- **Seonmin Kim, Victoria J. Mabin and John Davies, "The theory of constraints thinking processes:
+  retrospect and prospect", *International Journal of Operations & Production Management* 28(2),
+  2008, pp. 155-184** (abstract only). It calls the TOC body of knowledge "largely practice-led".
+  Supports the limit on the method's evidence.
+- **Sildenir Alves Ribeiro, Eber Assis Schmitz, Antônio Juarez S. M. de Alencar and Monica Ferreira
+  da Silva, "Research Opportunities on the Application of the Theory of Constraints to Software
+  Process Development", *Journal of Software* 12(4), 2017, pp. 227-239** (full text). It finds
+  software work on TOC that does "not present solidity in terms of either methodology or
+  application". Supports the same limit.
 
-Nothing in this skill is quoted from these.
+## From no source
 
-- Eliyahu M. Goldratt, *It's Not Luck*, North River Press, Great Barrington, 1994.
-- Eliyahu M. Goldratt and Jeff Cox, *The Goal*, second edition, North River Press, Great Barrington, 1992.
+No book by Goldratt was read: what the skill says of Goldratt comes through Dettmer and the TOCICO
+Dictionary. These parts are the skill's own and not TOC as published: the choice of the first tool in
+Step 1, the bridge in Step 3 from the core problem to D and D', the "Observed by:" line in Step 6, the
+running of each reservation as a check on the system, the delivery rules and the Mermaid drawing.

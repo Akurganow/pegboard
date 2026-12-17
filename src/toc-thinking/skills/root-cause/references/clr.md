@@ -110,7 +110,7 @@ Definition (Dettmer, chapter 2): "The effect is offered as a rationale for the e
 cause."
 
 Example. "The deploy failed because the team was careless." The carelessness is known only from "The
-deploy failed."
+deploy failed." Skipped checks in the log or a missing review would show it on its own.
 
 ## Running a check
 
@@ -127,8 +127,5 @@ A link is a hypothesis, and its predicted effect is the test. Three published st
   "is always invoked to substantiate a reservation for causality existence." In chapter 6, a negative
   branch of a Future Reality Tree is "a kind of predicted effect existence reservation".
 
-The skill's reading, not a published source: a present predicted effect raises confidence and does not
-prove the link, because a rival cause may predict the same effect.
-
-An account written after a failure selects the facts that fit it. Cook, *How Complex Systems Fail*,
-point 8, calls hindsight bias "the primary obstacle to accident investigation".
+TOCICO's entry says a present predicted effect "validates" the cause. The skill's reading is more
+cautious: a present effect raises confidence, because a rival cause may predict it too.

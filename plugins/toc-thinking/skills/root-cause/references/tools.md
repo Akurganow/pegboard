@@ -11,8 +11,7 @@
 # The tools, as published
 
 The structure of each diagram. TOCICO quotations are from the *TOCICO Dictionary*, second edition,
-and Dettmer quotations from *The Logical Thinking Process* (2007). A passage marked as the skill's
-reading is not a published source.
+and Dettmer quotations from *The Logical Thinking Process* (2007).
 
 ## Two logics
 
@@ -28,7 +27,8 @@ questioning the validity of the assumptions underlying the relationship".
 
 ## The set of tools
 
-Goldratt's original set was five trees for three questions (Dettmer, chapter 7). The skill's reading,
+Goldratt's original set was five tools, the four trees and the cloud, for three questions (Dettmer,
+chapter 7). The skill's reading,
 not a published source: it uses the original five and the negative branch reservation, and TOCICO's
 strategy and tactics tree is outside its procedure.
 
@@ -42,8 +42,6 @@ Two terms at the bottom of the tree, with UDE for undesirable effect:
   in an environment." If a root cause reaches "the majority of the UDEs including the most significant
   ones", it may be labeled the core problem. The 70% rule "is only a guideline", and Dettmer rejects it
   because the most serious UDEs may sit in the excluded 30% (chapter 4, "The '70 Percent' Criterion").
-
-Starting point: Dettmer, chapter 4, "Undesirable Effects": a CRT can start with as few as one UDE.
 
 Loops: Dettmer, chapter 4, "Negative Reinforcing Loops": "eliminating the critical root cause that
 produces a negative reinforcing loop is one of the most powerful changes for good that you can make."
@@ -72,10 +70,9 @@ The critique of single root causes:
   Engineering*: a postmortem records "the root cause(s)", and "all contributing root cause(s)" are to
   be understood.
 
-The skill's reading, not a published source: the tree joins co-causes with *and*, draws independent
-causes as separate arrows and reports separate root causes when branches do not meet. A root cause
-marks only where the builder stopped asking, and the checks test the links, not which facts entered
-the tree.
+The skill's reading, not a published source: branches that do not meet end in separate root causes, a
+root cause marks only where the builder stopped asking, and the checks test the links, not which facts
+entered the tree.
 
 ## Evaporating Cloud
 
@@ -96,8 +93,7 @@ effect) of a proposed problem solution or injection." "NBRs require a secondary 
 at the point where the tree branch starts turning negative".
 
 Dettmer, chapter 6, "Additional Cause": "There is one reservation that we can ignore in scrutinizing a
-Future Reality Tree: additional cause." The concern is whether the actions taken produce the effects,
-not whether something else might produce them.
+Future Reality Tree: additional cause."
 
 ## Prerequisite Tree
 
@@ -112,5 +108,4 @@ achieved before a main objective can be attained."
 TOCICO, *transition tree*: a sufficiency-based diagram that answers "how to cause the change?" with "a
 detailed, step-by-step set of actions". Dettmer, chapter 7, "The Five-Element Transition Tree": "The
 repeating structure of the original TT had only four elements" (existing reality, need, action,
-expected effect), and Goldratt added a fifth, the rationale for the action. The skill's reading, not a
-published source: it keeps the five-element tree.
+expected effect), and Goldratt added a fifth, the rationale for the action.

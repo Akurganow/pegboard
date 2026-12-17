@@ -49,7 +49,7 @@ The Thinking Processes answer three questions in order: what to change, to what,
 change (TOCICO Dictionary). Pick the entry point from what the user describes.
 
 - Many symptoms, unclear cause: Current Reality Tree (CRT).
-- Two requirements that block each other: Evaporating Cloud (EC).
+- Two sides that want opposite things: Evaporating Cloud (EC).
 - A known change that needs a plan: Prerequisite Tree (PRT).
 - A proposed change that needs checking: Future Reality Tree (FRT).
 
@@ -74,8 +74,8 @@ arrow and name what would be observed if it were false.
 2. Check it. When logs, metrics, code or history are at hand, run the check and report the result
    with its source. Otherwise name a check the user can run (a command, a query, a comparison) and
    say what each outcome means.
-3. Record the result as present, absent or not yet checked. An absent effect counts against the link:
-   rewrite or drop it. A present effect raises confidence without proof, because a rival cause may
+3. Record the result as present, absent or not yet checked. An absent effect refutes the link as
+   written: rewrite or drop it. A present effect raises confidence without proof, because a rival cause may
    predict the same effect.
 
 The eight Categories of Legitimate Reservation name the ways a link fails. Read `references/clr.md`
@@ -96,10 +96,13 @@ only count them.
 1. Collect the UDEs from the environment first (alerts, dashboards, logs, tickets, incident history),
    then add the user's. List them in the reply, one present-tense sentence each, with what is
    measured or seen, where, and its source: "Android login takes 8 seconds (user)." A label such as "reliability gap" is not a UDE.
+   Take a fact from the record of the time, not from an account written after the failure, which
+   selects the facts that fit it (Cook, *How Complex Systems Fail*, point 8).
 2. For each UDE, ask what condition produces it, reading the code and history that touch it. Write
    each link as a full sentence: *if* cause *then* effect, with the measured values, or mark it
-   assumed when nothing was measured. Join causes needed together with *and*. Draw causes that
-   suffice alone as separate arrows. Check the links. Show each predicted effect with its result.
+   assumed when nothing was measured. Join causes needed together with *and*: "order saves are not
+   idempotent" and "the client retries on timeout" together give "customers are charged twice". Draw
+   causes that suffice alone as separate arrows. Check the links. Show each predicted effect with its result.
 3. Mark a loop, an effect that feeds a cause below it. Removing the root cause behind a loop is among
    the most effective changes (Dettmer, chapter 4).
 4. Build down until each branch ends in a root cause, and note which ones someone within the user's
