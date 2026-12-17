@@ -397,7 +397,9 @@ def run_session(adapter, case: dict, kind: str, arm: str) -> dict:
     parsed = adapter.parse(load_events(proc.stdout))
     error = parsed.error
     if proc.returncode != 0:
-        error = f"exit {proc.returncode}: {proc.stderr[-500:]}"
+        # A client can exit non-zero with nothing on stderr and its reason on stdout.
+        reason = proc.stderr[-500:] or f"{parsed.error}: {(parsed.answer or proc.stdout)[-500:]}"
+        error = f"exit {proc.returncode}: {reason}"
     return {"case": case["id"], "kind": kind, "arm": arm, "fired": parsed.fired, "answer": parsed.answer,
             "cost_usd": parsed.cost_usd, "tokens": parsed.tokens, "model": parsed.model,
             "loaded": parsed.loaded, "tools": parsed.tools, "duration_s": duration, "error": error,
@@ -1326,6 +1328,16 @@ def _fixture_tree(specs: dict[str, list[str]]):
 
 
 def _selftest_core() -> None:
+    # A refused key makes Claude Code exit 1 with its reason in the result event
+    # on stdout and nothing on stderr. The session's error must keep that reason.
+    class Refused(Claude):
+        def command(self, prompt: str, arm: str) -> list[str]:
+            event = {"type": "result", "subtype": "error_during_execution", "is_error": True, "result": prompt}
+            return [sys.executable, "-c", f"import sys; print({json.dumps(event)!r}); sys.exit(1)"]
+
+    refused = run_session(Refused("p", "s"), {"id": "c", "prompt": "the key was refused"}, "positive", "with")
+    assert refused["error"].startswith("exit 1: ") and "the key was refused" in refused["error"], refused["error"]
+
     assert regressed("trigger_hit", [0.8, 0.9, 0.9], [0.5, 0.6, 0.7])
     assert not regressed("trigger_hit", [0.8, 0.9, 0.9], [0.7, 0.8, 0.9])
     assert regressed("false_fire", [0.0, 0.1, 0.1], [0.3, 0.4, 0.4])
