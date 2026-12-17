@@ -40,7 +40,7 @@ Pick the mode yourself.
 
 When the size is unclear, answer directly. If that shows the question is larger, finish it, say what it did not cover, and offer a survey in one sentence.
 
-When the user wants only named sources rated and no claim graded, pass the list of sources and the request to the `vet-sources` skill. When that skill is absent, rate them yourself by `references/briefs/vetter.md` and reply with the rows.
+When the user wants only named sources rated and no claim graded, pass the list of sources and the request to the `vet-sources` skill. When that skill is absent, rate at most 15 of them yourself by `references/briefs/vetter.md`, list the rest as not rated, and reply with the rows.
 
 ## Files
 

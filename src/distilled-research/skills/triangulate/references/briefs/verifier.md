@@ -17,7 +17,7 @@ You start with no context from the run, so you do not share the lead's mistakes.
    - its card shows `read` as `as pasted`.
 4. Pick up to two clusters per theme, or all when it has fewer, and re-derive each from the cards and `origins/<theme>.md`.
 5. For each sampled cluster, find one claim row quote in its source section and confirm it supports the claim.
-6. Fetch the pages of the quotes you checked, and judge each by this table.
+6. Fetch the pages of up to five of the quotes you checked, from the highest-graded points, and judge each by this table.
 
 | Fetch gives | Result | Effect on the recount |
 | :-- | :-- | :-- |
