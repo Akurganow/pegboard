@@ -1,168 +1,176 @@
 - Sources
   - The practitioner essay
   - The theory
-    - Which paper introduced what
   - The measures
   - The studies of programmers
-  - LLM agents as readers
+  - Language-model agents as readers of code
   - Not read
-  - What the skill adds on its own
 
 # Sources
 
-What each reference rests on, which copy was read, when, and what was not read.
-"Full" means the full text was read, "abstract" the abstract only,
-"documentation" and "source" a vendor's documentation or code. Papers were read
-on 2026-11-11 unless a date says otherwise. Quotations were matched against the
-copy named, and nothing is quoted from a text that was not opened.
+The works the references rest on. Each entry names the work, says how much of
+it was read, "full text" or "abstract only", and says what rests on it.
+Nothing is quoted from a work that was not read.
 
 ## The practitioner essay
 
-Artem Zakirullin, "Cognitive load is what matters", copyright (c) 2023, CC BY
-4.0, "a living document, last update: June 2026" by its status line. Read whole,
-with its agent-facing summary and license, on 2026-09-24 at
-<https://github.com/zakirullin/cognitive-load/tree/d2d60d2311c3854f16d87bf34f38c829667be2a4>.
-Every quotation in `patterns.md` is from its `README.md` at that commit.
-
-On 2026-11-11 the head was
-<https://github.com/zakirullin/cognitive-load/tree/cb0ca8643e7d625de0705aae631f23f07dbd5a04>
-(2026-10-26). Its `README.md` differs by one line, a link to a French
-translation, and no quoted sentence changed. The summary file is identical.
-
-The essay's "roughly four such chunks" links to
-[issue 16](https://github.com/zakirullin/cognitive-load/issues/16). The author's
-first comment (2023-05-30) cites Miller 1956 and Cowan 2001 and ends "So I chose
-four". The essay's own text cites neither.
+- Artem Zakirullin, "Cognitive load is what matters", an essay self-published
+  online, 2023, revised since, under CC BY 4.0. Full text. The catalogue of
+  extraneous load rests on it: its sections from "Complex conditionals" to
+  "Cognitive load in familiar projects", the figure of about forty minutes of
+  confusion in the last of them, the long-run questions of its section
+  "Examples", and its note on the informal sense of "cognitive load" in its
+  section "Cognitive load".
 
 ## The theory
 
-All papers. The copy column names where the text was read.
-
-| Paper | Read | Copy |
-| :-- | :-- | :-- |
-| Chandler and Sweller, "Cognitive Load Theory and the Format of Instruction", *Cognition and Instruction* 8(4), 1991, 293-332, [DOI](https://doi.org/10.1207/s1532690xci0804_2) | full | [University of Wollongong](https://ro.uow.edu.au/edupapers/128) |
-| Sweller, "Cognitive load theory, learning difficulty, and instructional design", *Learning and Instruction* 4(4), 1994, 295-312, [DOI](https://doi.org/10.1016/0959-4752(94)90003-5) | full | [OCR scan](https://mrbartonmaths.com/resourcesnew/8.%20Research/Explicit%20Instruction/CLT,%20learning%20difficulty%20and%20instructional%20design.pdf), third-party; quotations come from its clean lines |
-| Sweller, van Merriënboer and Paas, "Cognitive Architecture and Instructional Design", *Educational Psychology Review* 10(3), 1998, 251-296, [DOI](https://doi.org/10.1023/a:1022193728205) | full | [third-party copy](https://docdrop.org/static/drop-pdf/SwellerMerrienboerPaas1998-93QJw.pdf) |
-| Paas, Renkl and Sweller, "Cognitive Load Theory and Instructional Design: Recent Developments", *Educational Psychologist* 38(1), 2003, 1-4, [DOI](https://doi.org/10.1207/s15326985ep3801_1) | full | [course-page copy](https://www.uky.edu/~gmswan3/544/Cognitive_Load_%26_ID.pdf) |
-| Kalyuga, Ayres, Chandler and Sweller, "The Expertise Reversal Effect", *Educational Psychologist* 38(1), 2003, 23-31, [DOI](https://doi.org/10.1207/s15326985ep3801_4) | full | [repository copy](https://ndownloader.figshare.com/files/50479548) |
-| Sweller, "Element Interactivity and Intrinsic, Extraneous, and Germane Cognitive Load", *Educational Psychology Review* 22(2), 2010, 123-138, [DOI](https://doi.org/10.1007/s10648-010-9128-5) | abstract | [publisher](https://rd.springer.com/article/10.1007/s10648-010-9128-5); full text behind a paywall |
-| de Jong, "Cognitive load theory, educational research, and instructional design: some food for thought", *Instructional Science* 38, 2010, 105-134, [DOI](https://doi.org/10.1007/s11251-009-9110-0) | full | [open-access copy](https://ris.utwente.nl/ws/files/6597420/Jong10cognitive.pdf) |
-| Kalyuga, *Educational Psychology Review* 23(1), 2011, 1-19, [DOI](https://doi.org/10.1007/s10648-010-9150-7) | abstract | [publisher](https://rd.springer.com/article/10.1007/s10648-010-9150-7), [ERIC](https://eric.ed.gov/?id=EJ916566); full text behind a paywall |
-| Sweller, van Merriënboer and Paas, "Cognitive Architecture and Instructional Design: 20 Years Later", *Educational Psychology Review* 31, 2019, 261-292, [DOI](https://doi.org/10.1007/s10648-019-09465-5) | full | [publisher](https://rd.springer.com/article/10.1007/s10648-019-09465-5), open access |
-| Cowan, "The magical number 4 in short-term memory", *Behavioral and Brain Sciences* 24, 2001, 87-114, [DOI](https://doi.org/10.1017/S0140525X01003922) | full | [Cambridge University Press](https://doi.org/10.1017/S0140525X01003922) |
-| Miller, "The Magical Number Seven, Plus or Minus Two", *Psychological Review* 63, 1956, 81-97 | full | [Classics in the History of Psychology](https://psychclassics.yorku.ca/Miller/) |
-| Duran, Zavgorodniaia and Sorva, "Cognitive Load Theory in Computing Education Research: A Review", *ACM Transactions on Computing Education* 22(4), 2022, [DOI](https://doi.org/10.1145/3483843) | abstract | [OpenAlex](https://api.openalex.org/works/doi:10.1145/3483843) |
-
-Page numbers cited in `theory.md` for the 1998, 2019 and Cowan texts come from
-the page headers in those copies.
-
-### Which paper introduced what
-
-- **Extraneous load.** Chandler and Sweller 1991, p. 296: "Ideal formats for
-  initial instruction should reduce extraneous cognitive load." The 1991 text
-  has no "intrinsic" and no "germane". The 2019 Table 1 dates the
-  split-attention effect to Tarmizi and Sweller 1988.
-- **Intrinsic load.** The earliest text read that uses the pair is Sweller 1994
-  (no "germane"); its abstract says intrinsic load "is constant for a given area
-  because it is a basic component of the material". Wikipedia's article on
-  cognitive load (revision 1384085501, 2026-11-06) credits the 1991 paper with
-  the term, which the 1991 text does not support. De Jong 2010 agrees that the
-  early papers "do not distinguish between intrinsic and germane load". No
-  earlier use than 1994 was found.
-- **Germane load.** Sweller, van Merriënboer and Paas 1998, p. 259: "A further
-  distinction can be made between extraneous cognitive load and germane
-  cognitive load." The 2019 paper, p. 269, says the distinction "was
-  introduced" on the strength of Paas and van Merriënboer 1994a, which was not
-  read.
+- Paul Chandler and John Sweller, "Cognitive Load Theory and the Format of
+  Instruction", *Cognition and Instruction* 8(4), 1991, pp. 293-332. Full
+  text. Page 296 states the aim of reducing extraneous load.
+- John Sweller, "Cognitive load theory, learning difficulty, and
+  instructional design", *Learning and Instruction* 4(4), 1994, pp. 295-312.
+  Full text. Its section "Element Interactivity and Cognitive Load" separates
+  intrinsic from extraneous load.
+- John Sweller, Jeroen J. G. van Merriënboer and Fred G. W. C. Paas,
+  "Cognitive Architecture and Instructional Design", *Educational Psychology
+  Review* 10(3), 1998, pp. 251-296. Full text. Pages 259 and 261 define
+  element interactivity and its count by expertise, p. 259 germane load,
+  p. 264 the additive model, and p. 278 split attention as extraneous load.
+- Fred Paas, Alexander Renkl and John Sweller, "Cognitive Load Theory and
+  Instructional Design: Recent Developments", *Educational Psychologist*
+  38(1), 2003, pp. 1-4. Full text. The additive model of the three loads.
+- Slava Kalyuga, Paul Ayres, Paul Chandler and John Sweller, "The Expertise
+  Reversal Effect", *Educational Psychologist* 38(1), 2003, pp. 23-31. Full
+  text. Its abstract names the expertise reversal effect.
+- John Sweller, "Element Interactivity and Intrinsic, Extraneous, and Germane
+  Cognitive Load", *Educational Psychology Review* 22(2), 2010, pp. 123-138.
+  Abstract only. Element interactivity as the mechanism of both loads, the
+  line between interactivity the task needs and interactivity the procedure
+  adds, and germane load defined through intrinsic load.
+- Ton de Jong, "Cognitive load theory, educational research, and
+  instructional design: some food for thought", *Instructional Science*
+  38(2), 2010, pp. 105-134. Full text. The doubt that the three loads can be
+  told apart.
+- Slava Kalyuga, "Cognitive Load Theory: How Many Types of Load Does It Really
+  Need?", *Educational Psychology Review* 23(1), 2011, pp. 1-19. Abstract
+  only. Germane load as indistinguishable from intrinsic load.
+- John Sweller, Jeroen J. G. van Merriënboer and Fred Paas, "Cognitive
+  Architecture and Instructional Design: 20 Years Later", *Educational
+  Psychology Review* 31(2), 2019, pp. 261-292. Full text. Page 264 gives the
+  definitions the skill sorts by and germane load as a redistribution, p. 261
+  the limits of working memory, pp. 265, 268 and 277 the three effects, p. 281
+  the two basic categories, and Table 1 the dates of the first reports.
+- Nelson Cowan, "The magical number 4 in short-term memory: A reconsideration
+  of mental storage capacity", *Behavioral and Brain Sciences* 24(1), 2001,
+  pp. 87-114. Full text. Section 1.3, p. 89, defines a chunk; the abstract
+  gives the limit of about four chunks and its condition.
+- George A. Miller, "The Magical Number Seven, Plus or Minus Two: Some Limits
+  on our Capacity for Processing Information", *Psychological Review* 63,
+  1956, pp. 81-97. Full text. The sections "Recoding" and "Summary": chunking,
+  and his doubt about the number seven.
+- Rodrigo Duran, Albina Zavgorodniaia and Juha Sorva, "Cognitive Load Theory
+  in Computing Education Research: A Review", *ACM Transactions on Computing
+  Education* 22(4), 2022, pp. 1-27. Abstract only. How computing papers use
+  the theory.
 
 ## The measures
 
-- Campbell, "Cognitive Complexity", SonarSource, version 1.7, 29 August 2023.
-  Full, publisher's [PDF](https://www.sonarsource.com/docs/CognitiveComplexity.pdf).
-  The rules, increments and sentence on methods are verbatim.
-- PMD rule `CognitiveComplexity`, `design.xml` at
-  [`4a1d37d`](https://github.com/pmd/pmd/blob/4a1d37d3eb785695084393fcc7315b0aca123809/pmd-java/src/main/resources/category/java/design.xml#L299).
-  Source. The text is the same at the head.
-- SonarSource, Java rule S3776, at
-  [`ceb8058`](https://github.com/SonarSource/sonar-java/blob/ceb8058cc5d60196c6b7641d748a079bbd473c00/sonar-java-plugin/src/main/resources/org/sonar/l10n/java/rules/java/S3776.html).
-  Documentation shipped in the plugin, current at that commit.
-- SonarJS `rule.ts` at
-  [`793d14c`](https://github.com/SonarSource/SonarJS/blob/793d14cc05902a65682f8d59f4edf9e9d19b6334/packages/analysis/src/jsts/rules/S3776/rule.ts#L39),
-  line 39, `DEFAULT_THRESHOLD = 15`. Source. The earlier home,
-  `eslint-plugin-sonarjs`, is archived (last push 2024-10-03) and its
-  [rule document](https://github.com/SonarSource/eslint-plugin-sonarjs/blob/fa48884330437fab852b9a52256183b7d140259b/docs/rules/cognitive-complexity.md)
-  has the same default.
-- Muñoz Barón, Wyrich and Wagner, ESEM 2020,
-  [arXiv 2007.12520](https://arxiv.org/abs/2007.12520). Full. The table in
-  `measures.md` is from its section 4.
-- Tavares de Souza and Costa Pinto, ICSME 2020,
-  [DOI](https://doi.org/10.1109/ICSME46990.2020.00087). Full, three pages, from
-  the first author's
-  [copy](https://github.com/asouza/pilares-design-codigo/blob/a693d8001b787e9e3762fdebb6f0dfc3a0784175/ICSME-2020-cognitive-driven-development.pdf).
-  Quotations were matched with spacing ignored.
-- Google, "Small CLs", at
-  [`3bb3ec2`](https://github.com/google/eng-practices/blob/3bb3ec25b3b0199f4940b1aa75f0ac5c5753301c/review/developer/small-cls.md).
-  Documentation, identical at the head on 2026-11-11.
+- G. Ann Campbell, "Cognitive Complexity: A new way of measuring
+  understandability", SonarSource, version 1.7, 2023. Full text. The counting
+  rules, Appendix B3, and the section "Ignore shorthand".
+- PMD, Java rule "CognitiveComplexity" in the category "Design". The rule's
+  description: the default of 15.
+- SonarSource, Java rule S3776, "Cognitive Complexity of methods should not be
+  too high". The rule's description: its definition of the measure, with no
+  claim of validation.
+- SonarSource, SonarJS, rule S3776. The rule's source: the default threshold
+  of 15.
+- Marvin Muñoz Barón, Marvin Wyrich and Stefan Wagner, "An Empirical
+  Validation of Cognitive Complexity as a Measure of Source Code
+  Understandability", Proceedings of the 14th ACM/IEEE International
+  Symposium on Empirical Software Engineering and Measurement (ESEM), 2020,
+  pp. 1-12. Full text. The abstract's findings and the table of section 4.
+- Alberto Luiz Oliveira Tavares de Souza and Victor Hugo Santiago Costa Pinto,
+  "Toward a Definition of Cognitive-Driven Development", IEEE International
+  Conference on Software Maintenance and Evolution (ICSME), 2020,
+  pp. 776-778. Full text. Section III gives the points per element and the
+  limits per unit; the abstract claims lower maintenance effort.
+- Google, "Small CLs", Google Engineering Practices Documentation. Full text.
+  The sections "Why Write Small CLs?" and "What is Small?".
 
 ## The studies of programmers
 
-- Peitek and others, ICSE 2021, [DOI](https://doi.org/10.1109/icse43902.2021.00056).
-  Abstract, from the [OpenAlex record](https://api.openalex.org/works/doi:10.1109/icse43902.2021.00056).
-- Hansen, Goldstone and Lumsdaine, 2013, [arXiv 1304.5257](https://arxiv.org/abs/1304.5257).
-  Full. The counts are from its participants section.
-- Fakhoury and others, ICPC 2018, [DOI](https://doi.org/10.1145/3196321.3196347).
-  Abstract, from the
-  [conference page](https://conf.researchr.org/details/icpc-2018/icpc-2018-Technical-Research/35/The-Effect-of-Poor-Source-Code-Lexicon-and-Readability-on-Developers-Cognitive-Load);
-  the PDF has no text layer. The extension, *Empirical Software Engineering*
-  25(3), [DOI](https://doi.org/10.1007/s10664-019-09751-4), full, from the
-  [submitted manuscript](https://par.nsf.gov/servlets/purl/10135165). Its first
-  15 participants come from the 2018 paper.
-- Baum, Schneider and Bacchelli, *Empirical Software Engineering* 24(4), 2019,
-  [DOI](https://doi.org/10.1007/s10664-018-9676-8). Full, from the
-  [authors' manuscript](https://tobiasbaum.github.io/rp/memoryCodeOrderAndReview.pdf).
-- Crichton, Agrawala and Hanrahan, CHI 2021,
-  [arXiv 2101.06305](https://arxiv.org/abs/2101.06305). Abstract.
-- da Costa and others, 2026, [arXiv 2602.18579](https://arxiv.org/abs/2602.18579).
-  Abstract.
-- Harsch, Bye, Rus and Kendeou, Cognitive Science Society 2025. Full, from the
-  [proceedings](https://journalpub.escholarship.org/cognitivesciencesociety/article/49876/galley/37838/download).
-- Gonçales and others, ICPC 2019, [DOI](https://doi.org/10.1109/icpc.2019.00018).
-  Abstract, from the [OpenAlex record](https://api.openalex.org/works/doi:10.1109/icpc.2019.00018).
-- Wyrich, Bogner and Wagner, *ACM Computing Surveys* 56(4), 2023,
-  [DOI](https://doi.org/10.1145/3626522). The text read is the full
-  [arXiv preprint](https://arxiv.org/abs/2206.11102), not the journal version.
-  Crossref lists a 2026 corrigendum, [DOI](https://doi.org/10.1145/3838282),
-  not read, so the count of 95 experiments is the preprint's.
+- Norman Peitek, Sven Apel, Chris Parnin, André Brechmann and Janet Siegmund,
+  "Program Comprehension and Code Complexity Metrics: An fMRI Study", ICSE
+  2021, pp. 524-536. Abstract only. Textual size and vocabulary size against
+  attention and working memory.
+- Michael Hansen, Robert L. Goldstone and Andrew Lumsdaine, "What Makes Code
+  Hard to Understand?", preprint, 2013. Full text. The counts are from its
+  participants section, the finding on experience from its abstract.
+- Sarah Fakhoury, Yuzhan Ma, Venera Arnaoudova and Olusola Adesope, "The
+  Effect of Poor Source Code Lexicon and Readability on Developers' Cognitive
+  Load", Proceedings of the 26th Conference on Program Comprehension (ICPC),
+  2018, pp. 286-296. Abstract only. Linguistic antipatterns and load.
+- Sarah Fakhoury, Devjeet Roy, Yuzhan Ma, Venera Arnaoudova and Olusola
+  Adesope, "Measuring the Impact of Lexical and Structural Inconsistencies on
+  Developers' Cognitive Load during Bug Localization", *Empirical Software
+  Engineering* 25(3), 2020, pp. 2140-2178. Full text of the submitted
+  manuscript, not the journal version. Lexical against structural
+  inconsistencies. Its first 15 participants come from the 2018 paper.
+- Tobias Baum, Kurt Schneider and Alberto Bacchelli, "Associating Working
+  Memory Capacity and Code Change Ordering with Code Review Performance",
+  *Empirical Software Engineering* 24(4), 2019, pp. 1762-1798. Full text of
+  the authors' manuscript. Working memory span against defects found in review.
+- Will Crichton, Maneesh Agrawala and Pat Hanrahan, "The Role of Working
+  Memory in Program Tracing", Proceedings of the CHI Conference on Human
+  Factors in Computing Systems, 2021, pp. 1-13. Abstract only. The variable
+  and value pairs held while tracing.
+- José Aldo Silva da Costa, Rohit Gheyi, José Júnior Silva da Costa, Márcio
+  Ribeiro, Rodrigo Bonifácio, Hyggo Almeida, Ana Carla Bibiano and Alessandro
+  Garcia, "Refactoring for Novices in Java: An Eye Tracking Study on the
+  Extract vs. Inline Methods", *Journal of Systems
+  and Software* 237, 2026, article 112825. Abstract only, of the preprint.
+  Extract against inline method for novices.
+- Rina Miyata Harsch, Jeffrey K. Bye, Vasile Rus and Panayiota Kendeou, "Can
+  We Extend the Reverse Cohesion Effect to Programming Contexts?",
+  Proceedings of the 47th Annual Conference of the Cognitive Science Society,
+  2025. Full text. The finding on reverse cohesion is from its abstract.
+- Lucian Gonçales, Kleinner Farias, Bruno da Silva and Jonathan Fessler,
+  "Measuring the Cognitive Load of Software Developers: A Systematic Mapping
+  Study", ICPC 2019, pp. 42-52. Abstract only. A map of how developers' load
+  is measured.
+- Marvin Wyrich, Justus Bogner and Stefan Wagner, "40 Years of Designing Code
+  Comprehension Experiments: A Systematic Mapping Study", *ACM Computing
+  Surveys* 56(4), 2023, pp. 1-42. Full text of the preprint, not the journal
+  version. A map of code comprehension experiments. A corrigendum to the
+  journal version was not read, so the count of 95 experiments is the
+  preprint's.
 
-## LLM agents as readers
+## Language-model agents as readers of code
 
-Abstracts from arXiv, read 2026-11-11, cited in the last section of
-`measures.md`: [2510.03178](https://arxiv.org/abs/2510.03178),
-[2601.12951](https://arxiv.org/abs/2601.12951),
-[2602.07882](https://arxiv.org/abs/2602.07882) and
-[2606.21804](https://arxiv.org/abs/2606.21804). They are preprints, and the
-bodies were not read. The statement that no controlled study varies a code
-structure and measures agent success rests on arXiv searches made on the same
-day. Their queries were not recorded, and they are not a systematic review.
+All four are preprints, read in the abstract only.
+
+- Cuong Chi Le, Minh V. T. Pham, Cuong Duc Van, Hoang N. Phan, Huy N. Phan
+  and Tien N. Nguyen, "When Names Disappear: Revealing What LLMs Actually
+  Understand About Code", 2025. Removing identifier names degrades the tasks.
+- Felix Mächtle, Jan-Niclas Serr, Nils Loose and Thomas Eisenbarth, "Beyond
+  Accuracy: Characterizing Code Comprehension Capabilities in (Large)
+  Language Models", 2026. The AUROC figures.
+- Chen Xie, Xiaodong Gu, Yuling Shi and Beijun Shen, "Rethinking Code
+  Complexity Through the Lens of Large Language Models", 2026. No consistent
+  correlation of classical metrics with model success.
+- Shaswat Patel, Betty Li Hou, Arun Purohit, Kai Xu, Jane Pan, He He and
+  Valerie Chen, "Is Agent Code Less Maintainable Than Human Code?", 2026. The
+  drop in resolved tasks on agent code.
 
 ## Not read
 
-- Sweller and Cooper, *Cognition and Instruction* 2, 1985, 59-89, and Tarmizi
-  and Sweller, *Journal of Educational Psychology* 80, 1988, 424-436. `theory.md`
-  cites them as first reports of their effects, with dates and pages from
-  Table 1 of the 2019 paper.
-- Paas and van Merriënboer 1994a.
-- Sweller 2010, Kalyuga 2011 and Fakhoury 2018 beyond their abstracts; Peitek,
-  Gonçales, Duran and the LLM papers beyond their abstracts.
+The 2019 paper cites both as the first reports of their effects. Their titles,
+dates and pages are from its Table 1 and reference list.
 
-## What the skill adds on its own
-
-Not any source's text: the order of the steps; the rule that every count is
-relative to a task and reader, newcomer by default; the count of elements that
-must be related to one another, the two structural tests, the tie-break and the
-rule that a team-built interpreter, DSL or convention is structure; the trace of
-a path through code; the ranking by extraneous count times frequency, with
-history as the frequency; every "this skill's reading" paragraph in `theory.md`,
-including the choice of two loads; the cautions on Intrinsic Complexity Points
-in `measures.md`; and the hand-overs to `red-flags`, `contradiction` and
-`root-cause`.
+- John Sweller and G. A. Cooper, "The use of worked examples as a substitute
+  for problem solving in learning algebra", *Cognition and Instruction* 2,
+  1985, pp. 59-89. The worked-example effect.
+- R. Tarmizi and John Sweller, "Guidance during mathematical problem solving",
+  *Journal of Educational Psychology* 80, 1988, pp. 424-436. The
+  split-attention effect.

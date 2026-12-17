@@ -42,12 +42,14 @@ Present the result, not the procedure: do not say that you apply a skill or a
 standard or narrate its steps. An answer that follows every step and
 leaves the question open has failed, and so has one weaker than a direct
 answer. At each place state the concrete behaviour, defect or surprise, and
-where it is.
+where it is. Where you say "load", mean what a reader must keep in mind to do
+the task, and say so when you mean the theory's sense instead.
 
 Cite only what `references/` holds or what you opened this session, because a
 source recalled from memory reads like one that was read.
-`references/sources.md` names the copy of each source that was read. When you
-cannot open a file, say which statement you could not check.
+`references/sources.md` lists each work the references rest on and how much
+of it was read. Read it before you cite a work or judge how far a claim holds.
+When you cannot open a file, say which statement you could not check.
 
 ## Step 1: fix the task and the reader
 
@@ -56,29 +58,32 @@ diagnosis starts. Take the task from the request: fixing one bug, adding one
 feature, reviewing one change, onboarding. Name the reader: a newcomer and the
 author hold different schemas, so the same code costs them a different number
 of chunks (`references/theory.md`, "Chunks and capacity"). "Everyone" means the
-newcomer. Say what that reader already holds as one unit: the language, the
-framework, the domain, the team's conventions. Mark what you assume.
+newcomer. The author is a poor judge of what a newcomer must hold. When the
+user asks for a diagnosis for the author as the reader, give it and say it
+does not cover a newcomer. Say what that reader already holds as one unit: the
+language, the framework, the domain, the team's conventions. Mark what you
+assume.
 
 ## Step 2: collect the observations
 
 Collect what was observed, not what was felt. The intake is the three long-run
 questions of Artem Zakirullin's essay "Cognitive load is what matters" (the
-essay): is an issue easy to reproduce and debug, can changes be made
-without fear of unknown unknowns, can new people add features without learning
-unique mental models. "I changed twelve files for one feature" is change
-amplification, which Step 7 hands over.
+essay), worded in `references/patterns.md`, "The long-run questions": is an
+issue easy to reproduce and debug, can changes be made without fear of
+unknown unknowns, can new people add features without learning unique mental
+models.
 
 When the code is at hand, follow the task yourself: open what the call or the
 change needs, and list every file, definition, branch condition and value you
 had to hold. In a large code base stop at the edge of the place and say where.
 Say once that the list is your trace of the path, not a measurement of a human
-reader. History shows where readers struggle and how often: files that change
-together, fix commits in one place, commits per month.
+reader. Read the history for where readers struggle and how often: files that
+change together, fix commits in one place, commits per month.
 
 For each observation, get the place and the measure: which file or service, how
 many things had to be open, how long the confusion lasted. The essay's measure
 is minutes of continuous confusion in a newcomer, about forty as the point to
-act. No study behind that figure was found. Mark a place nobody measured as
+act. The essay gives no study for that figure. Mark a place nobody measured as
 unmeasured. The skill states no threshold of its own, and a published default
 is the choice of the tool or author that made it.
 
@@ -115,7 +120,8 @@ Merriënboer and Paas 2019, p. 264, "learner" read as "reader").
   in the sort.
 
 When both tests seem to answer yes, the extraneous test decides. Do not add a
-third pile: `references/theory.md` says why germane load is not one here.
+third pile: `references/theory.md`, "Germane load and the additive model",
+says what germane load is and where this skill puts it.
 
 ## Step 4: walk the catalogue
 
@@ -142,14 +148,16 @@ explains. A place that fits no section is reported by its count.
 
 ## Step 5: count with a published measure, when asked
 
-When the user wants a number a tool can produce, read `references/measures.md`
-and run the tool if you have a shell. Name the measure, its published default
-and its limit: Cognitive Complexity counts breaks in flow and nesting per
-function, Intrinsic Complexity Points budget a unit, and neither sees names,
-vocabulary or the distance between a fact and its use. Say what the studies
-support from the closing paragraph of "Studies of programmers" in `measures.md`, and nothing more.
-For whether code is hard for a language-model agent, read the last section of
-that file.
+When the user wants a number a tool can produce, read `references/measures.md`.
+Run that tool if you have a shell, otherwise count by hand by the measure's
+rules. Name the measure, its published default and its limit: Cognitive
+Complexity counts breaks in flow and nesting per function, Intrinsic
+Complexity Points budget a unit, and neither sees names, vocabulary or the
+distance between a fact and its use. Say what the studies support from the
+closing paragraph of "Studies of programmers" in
+`references/measures.md`, and nothing more. For whether code is hard for a
+language-model agent, read its section "Language-model agents as readers of
+code".
 
 ## Step 6: recommend
 
@@ -159,8 +167,9 @@ hand, otherwise assume it and mark it. Report a place whose elements are all
 intrinsic as fine. For each remaining place, in that order:
 
 1. List the counted elements under "Intrinsic" and "Extraneous". In a form the
-   user fixed, the two piles, the cost and who pays go inside it only when they
-   fit, and otherwise follow it as a note of one or two sentences, only where the format allows one.
+   user fixed, put the two piles, the cost and who pays inside it where they
+   fit. Otherwise add them after it as a note of one or two sentences, and
+   leave them out when the format allows no note.
 2. For each extraneous element, give the change that removes it: the
    catalogue's move where it names one, otherwise a change you name from the
    counted elements, and the place in the code where it is made.
@@ -178,7 +187,7 @@ intrinsic as fine. For each remaining place, in that order:
 Do not recommend removing an element the task needs, because that changes the
 task.
 
-## Step 7: check and hand over
+## Step 7: check
 
 When you recommend a change, offer one test in one sentence: a reader of the
 kind Step 1 chose does the task after the change, and you record the time,
@@ -186,18 +195,3 @@ whether the result was correct and the minutes of continuous confusion. One
 reader is an anecdote, and a person repeating the task has learned from the
 first time. Say what you did not see, such as files, measurements or
 the rest of the code base, when it limits the conclusion.
-
-Hand over when the situation is present, and only to a skill that is installed:
-
-- A module whose interface is as wide as what it hides, or one change that must
-  touch many places: `red-flags` of this marketplace's `code-complexity` package.
-- A trade-off between load and a measured quality such as performance:
-  `contradiction` of `triz-thinking`, which hands a hard case to `ariz`.
-- Many complaints with one unclear cause, or a decided change that needs
-  sequencing: `root-cause` of `toc-thinking`.
-
-## Boundaries
-
-The author of the code is a poor judge of what a newcomer must hold, because
-the author holds schemas a newcomer lacks. When the user asks for a diagnosis
-for the author as the reader, give it and say it does not cover a newcomer.
