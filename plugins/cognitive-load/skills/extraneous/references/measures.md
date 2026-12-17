@@ -1,14 +1,9 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [What can be counted, and what the studies on code found](#what-can-be-counted-and-what-the-studies-on-code-found)
-  - [Cognitive Complexity](#cognitive-complexity)
-  - [Intrinsic Complexity Points](#intrinsic-complexity-points)
-  - [Studies of programmers](#studies-of-programmers)
-  - [A size that reviewers use](#a-size-that-reviewers-use)
-  - [LLM agents as readers of code](#llm-agents-as-readers-of-code)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- What can be counted, and what the studies on code found
+  - Cognitive Complexity
+  - Intrinsic Complexity Points
+  - Studies of programmers
+  - A size that reviewers use
+  - LLM agents as readers of code
 
 # What can be counted, and what the studies on code found
 

@@ -1,12 +1,7 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Sources](#sources)
-  - [Read](#read)
-  - [Not read](#not-read)
-  - [What the skill adds on its own](#what-the-skill-adds-on-its-own)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Sources
+  - Read
+  - Not read
+  - What the skill adds on its own
 
 # Sources
 

@@ -1,13 +1,8 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [The design principles](#the-design-principles)
-  - [Deep and shallow](#deep-and-shallow)
-  - [General purpose, and its limit](#general-purpose-and-its-limit)
-  - [Pull complexity downward](#pull-complexity-downward)
-  - [What matters](#what-matters)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- The design principles
+  - Deep and shallow
+  - General purpose, and its limit
+  - Pull complexity downward
+  - What matters
 
 # The design principles
 

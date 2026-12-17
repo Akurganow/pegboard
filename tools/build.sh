@@ -20,7 +20,7 @@ die() {
 
 [ "$#" -eq 0 ] || die "takes no arguments"
 
-for tool in jq awk grep mkdir rm cp cmp cat mktemp dirname wc; do
+for tool in jq awk grep find mkdir rm cp cmp cat mktemp dirname wc; do
   command -v "$tool" >/dev/null 2>&1 ||
     die "$tool is not installed; install it and re-run bash tools/build.sh"
 done
@@ -121,6 +121,31 @@ copy_readme() {
     die "awk cannot write $2 from src/$1/README.md"
 }
 
+# copy_skills NAME OUT: the package's skills under OUT/skills. Every file
+# under src/NAME/shared/ goes into each skill at the same path, because a
+# skill reads only its own folder and some clients copy that folder alone.
+# A shared file never replaces a file of the skill. Each Markdown file loses
+# its markers, as the README does.
+copy_skills() {
+  local skill file rel
+  copy_into "src/$1/skills" "$2/skills"
+  if [ -d "src/$1/shared" ]; then
+    for skill in "$2"/skills/*/; do
+      while IFS= read -r file; do
+        rel=${file#"src/$1/shared/"}
+        [ ! -e "$skill$rel" ] ||
+          die "src/$1/shared/$rel is also a file of the skill ${skill%/}; keep one of the two"
+        mkdir -p "$(dirname "$skill$rel")" || die "cannot create the directory of $skill$rel"
+        copy_into "$file" "$skill$rel"
+      done < <(find "src/$1/shared" -type f)
+    done
+  fi
+  while IFS= read -r file; do
+    without_markers "$file" >"$WORK/plain.md" || die "awk cannot read $file"
+    cat "$WORK/plain.md" >"$file" || die "cannot write $file"
+  done < <(find "$2/skills" -type f -name '*.md')
+}
+
 # build_bundle NAME: the install every client except Agent Plugins reads. It
 # has no root plugin.json, because next to one Codex drops a package's hooks.
 build_bundle() {
@@ -141,7 +166,7 @@ build_bundle() {
   copy_readme "$1" "$out/README.md"
   copy_into LICENSE "$out/LICENSE"
   if [ "$skills" = 1 ]; then
-    copy_into "src/$1/skills" "$out/skills"
+    copy_skills "$1" "$out"
   fi
   if [ "$hooks" = 1 ]; then
     mkdir -p "$out/hooks" "$out/rules" || die "cannot create $out/hooks and $out/rules"
@@ -162,7 +187,7 @@ build_agent_plugin() {
   copy_readme "$1" "$out/README.md"
   copy_into LICENSE "$out/LICENSE"
   if [ -d "src/$1/skills" ]; then
-    copy_into "src/$1/skills" "$out/skills"
+    copy_skills "$1" "$out"
   fi
 }
 

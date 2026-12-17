@@ -1,20 +1,15 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Sources](#sources)
-  - [The book](#the-book)
-  - [Ousterhout and Martin](#ousterhout-and-martin)
-  - [Parnas](#parnas)
-  - [Brooks](#brooks)
-  - [Google's reviewer guide](#googles-reviewer-guide)
-  - [Go names](#go-names)
-  - [Nygard's decision record](#nygards-decision-record)
-  - [Studies on change history](#studies-on-change-history)
-  - [Studies on test-driven development and method length](#studies-on-test-driven-development-and-method-length)
-  - [Not read](#not-read)
-  - [What the skill adds on its own](#what-the-skill-adds-on-its-own)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Sources
+  - The book
+  - Ousterhout and Martin
+  - Parnas
+  - Brooks
+  - Google's reviewer guide
+  - Go names
+  - Nygard's decision record
+  - Studies on change history
+  - Studies on test-driven development and method length
+  - Not read
+  - What the skill adds on its own
 
 # Sources
 

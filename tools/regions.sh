@@ -8,7 +8,7 @@
 #   short_form FILE                   print the text inside the hook-text region
 #   full_text FILE                    print FILE without the hook-text region
 #   strip_front_matter FILE           print FILE without its front matter
-#   without_markers FILE              print FILE without the marker lines of any region
+#   without_markers FILE              print FILE without markers, its table of contents plain
 #   write_if_changed SOURCE DEST      copy SOURCE over DEST unless they are equal
 #
 # replace_region skips a file with neither marker, so a region takes effect
@@ -20,13 +20,23 @@
 # The caller defines `die`, which must exit. replace_region also needs `WORK`,
 # a writable directory.
 
-# without_markers FILE: FILE without the start and end lines of every region,
-# for a copy that nothing fills again. Each marker goes with the blank line
-# after it, so the text around a region keeps one blank line on each side.
+# without_markers FILE: FILE as a build carries it, for a copy that nothing
+# fills again. It has no start or end line of a region and no comment line of
+# doctoc, and each entry of doctoc's table of contents is its title alone, not
+# a link. Each dropped line goes with the blank line after it, so the text
+# around a region keeps one blank line on each side.
 without_markers() {
   awk '
     /^<!-- [a-z-]+:(start|end) -->$/ { after_marker = 1; next }
+    /^<!-- START doctoc / { contents = 1; after_marker = 1; next }
+    /^<!-- END doctoc / { contents = 0; after_marker = 1; next }
+    contents && /^<!-- / { after_marker = 1; next }
     after_marker && /^[ \t]*$/ { after_marker = 0; next }
+    contents && match($0, /\[.*\]\(#[^)]*\)$/) {
+      title = substr($0, RSTART + 1)
+      sub(/\]\(#[^)]*\)$/, "", title)
+      $0 = substr($0, 1, RSTART - 1) title
+    }
     { after_marker = 0; print }
   ' "$1"
 }

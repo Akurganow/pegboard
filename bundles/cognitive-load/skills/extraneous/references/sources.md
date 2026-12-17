@@ -1,17 +1,12 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Sources](#sources)
-  - [The practitioner essay](#the-practitioner-essay)
-  - [The theory](#the-theory)
-    - [Which paper introduced what](#which-paper-introduced-what)
-  - [The measures](#the-measures)
-  - [The studies of programmers](#the-studies-of-programmers)
-  - [LLM agents as readers](#llm-agents-as-readers)
-  - [Not read](#not-read)
-  - [What the skill adds on its own](#what-the-skill-adds-on-its-own)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Sources
+  - The practitioner essay
+  - The theory
+    - Which paper introduced what
+  - The measures
+  - The studies of programmers
+  - LLM agents as readers
+  - Not read
+  - What the skill adds on its own
 
 # Sources
 

@@ -51,6 +51,19 @@ Keep the `plugins/<name>` suffix: without it Hermes copies the whole repository,
 
 CI installs it on Ubuntu and macOS.
 
+Hermes lists no plugin skill in its system prompt.
+To keep `prose-discipline` active in every session, merge these lines into the `skills:` block of `config.yaml`:
+
+<!-- hermes-auto-load:start -->
+
+```yaml
+skills:
+  auto_load:
+    - agent-plugin-prose-discipline-cf518319:house-style
+```
+
+<!-- hermes-auto-load:end -->
+
 ## Cursor
 
 Cursor's documentation names no command that installs from a repository. It names three routes:

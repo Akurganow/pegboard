@@ -1,18 +1,13 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Sources](#sources)
-  - [The contradiction matrix](#the-contradiction-matrix)
-  - [The 40 principles](#the-40-principles)
-  - [Parameter names](#parameter-names)
-  - [Separation principles](#separation-principles)
-  - [ARIZ-85C](#ariz-85c)
-  - [Standard solutions](#standard-solutions)
-  - [Software analogies of the principles](#software-analogies-of-the-principles)
-  - [Evidence on TRIZ with language models](#evidence-on-triz-with-language-models)
-  - [Not read](#not-read)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Sources
+  - The contradiction matrix
+  - The 40 principles
+  - Parameter names
+  - Separation principles
+  - ARIZ-85C
+  - Standard solutions
+  - Software analogies of the principles
+  - Evidence on TRIZ with language models
+  - Not read
 
 # Sources
 

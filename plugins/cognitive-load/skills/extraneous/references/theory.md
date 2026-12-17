@@ -1,15 +1,10 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Cognitive load theory: the working definitions](#cognitive-load-theory-the-working-definitions)
-  - [Intrinsic and extraneous load](#intrinsic-and-extraneous-load)
-  - [Element interactivity](#element-interactivity)
-  - [Germane load and the additive model](#germane-load-and-the-additive-model)
-  - [Chunks and capacity](#chunks-and-capacity)
-  - [Three effects, used by analogy](#three-effects-used-by-analogy)
-  - [Where the theory stops](#where-the-theory-stops)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Cognitive load theory: the working definitions
+  - Intrinsic and extraneous load
+  - Element interactivity
+  - Germane load and the additive model
+  - Chunks and capacity
+  - Three effects, used by analogy
+  - Where the theory stops
 
 # Cognitive load theory: the working definitions
 

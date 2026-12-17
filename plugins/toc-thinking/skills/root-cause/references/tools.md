@@ -1,18 +1,13 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [The tools, as published](#the-tools-as-published)
-  - [Two logics](#two-logics)
-  - [The set of tools](#the-set-of-tools)
-  - [Current Reality Tree](#current-reality-tree)
-  - [What a root cause is](#what-a-root-cause-is)
-  - [Drawing a tree](#drawing-a-tree)
-  - [Evaporating Cloud](#evaporating-cloud)
-  - [Future Reality Tree and Negative Branch Reservation](#future-reality-tree-and-negative-branch-reservation)
-  - [Prerequisite Tree](#prerequisite-tree)
-  - [Transition Tree](#transition-tree)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- The tools, as published
+  - Two logics
+  - The set of tools
+  - Current Reality Tree
+  - What a root cause is
+  - Drawing a tree
+  - Evaporating Cloud
+  - Future Reality Tree and Negative Branch Reservation
+  - Prerequisite Tree
+  - Transition Tree
 
 # The tools, as published
 

@@ -15,8 +15,6 @@ license: MIT
 
 # House style
 
-<!-- rules:start -->
-
 # Prose discipline: core rules
 
 This standard governs everything you write in this session. The explicit instructions of the user and the host outrank it, and a host template outranks its formats. Do not say that you apply it, which says nothing about the work.
@@ -98,8 +96,6 @@ State a verified claim plainly. State what you did not check and what would chec
 ## Where the depth lives
 
 The references of the house-style skill hold the reason and an example for each rule.
-
-<!-- rules:end -->
 
 ## Using the standard
 
