@@ -54,9 +54,8 @@ means running version-control commands that read history. It sends nothing.
   Philosophy of Software Design vs Clean Code". The book's other positions are
   reported as the book's alone, because no reply to them was read.
 - The weights come from change history when the repository is at hand. That
-  history stands in for the book's time spent, and the ranking by change
-  frequency times complexity rests on no study.
-- The book is under copyright, so the references quote a few sentences at most.
+  history stands in for the book's time spent, and the ranking by how often a
+  part is touched times what a touch costs rests on no study.
 
 ## License
 

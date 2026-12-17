@@ -8,9 +8,9 @@
   - [Brooks](#brooks)
   - [Google's reviewer guide](#googles-reviewer-guide)
   - [Go names](#go-names)
-  - [Nygard's decision record](#nygards-decision-record)
   - [Studies on change history](#studies-on-change-history)
   - [Studies on test-driven development and method length](#studies-on-test-driven-development-and-method-length)
+  - [The skill's own, resting on no source](#the-skills-own-resting-on-no-source)
   - [Not read](#not-read)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -24,8 +24,7 @@ was read. A quotation in a reference names the book's section or the study.
 
 John Ousterhout, *A Philosophy of Software Design*. First edition, Yaknyam
 Press, April 2018, ISBN 978-1732102200. Second edition, Yaknyam Press, July
-2021, ISBN 978-1-7321022-2-4 as the author's extract prints it, also catalogued
-as 978-1732102217.
+2021, ISBN 978-1-7321022-2-4, also catalogued as 978-1732102217.
 
 - **Used:** the fourteen red flags and their definitions, the sixteen
   principles, and the quoted passages on the definition of complexity (§2.1 to
@@ -33,18 +32,16 @@ as 978-1732102217.
   (ch. 8), together or apart (ch. 9), errors (ch. 10), design it twice (ch. 11),
   comments (ch. 12, 13, 15), names (ch. 14), nonobvious code (ch. 18), the
   contested positions (ch. 19) and what matters (ch. 21).
-- **Read:** the English text of both editions, and the author's extract of
-  the second edition, which holds chapter 6, §9.8, §9.9, §12.6 and chapter 21.
-  The author's page for the book says what the second edition changed. The
-  preface calls the book "an opinion piece".
-- **Citation:** section numbers are the second edition's. "1e" or "2e" after a
-  quotation names the edition whose wording is quoted. The first edition
-  numbers Conjoined Methods §9.8, not §9.7. It prints the flag boxes of
-  Repetition and Special-General Mixture one section after the section that
-  argues them, so the skill cites §9.3 and §9.4. Principle 6 lists pp. 61 and
-  74. Page numbers are not tied to second-edition sections, so the skill cites
-  chapter 8 and says p. 74 is in chapter 9. The list of flags reads "its hard"
-  in the Conjoined Methods definition, and the skill quotes it as printed.
+- **Read:** the English text of both editions, except the second edition's
+  §14.6 and §19.4 bodies, and the author's extract of the second edition, which
+  holds chapter 6, §9.8, §9.9, §12.6 and chapter 21. The sections of eleven of
+  the fourteen flags were checked against the chapter headings. The author's
+  page for the book says what the second edition changed. The preface calls the
+  book "an opinion piece", and Step 8's rule that a position is the book's and
+  never a research finding rests on it.
+- **Citation:** section numbers are the second edition's. The first edition
+  numbers Conjoined Methods §9.8, not §9.7. Principle 6 lists pp. 61 and 74.
+  The book's list reads "its hard" in the Conjoined Methods definition.
 
 ## Ousterhout and Martin
 
@@ -69,9 +66,7 @@ rests on it, and so does the Temporal Decomposition flag.
 Frederick P. Brooks, Jr., "No Silver Bullet", 1986. Read in the 1995
 anniversary-edition reprint in *The Mythical Man-Month*, whose wording the
 skill uses, and in the technical report TR86-020 of the University of North
-Carolina, which words the accident definition "those difficulties which today
-attend its production but which are not inherent". The distinction of essence
-and accident rests on it.
+Carolina. The distinction of essence and accident rests on it.
 
 ## Google's reviewer guide
 
@@ -83,15 +78,7 @@ about future need does not drop a finding.
 ## Go names
 
 Andrew Gerrand, "What's in a name?", slides, Google, October 2014. Slides read.
-The claim that long names obscure what the code does rests on it. Ousterhout's
-reply is in the first edition's §14.5.
-
-## Nygard's decision record
-
-Michael Nygard, "Documenting Architecture Decisions", Cognitect blog, 15
-November 2011. Full text read. Its parts are Title, Context, Decision, Status
-and Consequences, in that order. The format of a recorded second design rests
-on it.
+The claim that long names obscure what the code does rests on it.
 
 ## Studies on change history
 
@@ -117,8 +104,7 @@ These support the ingredients of the ranking by change history.
 - Adam Tornhill and Markus Borg, "Code Red: The Business Impact of Code
   Quality: A Quantitative Study of 39 Proprietary Production Codebases",
   International Conference on Technical Debt (TechDebt) 2022, pp. 11-20. Most
-  of the full text read. The paper prints Tornhill at CodeScene, whose tool
-  produces the score, and Borg at RISE and Lund University.
+  of the full text read.
 
 ## Studies on test-driven development and method length
 
@@ -142,6 +128,13 @@ These support the evidence on test-driven development and method length.
   Abstract read.
 - Luca Pascarella, Fabio Palomba and Alberto Bacchelli, "Re-evaluating
   Method-Level Bug Prediction", SANER 2018, pp. 592-601. Abstract read.
+
+## The skill's own, resting on no source
+
+The list of what a caller must know and the calibration that a small utility or
+thin adapter is shallow by nature (Step 3); recording a reason the user gives
+and dropping the finding when it outweighs the flag (Step 4); the ranking by how
+often a part is touched times what a touch costs (Step 7).
 
 ## Not read
 

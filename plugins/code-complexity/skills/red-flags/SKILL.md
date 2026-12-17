@@ -87,7 +87,8 @@ pull complexity downward (ch. 8); 11) define errors out of existence (ch. 10);
 12) design it twice (ch. 11); 13) comments describe what is not obvious from
 the code (ch. 13); 14) design for ease of reading, not writing (ch. 18); 15)
 increments are abstractions, not features (§19.2); 16) separate what matters
-from what doesn't (ch. 21).
+from what doesn't (ch. 21). Before a finding cites principle 4, 6, 7 or 10,
+read `references/principles.md`, which quotes the book on them.
 
 ## The method
 
@@ -103,7 +104,9 @@ Establish four facts before you weigh anything: what is under review; who
 reads and changes it (a library is judged from its callers' side); its most common operation and how often it changes; and the
 qualities the user ranked. A trade-off the user names, such as speed against
 testability, stays an open choice in the report, because this review weighs
-complexity only.
+complexity only. A complaint about how many things a reader keeps in mind at
+once, or about many symptoms with one unclear cause, is outside this review:
+say so, and review only the design.
 
 ### Step 2: locate the complexity
 
@@ -173,7 +176,7 @@ in one line each with the reason.
 
 Start with the verdict on what the user asked, in a sentence or two. Then give
 the findings in rank order. Each has the place, the flag or principle with its
-section, the cause, the change (code when short), and what
+chapter or section, the cause, the change (code when short), and what
 the change costs in effort, risk, migration or what is given up. Small findings take one line each. A defect the
 book does not cover, such as a function that mutates its arguments, goes on a
 separate line marked "outside the book", unranked. Where a finding rests on a

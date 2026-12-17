@@ -7,10 +7,9 @@ Design*. "1e" or "2e" names the edition whose wording is quoted.
 
 Complexity is "anything related to the structure of a software system that
 makes it hard to understand and modify the system" (§2.1, 1e). The reader
-decides: "If someone reading your code says it's not obvious, then it's not
-obvious, no matter how clear it may seem to you" (ch. 18, 2e). It comes down
-to information: how much a developer must hold in mind to do a task, and how
-obvious that information is (Ousterhout and Martin, Introductions).
+decides what is obvious (ch. 18). It comes down to information: how much
+a developer must know to do a task, and how obvious that information is
+(Ousterhout and Martin, Introductions).
 
 ## The weighting
 
@@ -22,9 +21,10 @@ it is never seen "is almost as good as eliminating the complexity entirely."
 
 ## Change history as a stand-in for time spent
 
-The ranking by change frequency times complexity rests on no study, so it is
-this skill's judgement. The studies below bear on its ingredients
-and mostly measure defects, not how hard a design is to understand or change.
+The ranking by how often a part is touched times what a touch costs rests on
+no study, so it is this skill's judgement. The studies below bear on its
+ingredients and mostly measure defects, not how hard a design is to understand
+or change.
 
 - Graves and others, *IEEE TSE* 26(7), 2000 (abstract): in one large system,
   "the number of times code has been changed is a better indication of how
@@ -41,16 +41,15 @@ and mostly measure defects, not how hard a design is to understand or change.
 - Sjøberg and others, *IEEE TSE* 39(8), 2013 (abstract): file size and the
   number of changes explained almost all modelled variation in effort. Limit: 6
   developers, 298 files.
-- Tornhill and Borg, TechDebt 2022 (full text, nearly all): in 39 proprietary
+- Tornhill and Borg, TechDebt 2022: in 39 proprietary
   codebases, low-quality code had 15 times more defects and took 124% more
   development time. Limits: the score comes from the first author's company's
   tool, the data cover 6 to 12 months, and the study shows association and does
   not test change frequency.
 
-Three of these studies compare history with size and favour history. Absolute
-churn predicted poorly and churn relative to size predicted well (Nagappan and
-Ball). This skill's reading: absolute churn is a close relative of a raw commit
-count.
+Three of these studies compare history with size and favour history. In this
+skill's reading, absolute churn (Nagappan and Ball) is a close relative of a
+raw commit count.
 
 ## Three symptoms
 

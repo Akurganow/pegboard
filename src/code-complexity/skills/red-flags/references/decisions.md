@@ -77,8 +77,6 @@ Chapter 10 gives three techniques and one answer for the rest.
    and abort (§10.8).
 
 The book ranks the first above the other two and no further (§10.10, 2e).
-This skill's reading: masking and aggregation are alternatives that fit
-different shapes of problem.
 The chapter also names the opposite failure, an "over-defensive style where
 anything that looks even a bit suspicious is rejected with an exception"
 (§10.2, 1e).
@@ -90,12 +88,6 @@ each major design decision: design it twice" (§11, 2e). Pick approaches that
 are "radically different from each other", even when only one seems reasonable,
 then list the pros and cons of each. "The most important consideration for an
 interface is ease of use for higher level software."
-
-Nygard's decision-record template has a title and four parts, in this order:
-Context, Decision, Status (proposed, accepted, deprecated or superseded) and
-Consequences ("All consequences should be listed here, not just the 'positive'
-ones"), and he wants each record "one or two pages long" (Nygard,
-"Documenting Architecture Decisions", 2011).
 
 ## Comments and names
 
@@ -109,6 +101,6 @@ Names: "Names should be precise" (§14.3 title). The flags Vague Name and Hard t
 Pick Name are the tests. The second edition's §14.6, "A different opinion: Go
 style guide", gives the opposite view. Gerrand: "long names obscure what the
 code does" ("What's in a name?"). Ousterhout: readability "must be
-determined by readers, not writers" (§14.5, 1e). He agrees with one rule: "The
-greater the distance between a name's declaration and its uses, the longer the
-name should be."
+determined by readers, not writers" (the first edition's §14.5). He agrees
+with one rule: "The greater the distance between a name's declaration and its
+uses, the longer the name should be."

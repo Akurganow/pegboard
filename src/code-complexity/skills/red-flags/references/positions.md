@@ -27,8 +27,7 @@ evidence that was read.
 
 Ousterhout: the advice in *Clean Code* on method length "is so extreme that it
 encourages programmers to create teeny-tiny methods that suffer from both
-shallow interfaces and entanglement" (Method Length). The book's rule is depth
-before length.
+shallow interfaces and entanglement" (Method Length).
 
 Martin: "It is certainly possible to over-decompose code", and he decides how
 far to go by the rule that a method should do "One Thing" (Method Length).
@@ -99,8 +98,8 @@ given. No text of the other side was read, so none is quoted.
 - **Getters and setters.** They "are shallow methods (typically only a single
   line), so they add clutter to the class's interface without providing much
   functionality" (§19.6, 1e).
-- **Over-defensive exceptions.** The book warns against an "over-defensive style where anything that looks
-  even a bit suspicious is rejected with an exception" (§10.2, 1e).
+- **Over-defensive exceptions.** The book warns against rejecting with an
+  exception anything that looks even a little suspicious (§10.2).
 
 ## What the evidence read says
 

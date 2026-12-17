@@ -4,9 +4,8 @@ This file says what a flag looks like in code and quotes the book's own test
 where it gives one. Every "Look for" is this skill's reading, not the book's.
 "1e" or "2e" after a quotation names the edition whose wording is quoted.
 
-The book's list is its selection, and its chapters name other flags. A flag is
-a symptom, and a symptom can have a reason. The book does not number the
-flags.
+The book's list is its selection, and its chapters name other flags. The book
+does not number the flags.
 
 ## Shallow Module
 
@@ -77,7 +76,8 @@ holds one specific thing.
 
 Look for a name the author changed twice. The book: "If you find it difficult
 to come up with a name for a particular variable that is precise, intuitive,
-and not too long, this is a red flag" (§14.3, 1e).
+and not too long, this is a red flag. It suggests that the variable may not
+have a clear definition or purpose" (§14.3, 1e).
 
 ## Hard to Describe
 
