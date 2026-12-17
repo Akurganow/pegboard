@@ -132,6 +132,6 @@ section "Examples":
 - "Can new people add features quickly? Are there some unique mental models to
   learn?"
 
-The essay attaches no threshold to any of the three, and neither does this
-skill. The essay adds: "Involve junior developers in architecture reviews,
-they will help you to identify the mentally demanding areas."
+The essay attaches no threshold to any of the three. The essay adds: "Involve
+junior developers in architecture reviews, they will help you to identify the
+mentally demanding areas."

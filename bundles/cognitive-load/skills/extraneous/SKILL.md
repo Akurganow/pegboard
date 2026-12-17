@@ -68,10 +68,9 @@ assume.
 
 Collect what was observed, not what was felt. The intake is the three long-run
 questions of Artem Zakirullin's essay "Cognitive load is what matters" (the
-essay), worded in `references/patterns.md`, "The long-run questions": is an
-issue easy to reproduce and debug, can changes be made without fear of
-unknown unknowns, can new people add features without learning unique mental
-models.
+essay): is an issue easy to reproduce and debug, can changes be made
+without fear of unknown unknowns, can new people add features without learning
+unique mental models.
 
 When the code is at hand, follow the task yourself: open what the call or the
 change needs, and list every file, definition, branch condition and value you
@@ -135,13 +134,13 @@ explains. A place that fits no section is reported by its count.
 | Complex conditionals | a condition whose clauses the reader must remember. Move: named variables |
 | Nested ifs | a body that runs only when several enclosing conditions hold. Move: early returns |
 | Inheritance nightmare | a change that needs every ancestor and every overriding descendant. Move: composition |
-| Too many small methods, classes or modules | names and interfaces that take longer to learn than the bodies take to read. Move: a deeper module |
+| Too many small methods, classes or modules | a task that needs each module's job and all their interactions kept in mind. Move: a deeper module |
 | Responsible for one thing | a class extracted because a rule said so, not because a reader needed it |
 | Too many shallow microservices | a change that crosses a network boundary it did not need |
 | Feature-rich languages | a construct to look up where a plainer one would serve |
-| Business logic and HTTP status codes | a number or letter code standing for a business meaning. Move: self-describing strings |
+| Business logic and HTTP status codes | a number code standing for a business meaning. Move: self-describing strings |
 | Abusing DRY principle | a shared helper two callers bend in opposite directions, a library imported for one function. Move: a little copying |
-| Tight coupling with a framework | logic unreadable without knowing what the framework does around it. Move: the framework at the edge |
+| Tight coupling with a framework | logic unreadable without knowing what the framework does around it. Move: the framework used like a library |
 | Layered architecture | a call through ports, adapters and services that changes nothing. Move: remove the layer |
 | Domain-driven design | a vocabulary the code uses that its readers do not share |
 | Cognitive load in familiar projects | a team that finds the code simple because it knows it |
@@ -150,12 +149,10 @@ explains. A place that fits no section is reported by its count.
 
 When the user wants a number a tool can produce, read `references/measures.md`.
 Run that tool if you have a shell, otherwise count by hand by the measure's
-rules. Name the measure, its published default and its limit: Cognitive
-Complexity counts breaks in flow and nesting per function, Intrinsic
-Complexity Points budget a unit, and neither sees names, vocabulary or the
-distance between a fact and its use. Say what the studies support from the
-closing paragraph of "Studies of programmers" in
-`references/measures.md`, and nothing more. For whether code is hard for a
+rules. Name the measure and its published default, and say what it counts
+and what it does not see, from `references/measures.md`. Say what the studies
+measure and what none of them tests, from the closing paragraph of "Studies of
+programmers" in that file, and nothing more. For whether code is hard for a
 language-model agent, read its section "Language-model agents as readers of
 code".
 
@@ -195,3 +192,8 @@ whether the result was correct and the minutes of continuous confusion. One
 reader is an anecdote, and a person repeating the task has learned from the
 first time. Say what you did not see, such as files, measurements or
 the rest of the code base, when it limits the conclusion.
+
+Outside this skill: the design review of an interface, one change that must
+touch many places, a trade-off between load and a measured quality, the
+sequencing of a decided change, and many complaints with one unclear cause.
+Say so, and diagnose only the load.

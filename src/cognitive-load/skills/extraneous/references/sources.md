@@ -14,8 +14,16 @@
 # Sources
 
 The works the references rest on. Each entry names the work, says how much of
-it was read, "full text" or "abstract only", and says what rests on it.
+it was read where that limits a claim, and says what rests on it.
 Nothing is quoted from a work that was not read.
+
+The skill's own, resting on no source:
+
+- the order of the steps, and the count relative to a task and a reader;
+- the count of elements that must be related to one another;
+- the two structural tests, the tie-break and the team-built DSL rule;
+- the trace of a path through code;
+- the ranking by extraneous count times frequency.
 
 ## The practitioner essay
 
@@ -25,7 +33,8 @@ Nothing is quoted from a work that was not read.
   "Cognitive load in familiar projects", the figure of about forty minutes of
   confusion in the last of them, the long-run questions of its section
   "Examples", and its note on the informal sense of "cognitive load" in its
-  section "Cognitive load".
+  section "Cognitive load". The essay's text cites no study for its limit of
+  four.
 
 ## The theory
 
@@ -140,16 +149,6 @@ Nothing is quoted from a work that was not read.
   We Extend the Reverse Cohesion Effect to Programming Contexts?",
   Proceedings of the 47th Annual Conference of the Cognitive Science Society,
   2025. Full text. The finding on reverse cohesion is from its abstract.
-- Lucian Gonçales, Kleinner Farias, Bruno da Silva and Jonathan Fessler,
-  "Measuring the Cognitive Load of Software Developers: A Systematic Mapping
-  Study", ICPC 2019, pp. 42-52. Abstract only. A map of how developers' load
-  is measured.
-- Marvin Wyrich, Justus Bogner and Stefan Wagner, "40 Years of Designing Code
-  Comprehension Experiments: A Systematic Mapping Study", *ACM Computing
-  Surveys* 56(4), 2023, pp. 1-42. Full text of the preprint, not the journal
-  version. A map of code comprehension experiments. A corrigendum to the
-  journal version was not read, so the count of 95 experiments is the
-  preprint's.
 
 ## Language-model agents as readers of code
 

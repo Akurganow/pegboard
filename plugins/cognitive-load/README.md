@@ -1,6 +1,6 @@
 # cognitive-load
 
-Separates the cognitive load a task needs from the load a code base's structure adds, and names the change that removes the second.
+Separates the cognitive load a task needs from the load the structure adds, and names the change that removes the second.
 
 ## Usage
 
@@ -19,16 +19,15 @@ It asks only what the code cannot say, at the end.
 
 ## What's inside
 
-One skill, `extraneous`, sorts what a reader must hold into what the task needs
-and what the structure adds, and names the change that removes the second. It
+One skill, `extraneous`, diagnoses why a task is hard for its reader. It
 rests on Artem Zakirullin's essay "Cognitive load is what matters" and on
 cognitive load theory as Sweller, van Merriënboer and Paas state it in
 "Cognitive Architecture and Instructional Design: 20 Years Later". Its references cover:
 
 - the working definitions of the theory with primary citations, and where the theory stops;
-- the essay's catalogue, quoted, with the skill's own notes marked;
+- the essay's catalogue in its order, with the skill's own notes marked;
 - Cognitive Complexity, Intrinsic Complexity Points, studies of programmers, and studies of language-model agents as readers of code;
-- the works the skill rests on, and whether the full text or only the abstract of each was read.
+- the works the skill rests on, and how much of each was read.
 
 ## Data and network
 
@@ -46,7 +45,7 @@ complexity tool. It writes no file and sends nothing.
 - The published measures do not see names, vocabulary or the distance between a fact and where it is used.
 - One test reader after a change is an anecdote, not a measurement.
 - The skill cannot say that the structures it names cost a language-model agent what they cost a newcomer.
-- The skill does not judge whether an interface hides enough, weigh load against a measured quality such as speed, or trace many complaints to one cause.
+- The skill does not review the design of an interface, handle one change that must touch many places, weigh load against a measured quality such as speed, sequence a decided change, or trace many complaints to one cause.
 
 ## License
 

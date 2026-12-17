@@ -45,15 +45,11 @@ to the person: "Element interactivity can be determined only by counting the
 number of interacting elements with which people at a particular level of
 expertise are likely to deal" (p. 261).
 
-The 1998 paper assumed that element interactivity matters for intrinsic load.
-Sweller (2010, abstract) calls it "the basic, defining mechanism of intrinsic
-cognitive load" and adds that it "underlies extraneous cognitive load as
-well". The 2019 paper says that "In 1998, it was assumed that element
-interactivity only was relevant to intrinsic cognitive load" (p. 264).
+Sweller (2010, abstract) calls element interactivity "the basic, defining
+mechanism of intrinsic cognitive load" and adds that it "underlies extraneous
+cognitive load as well". The 2019 paper says that "In 1998, it was assumed that
+element interactivity only was relevant to intrinsic cognitive load" (p. 264).
 
-This skill's reading: the skill counts the elements a reader must
-relate to one another to do the task at one place, in units that reader
-already holds as one. Elements that can be taken one at a time do not add.
 The 2010 abstract draws the line the skill sorts by: element interactivity
 is either "essential to the task at hand" or "a function of instructional
 procedures".
@@ -115,13 +111,11 @@ This skill's reading, an inference and not a finding on code:
   reader holds as one schema costs one chunk, and the same code costs a
   newcomer several.
 - Code reading does not block recoding the way the experiments behind the
-  four do, so four is not a budget to count code elements against. The
-  skill states no element budget.
+  four do, so four is not a budget to count code elements against.
 - Experience can also hurt. Hansen, Goldstone and Lumsdaine (2013,
   abstract) report that experience "may hurt performance significantly when
   underlying assumptions about related code statements are violated".
-  The author of code therefore judges its load poorly, and a newcomer is the
-  default reader.
+  The author of code therefore judges its load poorly.
 
 ## Three effects, used by analogy
 
@@ -131,20 +125,18 @@ seventeen. The skill uses three, each as an analogy for code. Each was
 established on instructional material for learners, not on code, so each use
 below is this skill's reading.
 
-- **Worked-example effect.** First reported by Sweller and Cooper (1985,
-  *Cognition and Instruction* 2, 59-89; date from the 2019 Table 1). The 2019
+- **Worked-example effect.** First reported by Sweller and Cooper (1985). The 2019
   paper says that "studying worked examples may facilitate knowledge
   construction and transfer performance more than actually solving the
   equivalent problems", and that "Worked examples are less effective for
   high-expertise learners" (p. 265). For code: a solved example beside an
   interface should spare a first-time caller the search that reading the
   reference alone demands.
-- **Split-attention effect.** First reported by Tarmizi and Sweller (1988,
-  *Journal of Educational Psychology* 80, 424-436; date from the 2019 Table
-  1). The 2019 account: "Learners must mentally integrate the two sources of
-  information in order to understand the solution, a process that yields a
-  high cognitive load and hampers learning". The remedy is "physically
-  integrating the diagram and the solution statements" (p. 268). The 1998
+- **Split-attention effect.** First reported by Tarmizi and Sweller (1988). The 2019
+  account: "Learners must mentally integrate the two sources of information in
+  order to understand the solution, a process that yields a high cognitive load
+  and hampers learning". The remedy is "physically integrating the diagram and
+  the solution statements" (p. 268). The 1998
   paper calls the load extraneous because it "occurs purely because of the
   particular format conventionally used" (p. 278). For code: the fact a reader
   needs sits in another file, a wiki page, a sheet or a configuration, and
@@ -168,11 +160,9 @@ this skill rests on tests that case.
 
 Zakirullin's essay, in its section "Cognitive load", uses the term "in an
 informal sense" and says "we don't know enough about where it does and
-doesn't match" the scientific concept. This skill's reading: "load" means what
-a reader must keep in mind to do a task.
+doesn't match" the scientific concept.
 
 A review of the theory in computing education found that authors
 "predominantly cite old versions of the theory" and that "hypotheses phrased
 in terms of cognitive load components are rare" (Duran, Zavgorodniaia and
-Sorva 2022, abstract). This skill's reading: no effect is cited as if it had
-been shown on code.
+Sorva 2022, abstract).

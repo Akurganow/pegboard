@@ -29,8 +29,8 @@ and claims no validation.
 
 Validation: Muñoz Barón, Wyrich and Wagner, ESEM 2020, a random-effects
 meta-analysis of 10 earlier studies, 427 snippets, about 24,000 human
-evaluations. The abstract reports a positive correlation with comprehension
-time and subjective ratings, and "mixed results" for correctness. Weighted mean
+evaluations. The abstract reports a correlation with comprehension time and
+with subjective ratings, and "mixed results" for correctness. Weighted mean
 correlations:
 
 | Variable | Studies | Snippets | Range | Weighted mean |
@@ -74,11 +74,8 @@ which neither Miller nor Cowan measured. It is a hand count per unit.
 | da Costa and others, 2026 | eye tracking, 32 Java novices, extract vs inline method | abstract: extraction cut time by up to 78.8% in two tasks and raised it by up to 166.9% in simpler ones; novices switched between call sites and extracted methods even with meaningful names. Bears on "Too many small methods" |
 | Harsch, Bye, Rus, Kendeou, Cognitive Science Society 2025 | novices and experts; a text-comprehension effect in which cohesion helps novices and not experts | abstract: "fail to find robust evidence for a reverse cohesion effect" in code |
 
-Three more are maps and give no finding about code. Gonçales and others, ICPC
-2019: 33 of 2,612 articles on measuring developers' load, 55% using EEG.
-Wyrich, Bogner and Wagner, *ACM Computing Surveys*, 2023: 95 code
-comprehension experiments from 1979 to 2019. Duran, Zavgorodniaia and Sorva,
-2022: how computing-education papers use the theory.
+One more is a map and gives no finding about code: Duran, Zavgorodniaia and
+Sorva, 2022, on how computing-education papers use the theory.
 
 None of these studies tests a named cognitive load effect (split attention, worked
 example, expertise reversal) on code reading, and none measures intrinsic,
