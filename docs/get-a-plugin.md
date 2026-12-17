@@ -30,6 +30,9 @@ codex plugin add <name>@pegboard
 
 CI installs it on Ubuntu, macOS and Windows.
 
+A package that carries hooks, such as `prose-discipline`, runs them in Codex only after you review and trust them.
+Codex asks again after each release, because a release changes the installed package.
+
 ## Oh-My-Pi
 
 ```

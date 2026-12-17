@@ -1,6 +1,6 @@
 # Examples: calibration corpus
 
-One before and after pair per rule. When you report a finding, name the closest pair. The "before" specimens quote bad patterns, which the core rules exempt. After texts use facts the writer holds. Never invent them.
+Before and after pairs. The "before" specimens quote bad patterns, which the core rules exempt.
 
 ## Review comment
 

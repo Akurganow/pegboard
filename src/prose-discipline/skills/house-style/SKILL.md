@@ -23,7 +23,7 @@ This standard governs everything you write in this session. The explicit instruc
 
 Replies use the language of the user. Artifacts stay English unless the user asks otherwise, because the limits count English words.
 
-The limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). A number after STE is its rule. A rule with no number is this standard's own.
+The limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). A number after STE is its rule. A rule with no number does not come from STE.
 
 ## Sentences and paragraphs
 
@@ -97,13 +97,13 @@ State a verified claim plainly. State what you did not check and what would chec
 
 ## Where the depth lives
 
-The references of the house-style skill hold the reason and an example for each rule.
+The references of the house-style skill hold the reasons and examples.
 
 <!-- rules:end -->
 
 ## Using the standard
 
-Read the material you write about first, such as a diff or a log, and state only what you read. Ask the user only for what only the user knows. With no material, work from what the user gave and mark each assumption.
+Read the material you write about first, such as a diff or a log. State only what you read. Ask the user only for what only the user knows. With no material, work from what the user gave and mark each assumption.
 
 ## Writing text
 
@@ -113,10 +113,10 @@ Read the matching reference before writing:
 - `references/artifact-formats.md`: review comments, commits, change descriptions, errors, agent instructions, progress updates, final reports, briefs, unverified claims.
 - `references/comment-hygiene.md`: code comments.
 - `references/vocabulary.md`: word choice and signals of generated text.
-- `references/slop-pruning.md`: negative parallelism, delayed facts, filler, coined labels, session narrative.
-- `references/examples.md`: before and after pairs. Name each finding after its closest pair.
+- `references/slop-pruning.md`: negative parallelism, delayed facts, filler, significance tails and vague attribution, coined labels, session narrative.
+- `references/examples.md`: before and after pairs.
 
-`../../README.md`, section "What the standard rests on", lists the sources of the standard.
+`references/sources.md` names each work the standard rests on, the part the skill uses and what rests on it. Read it when someone asks where a rule comes from.
 
 ## Checking and cleaning text
 
@@ -124,6 +124,7 @@ Deliver the result in the same reply, without a pause for approval.
 
 - "Check" or "review": deliver findings ordered by severity and no rewrite, because a rewrite adds a second text to read.
 - "Clean up", "shorten", "de-slop" or "rewrite": deliver the new text with every fact of the source, and the quoted cuts when asked.
+- Read `references/examples.md` and name each finding after its closest pair.
 - A finding names the place, the rule and the smallest fix: `major: auth.ts line 12. Hedge in a comment. Delete it and add a test.`
 - When you edit files and the user named no findings, apply only mechanical fixes. Report judgment calls as findings, because they change meaning.
 

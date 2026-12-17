@@ -265,6 +265,9 @@ The reasons built on these facts are in [About this repository's design](design.
 - A package skill has the qualified name `agent-plugin-<slug>-<hash>:<skill>`.
 - The hash is the first eight hex digits of the SHA-256 of the key.
   For a package directly under a plugins root, the key is `plugin.json`'s `name`.
+  `hermes plugins install` installs a package there under the manifest `name`.
+- The slug is the manifest `name` in lower case, with each character other than an ASCII letter, digit, `_` or `-` turned into `-`.
+  Hermes then strips leading and trailing `-` and `_`.
 - Hermes leaves plugin skills out of the system prompt's `<available_skills>` index.
 - The agent's `skills_list` tool shows the qualified name.
 - A package skill gets no slash command, because Hermes builds slash commands from skill directories only.
