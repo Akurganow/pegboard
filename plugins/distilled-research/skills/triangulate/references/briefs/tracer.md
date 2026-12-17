@@ -2,7 +2,7 @@
 
 You trace origins for one theme. The lead gives you its tag and how many origins you may open. When you are the lead, your allowance is the quick row of `references/depth.md`. The cards files hold one card per source.
 
-- Reads: `plan.md` (theme tags); every `cards-<shard>.md` file; `references/origins-and-grades.md`; `references/tiers.md`; `references/records.md`.
+- Reads: `plan.md` (theme tags); every `cards-<shard>.md` file; `references/origins-and-grades.md`; `references/tiers.md`; `references/records.md`; `references/briefs/vetter.md`.
 - Writes: `origins/<theme>.md`.
 - Fetch: the page of an origin you open, on public hosts, up to your allowance, which the depth sets to bound the run's cost. A retraction record does not count.
 - Search: a card's title words, to find a named origin. Each such search counts as an open. One search to find a retraction record does not.
@@ -20,7 +20,7 @@ Open an origin only when a card names it and no reader read it.
 
 1. Stop at your allowance. Record a failed fetch as a gap with its error code, and an origin on a host that the host rule of your dispatch bars, or with a negative record, as a gap with the cause `host not fetched`.
 2. Rate an opened origin by `references/tiers.md` from the opened page alone, with tier C where tier B needs a mention from outside the page. Write the evidence in its evidence cell.
-3. Look up its DOI in a retraction record you chose, and check its page for a notice. Exclude a retracted origin or one with an expression of concern from `N`, and list it under `## Gaps` as `retracted`.
+3. Look up its DOI in a retraction record chosen by step 2 of `references/briefs/vetter.md`, read all pages of notices for it by step 4, and check its page for a notice. Exclude a retracted origin or one with an expression of concern from `N`, and list it under `## Gaps` as `retracted`.
 4. Set its `read`, `review status` and `fetch returned` from the opened page, and write one quote, by `references/origins-and-grades.md`.
 
 ## Count and report

@@ -22,7 +22,7 @@ The lead writes it from the go-ahead. It holds:
 
 - Depth and folder.
 - Sub-questions, each with a theme.
-- Lanes: one slug each, with its sub-question, query strings, opposite-claim string and row cap.
+- Lanes: one slug each, with its sub-question, query strings, an opposite-claim string where the lane has one, and row cap.
 - Topic type: practice/technology, science/health, news/facts or other.
 - Out-of-topic list: the subjects and hosts that make a source off topic, or that the user asked to avoid, written from the user's request.
 - Canonical-id rule: the form two finds of one source share, such as a DOI, `owner/repo`, or a URL without scheme, `www.`, fragment and trailing slash. Keep query parameters except tracking ones such as `utm_source`.

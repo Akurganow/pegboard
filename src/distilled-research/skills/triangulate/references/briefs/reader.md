@@ -22,7 +22,7 @@ You read the primary text of the sources the lead assigns you and write one card
 | A host that the host rule of your dispatch bars, a host with a negative record, or a host on the plan's out-of-topic list | Fetch nothing. Write `Not read`, cause `host not fetched`. | none |
 | An error | Write `Not read` with the error code. | none |
 
-6. Stop at 3 fetches per source, counting failures and the open-access try. Write `Not read` for each file, section or fetch you skipped.
+6. Count failures and the open-access try as fetches. Write `Not read` for each file, section or fetch you skipped.
 7. Record the version read: commit, release, page date or paper version.
 
 ## Output format

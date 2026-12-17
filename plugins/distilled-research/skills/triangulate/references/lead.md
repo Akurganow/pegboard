@@ -1,7 +1,5 @@
 # Lead formats
 
-This file holds the formats of the files that the lead of a survey writes itself, and the effect of each verifier verdict.
-
 ## origins-index.md
 
 One line per cluster: id, theme, claim, `N`, `M`, `K`, best tier, traced origin ids and untraced source ids. Mark each measured origin with its tier and review status, and copy the `all opinion` mark.
@@ -16,7 +14,7 @@ It holds these lists, copied from the files, each entry with its reason: exclude
 
 ## Verifier verdicts
 
-Only a survey has an independent verifier. Each verdict applies to the point's row in `distillate.md`.
+Each verdict applies to the point's row in `distillate.md`.
 
 | Verdict | Effect |
 | :-- | :-- |
@@ -24,4 +22,4 @@ Only a survey has an independent verifier. Each verdict applies to the point's r
 | lowered | Replace the grade, `N`, `M`, `K` and best tier with the verifier's values. The verifier derives the grade from the grade table, and it is Not established only when `N` = 0. |
 | unsupported | The grade is Not established. |
 
-A Contested point keeps its grade on `supported`. On `lowered`, it stays Contested when both positions still rest on different traced origins in the verifier's values, and its claim text narrows. Otherwise the verifier's grade stands for the one position left.
+A Contested point keeps its grade on `supported`. On `lowered`, it stays Contested when the Contested row of the grade table still fits in the verifier's values, and its claim text narrows. Otherwise the verifier's grade stands for the one position left.

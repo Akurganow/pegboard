@@ -16,7 +16,7 @@ Depth applies to survey mode only and sets how wide it searches and how many chi
 
 ## Rules for every depth
 
-- The verifier always runs when child tasks exist, because it is the only check on the grades that starts with no context from the run. Without child tasks, the check is a shared-context check.
+- The verifier always runs when child tasks exist.
 - Kept sources never exceed lanes x rows. A row cut by a lane's row cap goes to the overflow-leads list.
 - Readers allowed = ceiling − collectors − vetters − tracers − 1 verifier.
 - At quick depth an origin that the lead cannot date from the cards is a gap. Standard and deep have one tracer per theme, with at most 6 themes at standard and 8 at deep, so that tracers leave readers a share of the ceiling.

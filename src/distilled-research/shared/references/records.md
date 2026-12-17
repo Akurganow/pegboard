@@ -35,17 +35,17 @@ A record fits only when it meets all five tests.
 
 | Status | Meaning |
 | :-- | :-- |
-| `listed` | A fitting record returned an entry. Show it as found. |
+| `listed` | A fitting record returned an entry, shown as found. |
 | `no-record` | A fitting record answered and holds no entry. |
 | `error(code)` | The call failed with this code, such as 403. It is never `no-record`, because a failed call says nothing about the source. |
 | `skipped` | The harness refused the call, or no tool was available. |
 | `not looked up` | The host is private, internal, intranet or IP-literal. |
-| `not checked` | No fitting record was found for this kind and place. Say which kinds you searched for. |
+| `not checked` | No fitting record was found for this kind and place. The kinds searched for are named. |
 
 ## Rules
 
 - Only `listed` says anything about a source.
-- A negative record is a `listed` entry that rates the source unreliable or blacklists it. Name the source with its record. It gives no support to a point, because the record already rates it.
+- A negative record is a `listed` entry that rates the source unreliable or blacklists it. The reply names the source with its record. It gives no support to a point, because the record already rates it.
 - A retraction record can omit a notice, so `no-record` does not prove a paper stands.
-- A refusal is a decision of the user or the harness, so a refused call is not retried through another route. A record that answers with a bot check or a 403 has refused the call.
+- A call is refused when the user or the harness refuses it, or when a record answers with a bot check or a 403.
 - The user's list of hosts to avoid or prefer is honoured. A page that a redirect brought from an avoided host is discarded.

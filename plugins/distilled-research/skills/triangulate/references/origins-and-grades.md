@@ -34,14 +34,14 @@ Counts legend text: `N (M) + K: N is independent origins. M is measurements amon
 
 ## Literal quote
 
-A quote is literal in two cases only: the fetch tool returned the page's own text, or the quote is copied from text the user pasted. When the tool returned a summary or rewrite, the quote starts with `paraphrase:`, whatever quote marks the summary shows. When you cannot tell, mark `paraphrase:`.
+A quote is literal in two cases only: the fetch tool returned the page's own text, or the quote is copied from text the user pasted. When the tool returned a summary or rewrite, the quote starts with `paraphrase:`, whatever quote marks the summary shows. So does a quote whose kind cannot be told.
 
 ## Pasted sources
 
 A pasted excerpt is not a page the run opened, because anyone can paste a fabricated one with a made-up URL.
 
 - A pasted source whose URL or DOI opens a page that holds the quoted words counts like any other source. Otherwise it stays "as pasted".
-- An as-pasted source has its author, date and URL "as pasted, not confirmed". For the Traced origin row, its identity and date as pasted stand in for an opened page.
+- For the Traced origin row, an as-pasted source's identity and date as pasted stand in for an opened page.
 - An as-pasted source may count toward `N` and never toward `M`, because a measurement counts only when the run read it at its source. So no point reaches Established on pasted text alone. The reply marks such sources and points.
 
 ## Grade table
@@ -53,5 +53,5 @@ The rows apply in order, and the first row that fits sets the grade. The ladder,
 | Contested | Two positions rest on different traced origins, at least one side tier A or B or measured. A finding that only narrows the claim edits the claim text instead. | Contested: independent origins on both sides, at least one side tier A, tier B or measured. It is no rank and does not weigh the sides. |
 | Established | At least one claim row is not `opinion`. `N` >= 3. `M` >= 1 from tier A, or on a topic other than science or health from tier A or B. On a science or health topic, a measurement from an unreviewed preprint counts as tier B. Without an independent verifier the reply shows it as Probable. | Established: three or more independent origins, one a tier A or B measurement, and the verifier agreed. On a science or health topic the measurement is tier A and no unreviewed preprint. |
 | Probable | At least one claim row is not `opinion`. `N` >= 2 with a tier A or B origin. | Probable: two or more independent origins, one from a tier A or B source. |
-| Tentative | `N` >= 1 and no row above fits. Every point whose claim rows are all `opinion` lands here. | Tentative: one origin, an opinion, or only lower-tier origins. |
+| Tentative | `N` >= 1 and no row above fits. A point whose claim rows are all `opinion` goes no higher than this row. | Tentative: one origin, an opinion, or only lower-tier origins. |
 | Not established | `N` = 0, or the point has no cluster ids. | Not established: no independent origin was traced, or the verifier found the point unsupported. |

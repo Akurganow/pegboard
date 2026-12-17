@@ -16,8 +16,8 @@ You start with no context from the run, so you do not share the lead's mistakes.
    - it is an opened origin whose quote in `origins/<theme>.md` is `paraphrase:` or missing;
    - its card shows `read` as `as pasted`.
 4. Pick up to two clusters per theme, or all when it has fewer, and re-derive each from the cards and `origins/<theme>.md`.
-5. For each sampled cluster, find one claim row quote in its source section and confirm it supports the claim. A cluster with only `snippet` claims has no quote: record "no quote", report the cluster as unchecked and invent none.
-6. Fetch the pages of up to five checked quotes, from the highest-graded points, and judge each by this table.
+5. For each sampled cluster, find one claim row quote in its source section and confirm it supports the claim.
+6. Fetch the pages of the quotes you checked, and judge each by this table.
 
 | Fetch gives | Result | Effect on the recount |
 | :-- | :-- | :-- |
@@ -42,4 +42,4 @@ One row per point: point, verdict, your counts (`N`, `M`, `K`, best tier), the l
 
 ## Check before reporting
 
-Confirm every point has one verdict and no row raises a grade. Confirm each theme has up to two sampled clusters, each with one quote or the note "no quote".
+Confirm every point has one verdict and no row raises a grade. Confirm each theme has up to two sampled clusters, each with one quote.

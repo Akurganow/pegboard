@@ -1,6 +1,6 @@
 # Vetter brief
 
-You vet the source rows assigned to you, by a lead that started you as a child task or by the user's own list. In the main thread, reply with the rows and ignore the Writes line.
+You vet the source rows assigned to you, by a lead that started you as a child task or by the user's own list. In the main thread, return the rows to the step that sent you here.
 
 - Reads: every candidates file that holds your rows, or the user's list; `references/records.md`; `references/tiers.md`. When a lead dispatched you, also `plan.md`, and `pasted-<id>.md` for a pasted source.
 - Writes: `vet-<shard>.md` when a lead dispatched you. Otherwise nothing.
@@ -20,7 +20,7 @@ A candidates file is `candidates-<lane>.md` or `candidates-user.md`, with the co
    - Test each candidate by the tests of `references/records.md`, and look the source up in the records that pass.
    - Reuse the choice for every source of that kind and place.
 3. Word each row's one check from outside, a search for mentions of the source made outside it, with the hostname alone. Reuse it for other rows on that host, except for a row on a code forge or another host that serves many sources: that row's search uses the source's title alone.
-4. Look each row up in each chosen record by an identifier `references/records.md` allows, one per lookup. Read all pages of notices for that identifier. Take the DOI from the row or its URL. A lookup that needs a DOI the row lacks waits for step 5. Do not retry a refused call through another route. Do not work around a bot check or a 403: mark `error(403)` and move on.
+4. Look each row up in each chosen record by an identifier `references/records.md` allows, one per lookup. Read all pages of notices for that identifier. Take the DOI from the row or its URL. A lookup that needs a DOI the row lacks waits for step 5. Do not retry a refused call through another route. For a bot check or a 403, mark `error(403)` and move on.
 5. Fetch the source page once, and for a repository its repository page on the same host. When the page gives a DOI the row lacked, run the step 4 lookups for it now.
    - A pasted source has its text in `pasted-<id>.md` or the attachment its `url` names. Fetch its URL or DOI once if it has one. If the page opens and holds the quoted words, vet it like any source. Otherwise rate it from the pasted text by `references/tiers.md` and write "as pasted, not confirmed" in `reason`.
    - On a host that is `not looked up` or has a negative record, fetch nothing and skip step 6: set `keep` = `no`, reason `host not fetched`.
