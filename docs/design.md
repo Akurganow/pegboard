@@ -22,6 +22,7 @@ No client reads `src/`, and no catalogue points into it.
 A client manifest could not hold the metadata, because that client would load the source.
 `tools/build.sh` writes `bundles/<name>/`, `plugins/<name>/` and the four catalogues from `src/`.
 `tools/regenerate.sh` fills the README regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
+The builder copies a package README into both builds without its region markers, because only `tools/regenerate.sh` reads them and it reads `src/`.
 The builder is a separate script because the release job runs it alone, and that job has `jq` and no Node.js, which `doctoc` needs.
 CI runs `tools/regenerate.sh` and fails when the tree then differs from the commit.
 The failure message names the command that repairs it.
@@ -85,9 +86,10 @@ A client that implements Agent Plugins 1.0.0 can load `plugins/<name>` directly.
 The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
 So [Get a plugin](get-a-plugin.md) has a section for each client, with its install command where one is known.
-A package README links to that page and holds no install command.
-The README of a package submitted to the Anthropic plugin directory also names no file and holds no code block.
-The directory scans only a submission's plugin folder, and its finding "Commands in the plugin's text" can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
+A package README points to that page and holds no install command.
+The README of a package submitted to the Anthropic plugin directory names the page in words: it holds no link and no code block, and it names no file.
+The directory scans only a submission's plugin folder, and its findings on commands and web addresses can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
+The listing shows a link to the repository, where the root README links to that page.
 
 ## The listing icon is uploaded, not shipped
 

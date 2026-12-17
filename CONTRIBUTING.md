@@ -145,6 +145,8 @@ gives the reasons.
 A generated region sits between two comments, `<!-- <region>:start -->` and
 `<!-- <region>:end -->`. A table of contents sits between doctoc's
 `START doctoc` and `END doctoc` comments. Never edit inside either pair.
+The builder leaves the region comments out of the README it copies into a
+build.
 
 ### Run the conformance check
 
