@@ -52,6 +52,7 @@ src/<name>/                       the hand-written source; no client reads it
   source.json                     name, version, description and the other metadata
   icon.svg                        the listing icon's source, uploaded in the directory portal
   README.md                       what the plugin does and how to use it
+  NOTICE                          optional: material quoted under another license, appended to the built LICENSE
   CHANGELOG.md                    written by the release
   skills/<skill>/SKILL.md         a skill, Agent Skills format
   skills/<skill>/references/      files the skill reads when a step needs them

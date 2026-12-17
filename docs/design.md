@@ -15,6 +15,7 @@ So one package has three client manifests and four catalogues, and each repeats 
 Every build carries its own `LICENSE`.
 A package installs alone, and Agent Plugins 1.0.0 §4.1 keeps every path it supplies inside its root.
 So each build carries its own copy, not a path to a root file.
+A package that quotes material under another license has a hand-written `src/<name>/NOTICE`, and the builder appends it to that package's `LICENSE`, because such a license asks for its text or its address and the package text holds no address.
 
 A copy kept by hand drifts from its source, and nothing notices until a reader does.
 So each package has one hand-written source, `src/<name>/`, and its `source.json` is the only source of the package's metadata.
