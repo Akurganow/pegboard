@@ -84,7 +84,8 @@ rule only says that it happens and that the schema does not bend.
 The rules that decide whether a client loads a package at all:
 
 - `src/<name>/` is the hand-written source of a package, and no client reads
-  it. `tools/build.sh` writes two committed builds from it, and
+  it. A file under `src/<name>/shared/` is copied into each skill of the
+  package at the same path. `tools/build.sh` writes two committed builds from it, and
   `tools/regenerate.sh` runs the builder last. A build is never edited by
   hand. CI runs the same scripts and fails on any difference, so a hand edit
   does not merge.

@@ -21,8 +21,11 @@ So each package has one hand-written source, `src/<name>/`, and its `source.json
 No client reads `src/`, and no catalogue points into it.
 A client manifest could not hold the metadata, because that client would load the source.
 `tools/build.sh` writes `bundles/<name>/`, `plugins/<name>/` and the four catalogues from `src/`.
-`tools/regenerate.sh` fills the README regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
-The builder copies a package README into both builds without its region markers, because only `tools/regenerate.sh` reads them and it reads `src/`.
+`tools/regenerate.sh` fills the regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
+The builder copies a package README and each Markdown file of a skill into both builds without region markers or `doctoc`'s comments, because only `tools/regenerate.sh` reads them and it reads `src/`.
+It writes each entry of a table of contents as its title alone, because the text of a package holds no link (`.agents/rules/package-text.md`).
+A file that two skills of one package read stands once under `src/<name>/shared/`, and the builder copies it into each skill, so no skill reads outside its own folder.
+`src/distilled-research/rules/source-rules.md` is the one source of the rules on sources that both skills of that package apply, and `tools/regenerate.sh` writes it into a region of each `SKILL.md`.
 The builder is a separate script because the release job runs it alone, and that job has `jq` and no Node.js, which `doctoc` needs.
 CI runs `tools/regenerate.sh` and fails when the tree then differs from the commit.
 The failure message names the command that repairs it.
@@ -159,7 +162,7 @@ It states facts, as Claude Code advises for hook text ([Claude Code](clients.md#
 
 Hermes loads no hooks and no `rules/` from a package ([Hermes](clients.md#hermes)).
 So `skills/house-style/SKILL.md` carries the full rules in a generated region.
-The package README shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` computes from the manifest `name`.
+`docs/get-a-plugin.md` shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` computes from the manifest `name`.
 
 A Hermes native plugin could add a system-prompt section, but it needs `plugin.yaml` and an `__init__.py` ([Hermes](clients.md#hermes)).
 When a directory holds both manifests, Hermes loads the native one and skips the portable `plugin.json`.

@@ -55,6 +55,7 @@ src/<name>/                       the hand-written source; no client reads it
   CHANGELOG.md                    written by the release
   skills/<skill>/SKILL.md         a skill, Agent Skills format
   skills/<skill>/references/      files the skill reads when a step needs them
+  shared/                         files that every skill of the package reads, copied into each
 src/prose-discipline/rules/       the full rules, with the marked short form the hooks print
 bundles/<name>/                   generated; one tree with a manifest folder per client
   .claude-plugin/plugin.json      Claude Code, and OpenClaw when no Codex manifest exists
@@ -69,7 +70,7 @@ plugins/<name>/                   generated; the Agent Plugins 1.0.0 package
 .omp-plugin/marketplace.json      generated catalogue, read by Oh-My-Pi
 .cursor-plugin/marketplace.json   generated catalogue, read by Cursor
 tools/build.sh                    writes bundles/, plugins/ and the catalogues from src/
-tools/regenerate.sh               fills the README regions, then runs the builder
+tools/regenerate.sh               fills the regions and tables of contents, then runs the builder
 tools/regions.sh                  region helpers both scripts source
 tools/check-conformance.py        the conformance check
 tools/evals.py                    the post-release evals runner, with selftest and validate
@@ -97,7 +98,7 @@ before you push.
 ### Edit the source, then regenerate
 
 Edit `src/` only. `bundles/`, `plugins/`, the four catalogues and the
-generated regions of the READMEs come from it. Never edit one by hand, because
+generated regions come from it. Never edit one by hand, because
 the next run rewrites it and CI fails on the difference.
 
 [`tools/regenerate.sh`](tools/regenerate.sh) fills the regions and tables of
@@ -117,7 +118,7 @@ nothing to release.
 The script needs `jq`, Node.js with `npm`, and `shasum` or `sha256sum`. It
 installs doctoc from `tools/package-lock.json` when `tools/node_modules` does
 not match it. That install needs the npm registry. The builder needs `jq` and
-POSIX tools, so `bash tools/build.sh` runs alone when no README region changes.
+POSIX tools, so `bash tools/build.sh` runs alone when no region changes.
 
 Each package's listing icon is `src/<name>/icon.svg`, and no build ships it.
 To change the listing icon, render the SVG with
@@ -145,8 +146,8 @@ gives the reasons.
 A generated region sits between two comments, `<!-- <region>:start -->` and
 `<!-- <region>:end -->`. A table of contents sits between doctoc's
 `START doctoc` and `END doctoc` comments. Never edit inside either pair.
-The builder leaves the region comments out of the README it copies into a
-build.
+The builder leaves both kinds of comment out of the Markdown it copies into a
+build, and writes each entry of a table of contents as its title alone.
 
 ### Run the conformance check
 
@@ -225,7 +226,7 @@ package into each client that
 4. Write `source.json` with the nine fields that `tools/source.schema.json` requires, and no other.
 5. Make its `description` one sentence of at most 250 characters and 25 words.
 6. Set its `category` to the category of the closest package.
-7. Write `README.md` with the sections of the other package READMEs, in their order.
+7. Write `README.md` with the parts that `.agents/rules/package-text.md` names, in their order.
 8. Draw `icon.svg` as described in [Run the checks](#run-the-checks), and get the maintainer's approval of it.
 9. Put each skill in `skills/<skill>/SKILL.md` with `license: MIT` in its front matter.
 10. Add the package to the `[monorepo.packages]` table in `cog.toml`, with the `include` globs of the other entries.
@@ -237,9 +238,9 @@ A renamed package needs a seed tag too, carrying the version the package held
 under its old name. The maintainer pushes it on the last commit before the
 rename's pull request, so the release counts the rename's breaking commit.
 
-In a package README, link a file outside the package by its full GitHub URL,
-and a file inside it by a relative path. A package installs alone, and the
-Hermes catalogue renders its README at the pinned commit.
+The text of a package follows `.agents/rules/package-text.md`. It holds no
+link, no web address and no fenced block, because a package installs alone and
+a catalogue shows its files as they are.
 
 The seed tag carries the version in the package's `source.json`.
 [`release.yml`](.github/workflows/release.yml) refuses to release any package
