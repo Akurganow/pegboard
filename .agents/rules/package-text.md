@@ -9,8 +9,7 @@ This file owns the words inside a package.
 A package is read in three places that this repository does not control. An
 agent loads a skill and acts on it. A catalogue shows the README and the
 files as they are. A catalogue's automatic check reads every file for
-commands and addresses. Each rule below serves one of the three, and says
-which.
+commands and addresses. Each rule below serves one of the three.
 
 ## Every file of a package
 
@@ -69,7 +68,7 @@ catalogue shows it as the package's own page.
 - It holds at least 40 words outside block quotes. The Anthropic directory
   blocks a shorter README.
 - It holds no install step, no help or support part and no word on how to
-  contribute. The root README of the repository holds those once.
+  contribute. The root README of the repository and its `docs/` hold those once.
 - It holds no table of files, no path and no account of how a client loads the
   package. A reader of a listing cannot act on a path, and client behaviour
   belongs to `docs/`.
@@ -84,7 +83,7 @@ A skill is `SKILL.md` and the files under its own folder.
 
 - **The description is measured, so it changes only with a measurement.** It
   says what the skill does and when to use it, opens with the main use, and
-  stays within the Agent Skills limit of 1,024 characters. A review may name a
+  stays within the Agent Skills limit on its length. A review may name a
   defect in a description. A change to one needs an eval record, because the
   description decides whether a client loads the skill at all.
 - **The body is what every run needs.** It stays under 500 lines, with the
@@ -110,8 +109,7 @@ A skill is `SKILL.md` and the files under its own folder.
 - **The skill adds what the agent lacks.** A sentence that tells a capable
   agent what it already does is deleted.
 - **A statement names its source by author or title, and only one the
-  references hold.** The body says where the bibliography is and when to read
-  it.
+  references hold.**
 
 ## References
 
@@ -121,13 +119,12 @@ is followed: the steps of a mode or of a role that only some runs take, such
 as a brief for a child agent.
 
 - **One subject per file**, under a file name that says the subject.
-- **`SKILL.md` names every file.** It names a file of matter at the step that
-  needs it, and a branch procedure where the branch starts. A branch
-  procedure names the files of its own branch in the same way. A file of
+- **Every file is named, by `SKILL.md` or by the branch procedure that uses
+  it.** `SKILL.md` names a branch procedure where the branch starts. A file of
   matter sends the reader to no other file.
 - **A rule stands in one file.** Two references do not carry the same rule.
-- **A reference over 100 lines opens with a list of its sections**, written as
-  a plain list. An agent can read only the head of a long file.
+- **A long reference opens with a list of its sections**, which the
+  regeneration script writes. An agent can read only the head of a long file.
 - **Matter states and does not argue.** Its entries follow one pattern from
   entry to entry. It holds no step for the agent and no defence of a choice.
   An example illustrates and is marked as one. What the skill adds to its

@@ -57,6 +57,7 @@ src/<name>/                       the hand-written source; no client reads it
   skills/<skill>/references/      files the skill reads when a step needs them
   shared/                         files that every skill of the package reads, copied into each
 src/prose-discipline/rules/       the full rules, with the marked short form the hooks print
+src/distilled-research/rules/     the source rules, copied into both of its skills
 bundles/<name>/                   generated; one tree with a manifest folder per client
   .claude-plugin/plugin.json      Claude Code, and OpenClaw when no Codex manifest exists
   .codex-plugin/plugin.json       Codex, and OpenClaw
@@ -238,9 +239,7 @@ A renamed package needs a seed tag too, carrying the version the package held
 under its old name. The maintainer pushes it on the last commit before the
 rename's pull request, so the release counts the rename's breaking commit.
 
-The text of a package follows `.agents/rules/package-text.md`. It holds no
-link, no web address and no fenced block, because a package installs alone and
-a catalogue shows its files as they are.
+The text of a package follows `.agents/rules/package-text.md`.
 
 The seed tag carries the version in the package's `source.json`.
 [`release.yml`](.github/workflows/release.yml) refuses to release any package

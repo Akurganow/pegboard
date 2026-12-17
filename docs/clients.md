@@ -28,6 +28,8 @@ The reasons built on these facts are in [About this repository's design](design.
 - Claude Code namespaces a plugin skill by its plugin: `skills/review/` in `my-plugin` is `/my-plugin:review`.
   The bare `/review` also works unless another command already uses that name.
 - Skill descriptions sit in context, and a skill's full content loads only when it is invoked.
+- WebFetch, its page-reading tool, returns for most pages the answer of a separate model call and not the page's text.
+  `distilled-research` counts a quote as literal only from a page's own text, so a quote from such a page is a paraphrase.
 
 ### Always-on instructions
 
@@ -414,10 +416,10 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
   Its categories include install; download, web address, or link; and settings, credentials, hooks, or agents.
   Its list of files is not known to be complete.
 - A web address does not stop a plugin that has no live version.
-  Once the plugin is live, a web address can stop an update that changes its text, unless it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+  Once the plugin is live, the finding "Text changed in a plugin with commands" refuses an update that changes its text while a file holds a code block or a web address.
+  An address passes when it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+  The finding's list of files includes files the update did not change.
 - `claude plugin validate --profile directory` does not report that finding.
-- The finding "Text changed in a plugin with commands" refuses an update that changes the text of a live plugin holding a code block or a web address.
-  Its list of files includes files the update did not change.
   It also includes the top-level README and manifests whose only addresses stand in links and link fields, and whether those alone stop an update is not known.
 - A plugin's page in the directory shows a Source link to the repository.
 - For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".

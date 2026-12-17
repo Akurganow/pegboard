@@ -13,9 +13,9 @@
 #
 # replace_region skips a file with neither marker, so a region takes effect
 # once someone adds its markers. short_form and full_text fail on such a file,
-# because their callers need the region. Every operation stops on any other
-# mismatch: a lone marker, a duplicate, the end before the start, or a marker
-# line that ends in CR.
+# because their callers need the region. Every operation but without_markers
+# stops on any other mismatch: a lone marker, a duplicate, the end before the
+# start, or a marker line that ends in CR.
 #
 # The caller defines `die`, which must exit. replace_region also needs `WORK`,
 # a writable directory.

@@ -124,8 +124,7 @@ copy_readme() {
 # copy_skills NAME OUT: the package's skills under OUT/skills. Every file
 # under src/NAME/shared/ goes into each skill at the same path, because a
 # skill reads only its own folder and some clients copy that folder alone.
-# A shared file never replaces a file of the skill. Each Markdown file loses
-# its markers, as the README does.
+# Each Markdown file loses its markers, as the README does.
 copy_skills() {
   local skill file rel
   copy_into "src/$1/skills" "$2/skills"

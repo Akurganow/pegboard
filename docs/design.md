@@ -89,8 +89,7 @@ A client that implements Agent Plugins 1.0.0 can load `plugins/<name>` directly.
 The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
 So [Get a plugin](get-a-plugin.md) has a section for each client, with its install command where one is known.
-A package README points to that page and holds no install command.
-The README of a package submitted to the Anthropic plugin directory names the page in words: it holds no link and no code block, and it names no file.
+A package README holds no install step and names no page of this repository; `.agents/rules/package-text.md` owns what it holds.
 The directory scans only a submission's plugin folder, and its findings on commands and web addresses can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
 The listing shows a link to the repository, where the root README links to that page.
 
@@ -129,9 +128,8 @@ A package holds a second skill when one skill carried two jobs with different tr
 In `triz-thinking`, `ariz` walks ARIZ-85C, a nine-part algorithm that the matrix route never opens.
 `contradiction` keeps the matrix route, and hands a problem it did not crack to `ariz`.
 In `distilled-research`, `vet-sources` rates a list of sources on its own, in the main thread.
-`triangulate` runs the full research and reads the files `vet-sources` owns, so the two install together.
-`vet-sources` reads nothing from `triangulate`: the dependency runs one way.
-Its vetter brief defines the plan fields it reads, so the skill stands alone.
+`triangulate` runs the full research.
+Each of the two carries its own copy of the tiers, the record rules and the vetter brief, written once under `src/distilled-research/shared/`, so either stands alone.
 `toc-thinking` stays one skill.
 Its five trees form one sequence, and each tree's output is the next one's input.
 
@@ -383,7 +381,7 @@ A release runs only the sessions its changes can affect.
 `run` copies a session from the latest complete run of the same skill, client and repeat when the session's inputs are equal and it did not fail.
 The inputs of a session without the package are the client command, which holds the prompt, the model and the flags.
 A session with the package adds the package tree the client installs, less the manifests' `version`, README and LICENSE.
-The tree covers the whole package, because a skill reads its siblings' files: `triangulate` reads `../vet-sources/SKILL.md`, and Codex counts that read as a load of `vet-sources`.
+The tree covers the whole package, because a session loads the package as a whole: the description of every skill in it competes for the prompt, and its hooks and rule files apply to the session.
 So a release that changed only a README runs no session, and a skill edit reruns the sessions with the package of every skill in its package.
 The sessions without the package rerun when their prompt or the client command changes, or when the last run's session failed.
 When the fresh sessions ran on another model than the copied ones, the copied ones run again, so a record holds one model.
