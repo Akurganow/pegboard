@@ -119,7 +119,8 @@ nothing to release.
 The script needs `jq`, Node.js with `npm`, and `shasum` or `sha256sum`. It
 installs doctoc from `tools/package-lock.json` when `tools/node_modules` does
 not match it. That install needs the npm registry. The builder needs `jq` and
-POSIX tools, so `bash tools/build.sh` runs alone when no region changes.
+POSIX tools, so `bash tools/build.sh` runs alone when no region and no table of contents
+changes.
 
 Each package's listing icon is `src/<name>/icon.svg`, and no build ships it.
 To change the listing icon, render the SVG with

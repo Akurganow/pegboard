@@ -142,7 +142,8 @@ with or without access to the web.
   title, edition, publisher and year, and its ISBN where it has one. An
   article has its authors, title, journal, volume, issue, year and pages. A
   text published online has its author, title, the name of the site or
-  publisher, and its year. A standard has its body, number, title and issue.
+  publisher, and its year where the text gives one. A standard has its body,
+  number, title and issue.
 - **The entry says which part the skill uses**, by chapter, section, entry or
   page, and what in the skill rests on it.
 - **The entry says how much was read where that limits a claim**: the whole
