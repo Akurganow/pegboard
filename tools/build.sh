@@ -114,6 +114,15 @@ copy_into() {
   cp -R "$1" "$2" || die "cannot copy $1 to $2"
 }
 
+# copy_license NAME DEST: the repository's LICENSE, then src/NAME/NOTICE when
+# the package has one. A notice names material the package quotes under
+# another license, and holds the address that license asks for.
+copy_license() {
+  cp LICENSE "$2" || die "cannot copy LICENSE to $2"
+  [ ! -f "src/$1/NOTICE" ] || { printf '\n' >>"$2" && cat "src/$1/NOTICE" >>"$2"; } ||
+    die "cannot append src/$1/NOTICE to $2"
+}
+
 # copy_readme NAME DEST: the package README without its region markers. Only
 # tools/regenerate.sh reads the markers, and it reads src/.
 copy_readme() {
@@ -163,7 +172,7 @@ build_bundle() {
   project "$from" "$out/.cursor-plugin/plugin.json" \
     '{name, description, version, author: {name: .author.name}, homepage, repository, license, keywords}'
   copy_readme "$1" "$out/README.md"
-  copy_into LICENSE "$out/LICENSE"
+  copy_license "$1" "$out/LICENSE"
   if [ "$skills" = 1 ]; then
     copy_skills "$1" "$out"
   fi
@@ -184,7 +193,7 @@ build_agent_plugin() {
     '{"$schema": $schema, name, version, description, author, homepage, repository, license, keywords}' \
     --arg schema "$SCHEMA_ID"
   copy_readme "$1" "$out/README.md"
-  copy_into LICENSE "$out/LICENSE"
+  copy_license "$1" "$out/LICENSE"
   if [ -d "src/$1/skills" ]; then
     copy_skills "$1" "$out"
   fi
