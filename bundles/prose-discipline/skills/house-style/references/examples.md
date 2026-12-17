@@ -48,4 +48,4 @@ Before: "Hi team, a heads-up on the search outage: at about 09:20 UTC alerts fir
 
 After: "A full disk on the index node slowed search queries, which alerts flagged at about 09:20 UTC. We freed the space, and latency has been normal since 09:41 UTC."
 
-Cuts: "Hi team", "a heads-up on the search outage:", "we found that", "Thanks for hanging in there!". Dropping a fact, as in "Search is fixed.", is a `major` finding.
+Cuts: "Hi team", "a heads-up on the search outage:", "we found that", "Thanks for hanging in there!".

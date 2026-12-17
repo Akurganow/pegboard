@@ -4,9 +4,9 @@ Extends "Sentences and paragraphs" and "Keep the text whole" in the core rules, 
 
 ## The limits
 
-The limits are ASD-STE100 Issue 9 rules, without its approved-word lists. STE counts warnings and cautions in the 20-word limit (5.1) and lets two simultaneous actions share a sentence (5.2). It counts a hyphenated compound (8.7), a number, an abbreviation, an identifier, quoted text and a title as one word each (8.6). This standard adds the guard against choppy text, and lets the passive stand where the actor does not matter, which STE does not address.
+The limits are ASD-STE100 Issue 9 rules, without its dictionary of approved words. STE counts warnings and cautions in the 20-word limit (5.1) and lets two simultaneous actions share a sentence (5.2). It counts a hyphenated compound (8.7), a number, an abbreviation, an identifier, quoted text and a title as one word each (8.6). This standard adds the guard against choppy text, and lets the passive stand where the actor is unknown or does not matter, which STE does not address.
 
-The Inside GOV.UK blog asks for sentences of 25 words or fewer. Digital.gov sets no limit and asks for one idea per sentence. A study of screen-reader users (Kadayat and Eika, 2020, 21 participants, audio) found the best comprehension at 16 to 20 words.
+The limits are a convention with a source and rest on no measured optimum. The Inside GOV.UK blog asks for sentences of 25 words or fewer. Digital.gov sets no limit and asks for one idea per sentence. A study of screen-reader users (Kadayat and Eika, 2020, 21 participants, audio) found the best comprehension at 16 to 20 words.
 
 ## The guard against choppy text
 
@@ -20,4 +20,4 @@ Anthropic's Prompting Claude Fable 5.2 warns that a hard limit, such as 20 words
 - **Reasoning stays in a paragraph.** Bullets drop the connectives that carry the logic. They fit parallel items.
 - **Passive.** Rewrite "is handled by X" with X as the subject.
 - **Noun clusters.** Four nouns in a row hide which word governs. Established terms and component names are exempt.
-- **Punctuation.** Join a thought to its reason with a connective, because a dash there is a listed sign of generated text. A dash that grammar requires stays.
+- **Punctuation.** Join a thought to its reason with a connective, because a dash there is a signal of generated text. A dash that grammar requires stays.

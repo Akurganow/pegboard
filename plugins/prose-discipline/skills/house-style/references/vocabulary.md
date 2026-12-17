@@ -27,7 +27,6 @@ A signal prompts the question whether the sentence holds a fact. Delete the sent
 | "commendable", "meticulous", "intricate" | Liang et al., ICLR 2024 reviews: 9.8, 34.7 and 11.2 times likelier | 2024 |
 | "Additionally" opening, "boasts", "tapestry", "testament", "pivotal", "crucial" | Wikipedia field guide | 2023 to mid-2024 |
 | "align with", "enhance", "fostering", "highlighting", "showcasing" | Wikipedia field guide | mid-2024 to mid-2026 |
-| "-ing" tail claiming significance, "Experts argue", "In summary" endings | Wikipedia field guide, which marks its examples as dated | 2023 to 2025 |
 | Em dash where a comma, colon or parenthesis serves | Wikipedia field guide | 2022 to 2026 |
 | "delve", "foster", "leverage", "it's worth noting", "genuinely", invented compound labels | OpenAI, "Using GPT-6", as slop words to avoid | 2026 |
 
@@ -35,4 +34,4 @@ The Wikipedia field guide says "delve" dropped off sharply in 2025.
 
 ## Domain terms
 
-An established technical term is never a violation (STE 1.8): accessible, accept, validate, rotate and robust in their fields. A word that only decorates a claim ("a robust solution") goes, or becomes the guarantee it implies.
+An established technical term is never a violation (STE 1.8). A word that only decorates a claim ("a robust solution") goes, or becomes the guarantee it implies.

@@ -1,6 +1,6 @@
 # Sources of the house-style skill
 
-The works the standard rests on. Each entry names the work, the part the skill uses and what in the skill rests on it. A rule that a reference marks as this standard's own has no entry here. "Abstract only" and "read in full" limit what a claim can say.
+The works the standard rests on, except a rule that a reference marks as this standard's own.
 
 ## The standard
 
@@ -9,9 +9,9 @@ The works the standard rests on. Each entry names the work, the part the skill u
 ## Review comments, commits and code comments
 
 - Paul Slaughter, "Conventional Comments", site, 2025. Used: the label and decoration syntax, the list of labels, the advice to pair `issue:` with a suggestion, `question:` for an unsure problem, and the warning about false praise. Rests on it: the review comment rule and the review comment section of `artifact-formats.md`.
-- Google, "How to write code review comments", in the eng-practices guides. Used: the discussion of how explicit a reviewer should be. Rests on it: the point in `artifact-formats.md` where the standard takes a position on explicit fixes.
-- Google, "Writing good CL descriptions", in the eng-practices guides. Used: the first line says what is done, and the body gives the problem, the reason for the approach and its shortcomings. Rests on it: the change description section of `artifact-formats.md`.
-- Git project, "SubmittingPatches". Used: an imperative subject without a full stop. Rests on it: the commit subject rule.
+- Google, "How to write code review comments", in Google's engineering practices documentation. Used: the discussion of how explicit a reviewer should be, and the labels on review comments. Rests on it: the point in `artifact-formats.md` where the standard takes a position on explicit fixes, and the nearest practice to the severity words.
+- Google, "Writing good CL descriptions", in Google's engineering practices documentation. Used: the first line says what is done, and the body gives the problem, the reason for the approach and its shortcomings. Rests on it: the change description section of `artifact-formats.md`.
+- Git project, "SubmittingPatches". Used: an imperative subject without a period. Rests on it: the commit subject rule.
 - Tim Pope, "A Note About Git Commit Messages", tbaggery, 2008. Used: a summary of 50 characters or fewer, a body wrapped near 72 columns, and a body only for the why. Rests on it: the commit message section of `artifact-formats.md`.
 - Linux kernel project, "Submitting patches: the essential guide to getting your code into the kernel". Used: the 75-column wrap of the body. Rests on it: the remark that the wrap column is a project choice.
 - Git project, "CodingGuidelines". Used: the statement that comments tend to stale out when the code changes. Rests on it: the deletion of comments that repeat the code, in `comment-hygiene.md`.
@@ -34,8 +34,8 @@ The works the standard rests on. Each entry names the work, the part the skill u
 
 - Agent Skills, "Best practices for skill creators". Used: explaining why is more effective than rigid directives. Rests on it: the rule that a brief states the goal and what it serves.
 - Anthropic, "Prompting best practices". Used: a stated purpose lets an agent decide unforeseen cases. Rests on it: the agent instructions and briefs section of `artifact-formats.md`.
-- Anthropic, "Prompting Claude Fable 5". Used: the final message as the reader's first look, the outcome first, saying what is not verified, clear over short, and references to thinking the user never saw. Rests on it: the final report, unverified claim and choppy text rules, and the session narrative entry in `slop-pruning.md`.
-- Anthropic, "Prompting Claude Fable 5.2". Used: updates that say what the model found and does next, a text-only client that can look silent, no terms made up during the work, hard limits that make prose choppy, and STE without numbers. Rests on it: the progress update and final report rules, the guard against choppy text and the coined labels entry.
+- Anthropic, "Prompting Claude Fable 5". Used: the final message as the reader's first look, the outcome first, the one or two things needed from the reader, each explained as if new, saying what is not verified, clear over short, and references to thinking the user never saw. Rests on it: the final report, unverified claim and choppy text rules, and the session narrative entry in `slop-pruning.md`.
+- Anthropic, "Prompting Claude Fable 5.2". Used: updates that say what the model found and does next, a text-only client that can look silent, readers who have not seen the tool calls or files, no terms made up during the work, hard limits that make prose choppy, and STE without numbers. Rests on it: the progress update and final report rules, the guard against choppy text and the coined labels entry.
 - Anthropic, "Prompting Claude Opus 5". Used: one update when something important turns up or the direction changes. Rests on it: the progress update rule.
 - Anthropic, "Prompting Claude Sonnet 5.5". Used: name the check not run, and do not report the change as done. Rests on it: the rule on what was not verified.
 - OpenAI, "Using GPT-6", section "Prompting best practices". Used: its list of slop words and phrases to avoid, which holds the shape "This isn't about X. It's about Y." Rests on it: the negative parallelism entry in `slop-pruning.md` and the last row of the signals table in `vocabulary.md`.
@@ -49,4 +49,4 @@ The works the standard rests on. Each entry names the work, the part the skill u
 
 ## A field guide
 
-- Wikipedia, "Wikipedia:Signs of AI writing". Used: the sections "High density of 'AI vocabulary' words", "Overuse of em dashes" and "Negative parallelisms", and the page's statement that its list is descriptive, not prescriptive. Rests on it: the signals table and the negative parallelism entry. One row of its table for mid-2026 rests on an unresolved footnote, and the skill does not use it.
+- Wikipedia, "Wikipedia:Signs of AI writing". Used: the sections "High density of 'AI vocabulary' words", "Overuse of em dashes" and "Negative parallelisms", its notes on claims of significance, vague attribution and summary endings, and the page's statement that its list is descriptive, not prescriptive. Rests on it: the signals table and the entries in `slop-pruning.md` on negative parallelism, summary endings, significance tails and vague attribution.

@@ -28,7 +28,7 @@
     {
       "name": "prose-discipline",
       "source": "./bundles/prose-discipline",
-      "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labelled review comments.",
+      "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labeled review comments.",
       "category": "Productivity"
     },
     {

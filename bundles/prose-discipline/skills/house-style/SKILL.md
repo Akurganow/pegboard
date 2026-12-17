@@ -118,7 +118,7 @@ Read the matching reference before writing:
 
 Deliver the result in the same reply, without a pause for approval.
 
-- "Check" or "review": deliver findings ordered by severity and no rewrite, because a rewrite adds a second text to read.
+- "Check" or "review": deliver findings ordered by severity and no rewrite.
 - "Clean up", "shorten", "de-slop" or "rewrite": deliver the new text with every fact of the source, and the quoted cuts when asked.
 - Read `references/examples.md` and name each finding after its closest pair.
 - A finding names the place, the rule and the smallest fix: `major: auth.ts line 12. Hedge in a comment. Delete it and add a test.`

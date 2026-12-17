@@ -1,6 +1,6 @@
 # prose-discipline
 
-An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labelled review comments.
+An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labeled review comments.
 
 ## Usage
 
@@ -16,20 +16,20 @@ The skill `house-style` holds three things:
 
 - the core rules for sentences, paragraphs, replies, progress updates, final reports, briefs for another agent, unverified claims, vocabulary, code comments and artifact formats;
 - the way to use them: read the material first, and ask only for what only the user knows;
-- the checking procedure, in which "check" gives findings by severity without a rewrite, and "clean up", "shorten" or "rewrite" gives new text that keeps every fact.
+- the checking procedure.
 
-The standard governs replies and progress updates as well as artifacts. Its limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). The package drops its controlled dictionary and adds rules against choppy text. The skill's bibliography names the other works the rules rest on.
+The sentence limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). The package drops its dictionary of approved words and adds rules against choppy text. The skill's bibliography names the other works the rules rest on.
 
 The skill's references cover:
 
 - sentence limits, their sources and the guard against choppy text;
 - artifact formats: review comments, commit messages, change descriptions, error messages, agent instructions, progress updates, final reports, briefs and unverified claims;
 - code comments;
-- vocabulary and the signs of generated text;
+- vocabulary and the signals of generated text;
 - slop pruning;
 - before and after examples.
 
-The package also carries the short form of the core rules, which hooks print at session start and at subagent start, and the full rules as an always-applied rule file.
+The package also carries the core rules, as hooks and as an always-applied rule file.
 
 ## Data and network
 
@@ -40,8 +40,9 @@ Following the skill makes an agent read the material it writes about, such as a 
 ## Boundaries
 
 - It governs how text is written and checks no fact.
-- It does not judge the design of the code, and it is not a code linter. Behaviour-level checks belong to a linter.
-- It never blocks a reply and has no checker script: enforcement is model judgement over rule texts a person can read and argue with.
+- It does not judge the design of the code, and it is not a code linter. Behavior-level checks belong to a linter.
+- It never blocks a reply and has no checker script: enforcement is the model's judgment.
+- The word limits are a convention with a source, not a measured optimum.
 - Three rules have no published source: the severity words `major`, `minor` and `nit`, the quoted cuts and the verification line of a change description.
 
 ## License

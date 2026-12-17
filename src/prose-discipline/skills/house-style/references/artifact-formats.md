@@ -1,6 +1,6 @@
 # Artifact formats: depth
 
-Extends "Artifact formats" and the sections on progress updates, final reports, briefs and unverified claims in the core rules. A reason with no named source is this standard's own.
+Extends "Artifact formats" and the sections on progress updates, final reports, briefs and unverified claims in the core rules.
 
 ## Review comments
 
@@ -14,7 +14,7 @@ Google's guide to code review comments leaves open how explicit a reviewer shoul
 
 ## Commit message
 
-Subject: imperative, at most 50 characters, no full stop (Git SubmittingPatches, Tim Pope). Body: only when the why is not obvious from the diff, wrapped near 72 characters (Tim Pope). The Linux kernel's guide to submitting patches documents 75, so the column is a project choice.
+Subject: imperative, at most 50 characters, no period (Git SubmittingPatches, Tim Pope). Body: only when the why is not obvious from the diff, wrapped near 72 characters (Tim Pope). The Linux kernel's guide to submitting patches documents 75, so the column is a project choice.
 
 ## Change description
 
@@ -24,7 +24,7 @@ Google's guide to change descriptions, "Writing good CL descriptions", asks for 
 - Why: the defect, requirement or decision behind it.
 - Verification: commands and results, and what was not verified, in one to three lines.
 
-Leave out effort, apologies, thanks and the session process. A stricter format, such as a commit message, governs. A host or repository template, such as a pull-request form, outranks these formats: fill its fields and add nothing above them.
+A stricter format, such as a commit message, governs. In a host or repository template, such as a pull-request form, fill its fields and add nothing above them.
 
 ## Error message
 
@@ -32,7 +32,7 @@ Microsoft's guide to error messages in Windows 7 asks for the problem, the reaso
 
 ## Agent instructions and briefs
 
-Each step is one imperative action of at most 20 words, with the context above the steps. A reason may follow in its own sentence, because the Procedures page of Google's developer documentation style guide says action first, justification second. Anthropic's guide "Prompting best practices" and the Agent Skills guide "Best practices for skill creators" say a stated purpose lets an agent decide unforeseen cases.
+Each step is one imperative action of at most 20 words, with the context above the steps. A reason may follow in its own sentence, because the Procedures page of Google's developer documentation style guide says action first, justification second. Anthropic's guide "Prompting best practices" says a stated purpose lets an agent decide unforeseen cases.
 
 ## Progress updates
 
@@ -44,7 +44,7 @@ Anthropic's Prompting Claude Fable 5 says a final message is the reader's first 
 
 ## What was not verified
 
-Anthropic's Prompting Claude Fable 5 asks the model to say explicitly what is not yet verified and to state a verified result plainly. Anthropic's Prompting Claude Sonnet 5.5 asks it to name the check it did not run and not to report the change as done. This standard adds that a gap stated as a fact tells the reader what to check, and that "probably" and "should work" in place of a check are deleted.
+Anthropic's Prompting Claude Fable 5 asks the model to say explicitly what is not yet verified and to state a verified result plainly. Anthropic's Prompting Claude Sonnet 5.5 asks it to name the check it did not run and not to report the change as done. This standard adds that a gap stated as a fact tells the reader what to check.
 
 ## Rules of this standard
 
