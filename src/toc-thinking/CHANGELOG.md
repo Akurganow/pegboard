@@ -3,6 +3,18 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## toc-thinking--v0.4.3 - 2026-12-17
+#### Bug Fixes
+- (**toc-thinking**) prefer the record of the time without excluding later accounts (f098eb9)
+- (**toc-thinking**) remove repeats and restore what the rewrite lost (08a59b8)
+- (**toc-thinking**) rewrite the package text to stand alone (8704e51)
+- (**toc-thinking**) write the two diagrams of root-cause as text (5cc4728)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## toc-thinking--v0.4.2 - 2026-12-16
 #### Bug Fixes
 - (**toc-thinking**) keep commands and file names out of the README (6e46acb)

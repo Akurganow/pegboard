@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## cognitive-load--v0.4.3 - 2026-12-17
+#### Bug Fixes
+- (**cognitive-load**) carry the notice that the quoted essay's license asks for (a1a4137)
+- (**cognitive-load**) remove repeats and restore what the rewrite lost (59dda72)
+- (**cognitive-load**) rewrite the package text to stand alone (ef5eb1f)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## cognitive-load--v0.4.2 - 2026-12-16
 #### Bug Fixes
 - (**cognitive-load**) keep commands and file names out of the README (e615e77)

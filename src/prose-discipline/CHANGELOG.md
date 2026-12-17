@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.5 - 2026-12-17
+#### Bug Fixes
+- (**prose-discipline**) state the pruning patterns as matter (3aa6751)
+- (**prose-discipline**) remove repeats and align the references (98bfbc4)
+- (**prose-discipline**) give the skill a bibliography and trim the README (e91cbf0)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## prose-discipline--v2.3.4 - 2026-12-16
 #### Bug Fixes
 - (**prose-discipline**) link the steps for each client instead of repeating them (b1dbe91)

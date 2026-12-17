@@ -3,6 +3,16 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## code-complexity--v0.5.2 - 2026-12-17
+#### Bug Fixes
+- (**code-complexity**) remove repeats and restore what the rewrite lost (5eb665b)
+- (**code-complexity**) rewrite the package text to stand alone (09cd06f)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## code-complexity--v0.5.1 - 2026-12-16
 #### Bug Fixes
 - (**code-complexity**) keep commands and file names out of the README (9a30e53)

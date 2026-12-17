@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## triz-thinking--v0.4.3 - 2026-12-17
+#### Bug Fixes
+- (**triz-thinking**) keep the condition in the table of references (cd3e967)
+- (**triz-thinking**) remove repeats and restore what the rewrite lost (38462e6)
+- (**triz-thinking**) give each skill its own copy of the shared files (34fb59a)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## triz-thinking--v0.4.2 - 2026-12-16
 #### Bug Fixes
 - (**triz-thinking**) keep commands and file names out of the README (115b520)

@@ -3,6 +3,17 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.4 - 2026-12-17
+#### Bug Fixes
+- (**distilled-research**) keep two limits where the step applies them (2009a35)
+- (**distilled-research**) remove repeats and close gaps between files (6578241)
+- (**distilled-research**) make each skill read its own folder only (60c0c82)
+- build skills without comments or anchor links, and share files (7fc855c)
+- ship package READMEs without links or region markers (1bce83a)
+
+- - -
+
+
 ## distilled-research--v0.3.3 - 2026-12-16
 #### Bug Fixes
 - (**distilled-research**) link the steps for each client instead of repeating them (aef9a1a)
