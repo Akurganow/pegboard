@@ -45,16 +45,11 @@ that says less about the code than a direct answer would has failed. Cite the
 book only from this file or an opened reference, because a recalled chapter
 number is often wrong.
 
-## Reference files
+## Bibliography
 
-| File | Read when |
-| --- | --- |
-| [`references/red-flags.md`](references/red-flags.md) | Step 4 |
-| [`references/complexity.md`](references/complexity.md) | Step 2 or 7, or the user asks what complexity means |
-| [`references/principles.md`](references/principles.md) | a finding rests on principle 4, 6, 7 or 10 |
-| [`references/decisions.md`](references/decisions.md) | Step 5 or 6, or a second design is needed |
-| [`references/positions.md`](references/positions.md) | a finding rests on a contested position |
-| [`references/sources.md`](references/sources.md) | the user asks where a statement comes from |
+`references/sources.md` names each work the skill rests on, the part of it the
+skill uses and how much of it was read. Read it when the user asks where a
+statement comes from.
 
 ## The fourteen red flags
 
@@ -77,7 +72,7 @@ The book's "Summary of Red Flags", in its wording.
 | Hard to Describe | "In order to be complete, the documentation for a variable or method must be long." | §15.3 |
 | Nonobvious Code | "The behavior or meaning of a piece of code cannot be understood easily." | §18.2 |
 
-(a) The first-edition copy prints this flag's box one section later.
+(a) The first edition prints this flag's box one section later.
 
 ## The sixteen design principles
 
@@ -98,14 +93,14 @@ from what doesn't (ch. 21).
 
 Start at the step the question names: abstraction, Step 3; split or merge,
 Step 5; error handling, Step 6; naming, Step 4 (Vague Name, Hard to Pick
-Name); hard to change, Step 2; where to invest, Step 7. Step 1 applies on every
-route. Every route ends at Step 8 and reports only the
-findings it produced, ranked when there are several.
+Name); hard to change, Step 2; where to invest, Step 7. Otherwise run Steps 1
+to 8 in order. Step 1 applies on every route. Every route ends at Step 8 and
+reports only the findings it produced, ranked when there are several.
 
 ### Step 1: fix the frame
 
-Four facts set every weight below: what is under review; who reads and
-changes it (a library is judged from its callers' side); its most common operation and how often it changes; and the
+Establish four facts before you weigh anything: what is under review; who
+reads and changes it (a library is judged from its callers' side); its most common operation and how often it changes; and the
 qualities the user ranked. A trade-off the user names, such as speed against
 testability, stays an open choice in the report, because this review weighs
 complexity only.
@@ -116,7 +111,8 @@ Classify each complaint and finding by symptom and cause. The symptom is
 change amplification, cognitive load or unknown unknowns, the worst of the
 three (§2.2). The cause is a dependency or obscurity (§2.3): name the
 dependency, or the information that is not obvious. A complaint that fits
-neither is not a complexity finding.
+neither is not a complexity finding. `references/complexity.md` holds the
+book's definition of complexity.
 
 ### Step 3: judge depth
 
@@ -127,16 +123,19 @@ caller. A module whose cost is close to its benefit is shallow (§4.5). A small
 utility or thin adapter is shallow by nature: file the flag only when a module
 presents itself as an abstraction and its interface is as large as what it
 hides. Many small modules whose interfaces add up are classitis (§4.6), and
-the finding is the count.
+the finding is the count. `references/principles.md` quotes the book on
+principles 4, 6, 7 and 10.
 
 ### Step 4: walk the red flags
 
 For each of the fourteen that fires, quote the place, name the flag and give
-the cause as in Step 2. Record a reason the user gave
-beside the finding. A stated fact about the system, such as a second caller or
+the cause as in Step 2. `references/red-flags.md` says what each flag looks
+like in code. Record a reason the user gave beside the finding. A stated fact about the system, such as a second caller or
 a hard performance limit, drops the finding when it outweighs the flag. A
 reason that anticipates future need ("there for when we need it") does not:
-Google's reviewer guide counters it (`references/principles.md`).
+Google's guide "What to look for in a code review" counters it
+(`references/principles.md`). For a short name, ask how far it travels from
+its declaration and whether readers have complained.
 
 ### Step 5: together or apart
 
@@ -151,7 +150,8 @@ is no finding.
 For each error a caller must handle, ask in order whether the semantics can be
 redefined so the error cannot occur, whether a lower level can mask it, and
 whether one handler can take several. The book prefers neither of the last two.
-Name the over-defensive case, and crash on what is not worth handling.
+Name the over-defensive case. Recommend a crash for what is not worth handling.
+`references/decisions.md`, "Errors", quotes the book on each technique.
 
 ### Step 7: weigh and rank
 
@@ -160,7 +160,8 @@ spend working on it (§2.1). Change history is this skill's proxy for that
 time, because commits show less than time spent. When the repository is at
 hand, read commits per file over a period, their authors, which files change
 together, and commits that fix or revert an earlier one. A raw commit count is a weak signal alone: weigh it
-against the part's size and say so (`references/complexity.md`).
+against the part's size and say so. `references/complexity.md` holds the
+studies on change history.
 
 Rank by weight: how often the part is touched times what a touch costs. A
 complex part nobody opens ranks low. Say when you rank one higher on your own
@@ -177,14 +178,11 @@ the change costs in effort, risk, migration or what is given up. Small findings 
 book does not cover, such as a function that mutates its arguments, goes on a
 separate line marked "outside the book", unranked. Where a finding rests on a
 position the book argues against common practice, read
-`references/positions.md` and give the other side in one sentence with the
-speaker named, or say the position is the book's alone. For a choice between
-two designs, write both briefly and say why one loses. Say what the review did
+`references/positions.md`, which holds the contested positions and the other
+side's reply where one was read. Give the other side in one sentence with the
+speaker named, or say the position is the book's alone, never as a research
+finding. Raise test-driven development only when the design shows features
+accreted with no abstraction between them, and call the process one candidate
+cause. For a choice between two designs, write both briefly and say why one
+loses; `references/decisions.md`, "Design it twice", quotes the book's method. Say what the review did
 not see only when that limits the conclusion.
-
-## Hand-overs
-
-Offer one when its situation is present and its skill is installed: two
-measured qualities in conflict (`contradiction` in `triz-thinking`), many
-symptoms with an unclear cause (`root-cause` in `toc-thinking`), or code a
-reader cannot hold in their head (`extraneous` in `cognitive-load`).

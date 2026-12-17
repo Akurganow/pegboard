@@ -8,7 +8,8 @@ Reviews a software design for complexity with the red flags and principles of Ou
 
 ## Usage
 
-Describe the design, or paste it:
+Describe the design, or paste it, and say what to judge: an abstraction, a
+split or merge, error handling, a name, or which cleanup comes first.
 
 > Review the design of our storage module. Callers must call open, configure
 > and start in that order before every read, and three services wrap it.
@@ -22,43 +23,41 @@ change and what the change costs. At most three questions come at the end.
 
 ## What's inside
 
-One skill, `red-flags`, holds the procedure, the fourteen red flags and the sixteen principles with their sections. Its reference texts cover:
+One skill, `red-flags`, reviews a design against the fourteen red flags and
+the sixteen principles of John Ousterhout's *A Philosophy of Software Design*,
+with their sections. Its references cover:
 
-- what to look for under each red flag;
-- the definition of complexity, its weighting, and the studies on change history;
+- what to look for in code under each red flag;
+- the book's definition of complexity, its weighting by time spent, and the
+  studies on change history;
 - depth, the limit of general-purpose modules, and pulling complexity down;
-- the criteria for together or apart, errors, design it twice, comments and names;
-- where the book takes a side, the other side, and the evidence on TDD and method length;
-- where each text was read, its kind and date, and what was not read.
+- the criteria for together or apart, errors, design it twice, comments and
+  names;
+- where the book takes a side, what the other side says, and the evidence on
+  test-driven development and method length;
+- the bibliography: the part of each work used, and how much was read.
 
-The package carries instructions and reference text only and needs no network access.
+## Data and network
 
-The book is under copyright. The bibliography records the author's published
-extract of the second edition and two public translation repositories that
-carry the English, each named by commit, and no bought copy of either edition.
-Chapter quotations are a few sentences at most.
+The package carries instructions and reference text only. It runs no program,
+fetches nothing and writes no file. Following the skill, an agent reads the
+code, tests, documents and change history of the session, which in practice
+means running version-control commands that read history. It sends nothing.
 
 ## Boundaries
 
-- The review weighs one quality: complexity in the book's sense.
+- The review weighs one quality: complexity in the book's sense. It does not
+  resolve a trade-off between two measured qualities, trace many symptoms to
+  one cause, or measure how much a reader can hold in mind at once.
 - For method length, comments and test-driven development, a finding carries
-  Robert Martin's reply from his written discussion with Ousterhout. The
-  book's other positions carry no reply, because the reference on the book's
-  positions quotes no text of the other side for them.
-- The weights come from version history when the repository is at hand. The
-  skill says this is its proxy for the book's time spent, and the reference on
-  complexity records that no study read tests change frequency times
-  complexity as a ranking.
-- A trade-off between two measured qualities belongs to the `contradiction`
-  skill of the triz-thinking package. Many symptoms with one unclear cause
-  belong to `root-cause` in the toc-thinking package. What a reader cannot hold
-  in their head belongs to `extraneous` in the cognitive-load package. The
-  skill offers a hand-over only to a skill available in the session.
+  Robert Martin's reply from his written discussion with Ousterhout, "A
+  Philosophy of Software Design vs Clean Code". The book's other positions are
+  reported as the book's alone, because no reply to them was read.
+- The weights come from change history when the repository is at hand. That
+  history stands in for the book's time spent, and the ranking by change
+  frequency times complexity rests on no study.
+- The book is under copyright, so the references quote a few sentences at most.
 
 ## License
 
-MIT. Each build of the plugin carries a copy of the license.
-
-## Help
-
-Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.
+MIT.

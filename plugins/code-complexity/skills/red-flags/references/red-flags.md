@@ -1,29 +1,12 @@
-- What to look for under each red flag
-  - Shallow Module
-  - Information Leakage
-  - Temporal Decomposition
-  - Overexposure
-  - Pass-Through Method
-  - Repetition
-  - Special-General Mixture
-  - Conjoined Methods
-  - Comment Repeats Code
-  - Implementation Documentation Contaminates Interface
-  - Vague Name
-  - Hard to Pick Name
-  - Hard to Describe
-  - Nonobvious Code
-
 # What to look for under each red flag
 
-`SKILL.md` holds the definition and section of each flag. This file says what
-a flag looks like in code and quotes the book's own test where it gives one.
-Every "Look for" is this skill's, not the book's. "1e" or "2e" after a quotation
-names the edition whose wording is quoted.
+This file says what a flag looks like in code and quotes the book's own test
+where it gives one. Every "Look for" is this skill's reading, not the book's.
+"1e" or "2e" after a quotation names the edition whose wording is quoted.
 
 The book's list is its selection, and its chapters name other flags. A flag is
-a symptom, and a symptom can have a reason, so weigh a reason for the structure
-before filing the finding. The book does not number the flags.
+a symptom, and a symptom can have a reason. The book does not number the
+flags.
 
 ## Shallow Module
 
@@ -37,18 +20,17 @@ own example of shallow methods is getters and setters (§19.6).
 Look for a file format, wire encoding, table layout or naming rule that two
 modules both know, so that a change to one forces the same change in the
 other. Parnas' criterion is the test: hide a design decision from the other
-modules (`decisions.md`).
+modules (Parnas 1972, "Conclusion").
 
 ## Temporal Decomposition
 
 Look for modules named after phases (read, parse, validate, write) that share
-knowledge of one format. Parnas 1972 calls the same mistake decomposing "on the
-basis of a flowchart".
+knowledge of one format. Parnas calls the same mistake decomposing "on the
+basis of a flowchart" (Parnas 1972, "Conclusion").
 
 ## Overexposure
 
-The book's flag box follows its example "defaults in HTTP responses". Look for
-a required parameter that almost every caller sets to the same value. A
+Look for a required parameter that almost every caller sets to the same value. A
 constructor with eight arguments where two are in use. A configuration a caller
 must read before the first call.
 
@@ -75,12 +57,11 @@ second edition adds "Push specialization upwards (and downwards!)" (§6.6).
 Look for reading one function and having to open another to follow it.
 Ousterhout's test: "If you've ever found yourself flipping back and forth
 between the implementations of two methods as you read code, that's a red flag
-that the methods might be entangled" (`aposd-vs-clean-code`, Method Length).
+that the methods might be entangled" (Ousterhout and Martin, Method Length).
 
 ## Comment Repeats Code
 
-Look for a comment that restates the line below it. The `prose-discipline`
-package, when installed, calls this a narrator comment.
+Look for a comment that restates the line below it.
 
 ## Implementation Documentation Contaminates Interface
 
@@ -96,8 +77,7 @@ holds one specific thing.
 
 Look for a name the author changed twice. The book: "If you find it difficult
 to come up with a name for a particular variable that is precise, intuitive,
-and not too long, this is a red flag. It suggests that the variable may not
-have a clear definition or purpose" (§14.3, 1e).
+and not too long, this is a red flag" (§14.3, 1e).
 
 ## Hard to Describe
 
@@ -107,6 +87,6 @@ abstraction" (§15.3, 1e).
 
 ## Nonobvious Code
 
-Look for a reader who says it is unclear. That is the whole test (ch. 18, 2e,
-quoted in `complexity.md`). The `cognitive-load` package, when installed,
-carries the reader-side catalogue for this flag.
+Look for a reader who says it is unclear. That is the whole test: "If someone
+reading your code says it's not obvious, then it's not obvious, no matter how
+clear it may seem to you" (ch. 18, 2e).

@@ -47,8 +47,9 @@ conclusion).
 
 "Length by itself is rarely a good reason for splitting up a method. In
 general, developers tend to break up methods too much. Splitting up a method
-introduces additional interfaces, which add to complexity" (§9.7, 1e). Five
-independent 20-line blocks in one method can be read one block at a time. The
+introduces additional interfaces, which add to complexity" (§9.7, 1e). An example, not
+the book's: five independent 20-line blocks in one method can be read one
+block at a time. The
 second edition: "Depth is more important than length: first make functions
 deep, then try to make them short enough to be easily read. Don't sacrifice
 depth for length" (§9.8, 2e). The test for a split that went too far is the
@@ -76,7 +77,8 @@ Chapter 10 gives three techniques and one answer for the rest.
    and abort (§10.8).
 
 The book ranks the first above the other two and no further (§10.10, 2e).
-Masking and aggregation are alternatives that fit different shapes of problem.
+This skill's reading: masking and aggregation are alternatives that fit
+different shapes of problem.
 The chapter also names the opposite failure, an "over-defensive style where
 anything that looks even a bit suspicious is rejected with an exception"
 (§10.2, 1e).
@@ -89,13 +91,11 @@ are "radically different from each other", even when only one seems reasonable,
 then list the pros and cons of each. "The most important consideration for an
 interface is ease of use for higher level software."
 
-A review writes the second design down briefly, with the reason it lost.
 Nygard's decision-record template has a title and four parts, in this order:
 Context, Decision, Status (proposed, accepted, deprecated or superseded) and
 Consequences ("All consequences should be listed here, not just the 'positive'
-ones"), and he wants each record "one or two pages long" (Nygard 2011). The
-review does not require the format. It asks that the alternative and the reason
-it lost survive where a later reader can find them.
+ones"), and he wants each record "one or two pages long" (Nygard,
+"Documenting Architecture Decisions", 2011).
 
 ## Comments and names
 
@@ -103,17 +103,12 @@ Chapter 12 answers four excuses for not writing comments, among them "Good code
 is self-documenting". Its answer: "The overall idea behind comments is to
 capture information that was in the mind of the designer but couldn't be
 represented in the code" (§12.5, 1e). Chapter 13's rule: "comments should
-describe things that aren't obvious from the code" (§13, 2e). Google's reviewer
-guide agrees on the direction: comments "explain why some code exists, and
-should not be explaining what some code is doing". A review that asks for a
-comment therefore takes no side against common practice. The dispute is with
-one book, and `positions.md` states it.
+describe things that aren't obvious from the code" (§13, 2e).
 
 Names: "Names should be precise" (§14.3 title). The flags Vague Name and Hard to
 Pick Name are the tests. The second edition's §14.6, "A different opinion: Go
 style guide", gives the opposite view. Gerrand: "long names obscure what the
-code does". Ousterhout: readability "must be determined by readers, not
-writers" (§14.6; text read in the first edition's §14.5). He agrees with one
-rule: "The greater the distance between a name's declaration and its uses, the
-longer the name should be." A review that finds a short name therefore asks how
-far it travels from its declaration, and whether readers have complained.
+code does" ("What's in a name?"). Ousterhout: readability "must be
+determined by readers, not writers" (§14.5, 1e). He agrees with one rule: "The
+greater the distance between a name's declaration and its uses, the longer the
+name should be."
