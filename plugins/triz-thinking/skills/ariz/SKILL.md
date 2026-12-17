@@ -55,8 +55,8 @@ you assume.
 | File | Read when |
 | --- | --- |
 | `references/ariz-85c.md`, formulas, tables and software readings | before Part 1, and at each part as you reach it |
-| `references/principles.md`, the 40 principles | the user asks for them at step 5.3, or you compare the solution with them at step 9.2 |
-| `references/separation.md`, the four separations and Altshuller's own lists of them | step 5.3, when the physical contradiction fits one of the four separations |
+| `references/principles.md`, the 40 principles | step 5.3, or step 9.2 |
+| `references/separation.md`, the four separations and Altshuller's own lists of them | step 5.3 |
 | `references/sources.md`, the works the skill rests on and the part each supports | the user asks where a formula or step comes from |
 
 ## Step 1: take the problem in
@@ -96,9 +96,10 @@ Parts 4 and 5 gave no direction, and Part 7 for the direction you recommend. Add
   solved problems (5.2) or the pointer to physical effects (5.4), and it rests on
   no published mapping of the standard solutions to software.
   Say this once. When the physical contradiction fits one of the four
-  separations (in time, in space, on condition, between the parts and the
-  whole), state it as a change to the user's system. Read the 40 principles at
-  5.3 only when the user asks.
+  separations, state it as a change to the user's system: in time (a feature
+  flag), in space (a write primary and a read replica), on condition (a circuit
+  breaker), between the parts and the whole (a large store made of small
+  shards). Read the 40 principles at 5.3 only when the user asks.
 - **Parts 6 to 9.** In Part 6, restate the problem. In Part 7, check the
   recommended direction, and return to 1.1 when the check fails. In Parts 8 and
   9, apply the answer and review the walk.

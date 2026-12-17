@@ -61,7 +61,7 @@ Neither text fixes the wording of a contradiction. Both examples write it as
 "if ..., then ..., but ...": «если молниеотводов много, они надежно
 защищают антенну от молний, но поглощают радиоволны» [if there are many
 lightning rods, they protect the antenna from lightning, but absorb radio
-waves]. This skill writes each contradiction in that shape.
+waves].
 
 Software reading: the tool is the component whose setting is in question, and
 the product is what it acts on. TC-1: "If the cache holds an entry for an
@@ -107,7 +107,7 @@ subject of the ideal final result. It need not be a new part (note 16).
 
 **1.7** Check whether a standard solution resolves the model. If the problem
 is not solved, go on to Part 2. The algorithm recommends going on even when it
-is solved. This skill carries no standard solutions.
+is solved.
 
 ## Part 2. Analysis of the problem model
 
@@ -167,8 +167,7 @@ micro-state)."
 
 **3.6** Check whether a standard solution resolves the physical problem as
 IFR-2 states it. If the problem is not solved, go on to Part 4. The algorithm
-recommends going on even when it is solved. This skill carries no standard
-solutions.
+recommends going on even when it is solved.
 
 ## Part 4. Mobilising and applying the resources
 
@@ -198,11 +197,9 @@ an event or a heartbeat, that does the work a stored copy or a poll did.
 ## Part 5. Applying the information fund
 
 **5.1** Try the standard solutions on the problem as IFR-2 states it, with
-the resources refined in Part 4. The Foundation lists 76 in five classes. This
-skill carries none.
+the resources refined in Part 4. The Foundation lists 76 in five classes.
 
-**5.2** Try analogy with non-standard problems solved earlier by ARIZ. This
-skill carries none.
+**5.2** Try analogy with non-standard problems solved earlier by ARIZ.
 
 **5.3** Try the typical transformations for removing a physical
 contradiction, in Table 2, "Principles for Eliminating Physical
@@ -239,12 +236,9 @@ builds and decomposes a thing, such as a derived table.
 
 **5.4** Consider removing the physical contradiction with the «Указатель
 применения физических эффектов и явлений» [Pointer to the Application of
-Physical Effects and Phenomena]. Note 42 says its sections were published in
-the journal «Техника и наука» (1981, nos. 1-9; 1983, nos. 3-8) and the book
-«Дерзкие формулы творчества» (Petrozavodsk: Karelia, 1987). MATRIZ calls it
-a "library of scientific effects and phenomena". This skill does not carry
-it. Software reading: the nearest counterpart is a catalogue of known
-mechanisms, such as algorithms and protocols.
+Physical Effects and Phenomena]. MATRIZ calls it a "library of scientific
+effects and phenomena". Software reading: the nearest counterpart is a
+catalogue of known mechanisms, such as algorithms and protocols.
 
 ## Part 6. Changing or replacing the problem
 

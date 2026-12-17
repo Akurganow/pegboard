@@ -21,8 +21,7 @@ A problem that has outlasted earlier fixes, or whose tensions feed each
 other, goes to the `ariz` skill. It walks ARIZ-85C: Parts 1 to 3 compactly in
 the first reply, then directions from Parts 4 and 5, with assumed facts
 marked. It also checks the direction it recommends, and walks Parts 8 and 9
-only when you ask. When a case belongs to the other skill, a skill passes on
-what it has, or finishes alone and says what stays open.
+only when you ask.
 
 ## What's inside
 
@@ -31,25 +30,28 @@ Two skills.
 - `contradiction` resolves a trade-off between two requirements with the
   classic matrix. Its references hold the 39 parameters and the 40 principles,
   each with a reading for software and, for principles, the analogy of Rea or
-  Fulbright where one exists; the classic matrix cell by cell, with the record
-  of how its disputed cells were settled; and the separation principles.
+  Fulbright where it adds to the software reading; the classic matrix cell by
+  cell, with the record of how its disputed cells were settled; and the
+  separation principles.
 - `ariz` walks a hard problem through ARIZ-85C. Its reference holds the nine
   parts and forty steps, with the formulas quoted and a software reading
-  beside them. It also holds the 40 principles and the separation principles.
+  beside them. The skill's references also hold the 40 principles and the
+  separation principles.
 
-Both skills carry a bibliography. The matrix and the principles follow
-Altshuller, «Алгоритм изобретения» (The Algorithm of Invention, 1973). The
-separations and the 1979 wording of some principles come from his «Творчество
-как точная наука» (Creativity as an Exact Science, 1979). ARIZ-85C is his
-algorithm of 1985.
+Both skills carry a bibliography. The principles follow Altshuller, «Алгоритм
+изобретения» (The Algorithm of Invention, 1973), and the matrix is that book's
+table as the Altshuller Foundation's text and public transcriptions give it.
+The four separations are taught in the MATRIZ glossary and the TETRIS
+handbook, and the 1979 wording of some principles comes from Altshuller's
+«Творчество как точная наука» (Creativity as an Exact Science, 1979). ARIZ-85C
+is his algorithm of 1985.
 
 ## Data and network
 
 Following either skill makes an agent read what the session already holds,
 such as code, history, logs, tests and documents, and the skill's own
-reference files. Following `ariz` adds a check of the recommended direction,
-and its step 7.3 compares the novelty of that direction with published
-designs. An agent with web access searches for them. Neither skill writes a
+reference files. In `ariz`, step 7.3 compares the novelty of the recommended
+direction with published designs. An agent with web access searches for them. Neither skill writes a
 file or sends a message. Text the user asks for, such as a ticket comment or a
 letter, is drafted in the reply and not sent.
 
@@ -67,7 +69,6 @@ letter, is drafted in the reply and not sent.
   effects.
 - The matrix was settled by majority from several public transcriptions. The
   1973 print was not read, so the disputed cells rest on the transcriptions.
-  No legal source was read for the public-domain status of the matrix.
 
 ## License
 

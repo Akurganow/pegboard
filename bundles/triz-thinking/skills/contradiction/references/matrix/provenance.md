@@ -6,29 +6,35 @@ Where the cells of the 39 matrix files come from.
 
 This is Altshuller's classic 39-by-39 matrix, not Matrix 2003 or Matrix
 2010. No single file was copied. Two transcriptions were compared cell by
-cell: L1, an English spreadsheet of the matrix, and L2, the table on the
-Altshuller Foundation's site as it was transcribed twice, into a Russian CSV
-and into a data file. They agree on 1,208 cells. The 40 cells where they
-differ, the disputed cells, were settled by majority against L3, an
-independently published typeset copy known only through a record of its
-disagreements with L1, and, for three cells, L4, a fragment from lecture notes.
-L3 and L4 are of unknown printed origin. A reading that repeats a principle
-number, which the matrix never does, counts as a transcription error and got
-no vote. In 18 further cells L3 alone differs from L1 and L2, which agree, and
-the agreed reading is kept. The result has 1,248 non-empty and 234 empty
-cells. No transcription read has more than 1,248 non-empty cells.
+cell: L1, an English spreadsheet of the matrix that names no author and no
+source, with a creation date of 1997 in its file metadata, and L2, the table
+on the Altshuller Foundation's site as it was transcribed twice: into a
+Russian CSV from the materials of a school TRIZ workshop, which names no
+source, and into the data file "The Matrix 1971" of the Open Discovery
+Project, whose notes name the Foundation's page. They agree on 1,208 cells.
+The 40 cells where they differ, the disputed cells, were settled by majority
+against L3, an "independently published copy", a typeset PDF reconstruction
+of unstated author, title and year, known only through the record of its
+disagreements with L1 that a public TRIZ web application keeps, and, for three
+cells, L4, a fragment from the notes of lecture 9 of a Chinese graduate course
+on creative thinking. L3 and L4 are of unknown printed origin. A reading that
+repeats a principle number, which the matrix never does, counts as a
+transcription error and got no vote. In 18 further cells L3 alone differs
+from L1 and L2, which agree, and the agreed reading is kept. The result has
+1,248 non-empty and 234 empty cells. No transcription read has more than 1,248
+non-empty cells; the figure of 1,263 often quoted is in none of them.
 
 The Foundation's page presents itself as Appendix 1 of Altshuller, «Алгоритм
-изобретения» (Moscow: Московский рабочий, 1973). The 1973 print was not read,
-so a claim about the print rests on the page. The page holds 1,247 non-empty
-and 235 empty off-diagonal cells, two of the non-empty ones corrupt (28 31 and
-36 39). It equals L2 in all 40 disputed cells. Against the matrix here 29 cells
-differ, all disputed: 9 in order only, 17 in content, 2 corrupt on the page,
-where the matrix keeps its reading, and 35 37, empty on the page and `1` here.
-In the other 11 the page and the matrix agree. The page carries no annotation,
-so it does not say whether the 17 content differences are typing errors on
-the page or differences in the print. The matrix keeps the majority reading,
-and the L2 column below equals the Foundation's table.
+изобретения» (Moscow: Московский рабочий, 1973). The 1973 print was not read.
+The page holds 1,247 non-empty and 235 empty off-diagonal cells, two of the
+non-empty ones corrupt (28 31 and 36 39). It equals L2 in all 40 disputed
+cells. Against the matrix here 29 cells differ, all disputed: 9 in order only,
+17 in content, 2 corrupt on the page, where the matrix keeps its reading, and
+35 37, empty on the page and `1` here. In the other 11 the page and the matrix
+agree. The page carries no annotation, so it does not say whether the 17
+content differences are typing errors on the page or differences in the print.
+The matrix keeps the majority reading, and the L2 column below equals the
+Foundation's table.
 
 ## Disputed cells
 
