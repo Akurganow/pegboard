@@ -404,6 +404,7 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - The checklist states neither Verified-only rule, and no page read says how an organization becomes Verified.
   The pages read were the checklist, Submit your plugin, Publish to the directory, Plugin structure and testing, Plugin feature support across platforms and Connector verification.
 - After a commit to `main`, the directory scans every submission of this repository again, with no button pressed.
+  A submission that uses the scheduled check alone has a new commit picked up about every 6 hours.
   Each scan is a new row in the submission's version list, and the plugin's version number stays when the commit did not change it.
 - The same files can pass one scan and be refused by the next.
 - The finding "Commands in the plugin's text" names files, each under a category, and names no matched word.
@@ -412,6 +413,10 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - A web address does not stop a plugin that has no live version.
   Once the plugin is live, a web address can stop an update that changes its text, unless it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
 - `claude plugin validate --profile directory` does not report that finding.
+- The finding "Text changed in a plugin with commands" refuses an update that changes the text of a live plugin holding a code block or a web address.
+  Its list of files includes files the update did not change.
+  It also includes the top-level README and manifests whose only addresses stand in links and link fields, and whether those alone stop an update is not known.
+- A plugin's page in the directory shows a Source link to the repository.
 - For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".
   The advice is no finding, and the command exits 0.
   The directory's finding can name, under the category install, a README that holds such a line.
