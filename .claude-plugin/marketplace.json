@@ -19,7 +19,7 @@
     {
       "name": "cognitive-load",
       "source": "./bundles/cognitive-load",
-      "description": "Separates the cognitive load a task needs from the load a code base's structure adds, and names the change that removes the second.",
+      "description": "Separates the cognitive load a task needs from the load the structure adds, and names the change that removes the second.",
       "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/cognitive-load",
       "category": "Developer Tools"
     },
@@ -33,7 +33,7 @@
     {
       "name": "prose-discipline",
       "source": "./bundles/prose-discipline",
-      "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labelled review comments.",
+      "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labeled review comments.",
       "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/prose-discipline",
       "category": "Productivity"
     },

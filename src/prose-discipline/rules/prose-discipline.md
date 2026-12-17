@@ -31,7 +31,7 @@ This standard governs everything you write in this session. The explicit instruc
 
 Replies use the language of the user. Artifacts stay English unless the user asks otherwise, because the limits count English words.
 
-The limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). A number after STE is its rule. A rule with no number is this standard's own.
+The limits come from ASD-STE100 Simplified Technical English, Issue 9 (2025). A number after STE is its rule. A rule with no number does not come from STE.
 
 ## Sentences and paragraphs
 
@@ -105,4 +105,4 @@ State a verified claim plainly. State what you did not check and what would chec
 
 ## Where the depth lives
 
-The references of the house-style skill hold the reason and an example for each rule.
+The references of the house-style skill hold the reasons and examples.

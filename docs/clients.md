@@ -28,6 +28,8 @@ The reasons built on these facts are in [About this repository's design](design.
 - Claude Code namespaces a plugin skill by its plugin: `skills/review/` in `my-plugin` is `/my-plugin:review`.
   The bare `/review` also works unless another command already uses that name.
 - Skill descriptions sit in context, and a skill's full content loads only when it is invoked.
+- WebFetch, its page-reading tool, returns for most pages the answer of a separate model call and not the page's text.
+  `distilled-research` counts a quote as literal only from a page's own text, so a quote from such a page is a paraphrase.
 
 ### Always-on instructions
 
@@ -265,6 +267,9 @@ The reasons built on these facts are in [About this repository's design](design.
 - A package skill has the qualified name `agent-plugin-<slug>-<hash>:<skill>`.
 - The hash is the first eight hex digits of the SHA-256 of the key.
   For a package directly under a plugins root, the key is `plugin.json`'s `name`.
+  `hermes plugins install` installs a package there under the manifest `name`.
+- The slug is the manifest `name` in lower case, with each character other than an ASCII letter, digit, `_` or `-` turned into `-`.
+  Hermes then strips leading and trailing `-` and `_`.
 - Hermes leaves plugin skills out of the system prompt's `<available_skills>` index.
 - The agent's `skills_list` tool shows the qualified name.
 - A package skill gets no slash command, because Hermes builds slash commands from skill directories only.
@@ -404,14 +409,19 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
 - The checklist states neither Verified-only rule, and no page read says how an organization becomes Verified.
   The pages read were the checklist, Submit your plugin, Publish to the directory, Plugin structure and testing, Plugin feature support across platforms and Connector verification.
 - After a commit to `main`, the directory scans every submission of this repository again, with no button pressed.
+  A submission that uses the scheduled check alone has a new commit picked up about every 6 hours.
   Each scan is a new row in the submission's version list, and the plugin's version number stays when the commit did not change it.
 - The same files can pass one scan and be refused by the next.
 - The finding "Commands in the plugin's text" names files, each under a category, and names no matched word.
   Its categories include install; download, web address, or link; and settings, credentials, hooks, or agents.
   Its list of files is not known to be complete.
 - A web address does not stop a plugin that has no live version.
-  Once the plugin is live, a web address can stop an update that changes its text, unless it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+  Once the plugin is live, the finding "Text changed in a plugin with commands" refuses an update that changes its text while a file holds a code block or a web address.
+  An address passes when it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+  The finding's list of files includes files the update did not change.
 - `claude plugin validate --profile directory` does not report that finding.
+  It also includes the top-level README and manifests whose only addresses stand in links and link fields, and whether those alone stop an update is not known.
+- A plugin's page in the directory shows a Source link to the repository.
 - For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".
   The advice is no finding, and the command exits 0.
   The directory's finding can name, under the category install, a README that holds such a line.

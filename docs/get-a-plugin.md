@@ -30,6 +30,9 @@ codex plugin add <name>@pegboard
 
 CI installs it on Ubuntu, macOS and Windows.
 
+A package that carries hooks, such as `prose-discipline`, runs them in Codex only after you review and trust them.
+Codex asks again after each release, because a release changes the installed package.
+
 ## Oh-My-Pi
 
 ```
@@ -50,6 +53,19 @@ hermes plugins enable <name>
 Keep the `plugins/<name>` suffix: without it Hermes copies the whole repository, and its two-level scan finds no package.
 
 CI installs it on Ubuntu and macOS.
+
+Hermes lists no plugin skill in its system prompt.
+To keep `prose-discipline` active in every session, merge these lines into the `skills:` block of `config.yaml`:
+
+<!-- hermes-auto-load:start -->
+
+```yaml
+skills:
+  auto_load:
+    - agent-plugin-prose-discipline-cf518319:house-style
+```
+
+<!-- hermes-auto-load:end -->
 
 ## Cursor
 

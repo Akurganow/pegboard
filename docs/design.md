@@ -15,13 +15,18 @@ So one package has three client manifests and four catalogues, and each repeats 
 Every build carries its own `LICENSE`.
 A package installs alone, and Agent Plugins 1.0.0 §4.1 keeps every path it supplies inside its root.
 So each build carries its own copy, not a path to a root file.
+A package that quotes material under another license has a hand-written `src/<name>/NOTICE`, and the builder appends it to that package's `LICENSE`, because such a license asks for its text or its address and the package text holds no address.
 
 A copy kept by hand drifts from its source, and nothing notices until a reader does.
 So each package has one hand-written source, `src/<name>/`, and its `source.json` is the only source of the package's metadata.
 No client reads `src/`, and no catalogue points into it.
 A client manifest could not hold the metadata, because that client would load the source.
 `tools/build.sh` writes `bundles/<name>/`, `plugins/<name>/` and the four catalogues from `src/`.
-`tools/regenerate.sh` fills the README regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
+`tools/regenerate.sh` fills the regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
+The builder copies a package README and each Markdown file of a skill into both builds without region markers or `doctoc`'s comments, because only `tools/regenerate.sh` reads them and it reads `src/`.
+It writes each entry of a table of contents as its title alone, because the text of a package holds no link (`.agents/rules/package-text.md`).
+A file that two skills of one package read stands once under `src/<name>/shared/`, and the builder copies it into each skill, so no skill reads outside its own folder.
+`src/distilled-research/rules/source-rules.md` is the one source of the rules on sources that both skills of that package apply, and `tools/regenerate.sh` writes it into a region of each `SKILL.md`.
 The builder is a separate script because the release job runs it alone, and that job has `jq` and no Node.js, which `doctoc` needs.
 CI runs `tools/regenerate.sh` and fails when the tree then differs from the commit.
 The failure message names the command that repairs it.
@@ -85,9 +90,9 @@ A client that implements Agent Plugins 1.0.0 can load `plugins/<name>` directly.
 The specification defines no repository-level catalogue.
 How a client gets from this repository to a plugin root is specific to that client.
 So [Get a plugin](get-a-plugin.md) has a section for each client, with its install command where one is known.
-A package README links to that page and holds no install command.
-The README of a package submitted to the Anthropic plugin directory also names no file and holds no code block.
-The directory scans only a submission's plugin folder, and its finding "Commands in the plugin's text" can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
+A package README holds no install step and names no page of this repository; `.agents/rules/package-text.md` owns what it holds.
+The directory scans only a submission's plugin folder, and its findings on commands and web addresses can name a package README ([Anthropic plugin directory](clients.md#anthropic-plugin-directory)).
+The listing shows a link to the repository, where the root README links to that page.
 
 ## The listing icon is uploaded, not shipped
 
@@ -124,9 +129,8 @@ A package holds a second skill when one skill carried two jobs with different tr
 In `triz-thinking`, `ariz` walks ARIZ-85C, a nine-part algorithm that the matrix route never opens.
 `contradiction` keeps the matrix route, and hands a problem it did not crack to `ariz`.
 In `distilled-research`, `vet-sources` rates a list of sources on its own, in the main thread.
-`triangulate` runs the full research and reads the files `vet-sources` owns, so the two install together.
-`vet-sources` reads nothing from `triangulate`: the dependency runs one way.
-Its vetter brief defines the plan fields it reads, so the skill stands alone.
+`triangulate` runs the full research.
+Each of the two carries its own copy of the tiers, the record rules and the vetter brief, written once under `src/distilled-research/shared/`, so either stands alone.
 `toc-thinking` stays one skill.
 Its five trees form one sequence, and each tree's output is the next one's input.
 
@@ -157,7 +161,7 @@ It states facts, as Claude Code advises for hook text ([Claude Code](clients.md#
 
 Hermes loads no hooks and no `rules/` from a package ([Hermes](clients.md#hermes)).
 So `skills/house-style/SKILL.md` carries the full rules in a generated region.
-The package README shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` computes from the manifest `name`.
+`docs/get-a-plugin.md` shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` computes from the manifest `name`.
 
 A Hermes native plugin could add a system-prompt section, but it needs `plugin.yaml` and an `__init__.py` ([Hermes](clients.md#hermes)).
 When a directory holds both manifests, Hermes loads the native one and skips the portable `plugin.json`.
@@ -378,7 +382,7 @@ A release runs only the sessions its changes can affect.
 `run` copies a session from the latest complete run of the same skill, client and repeat when the session's inputs are equal and it did not fail.
 The inputs of a session without the package are the client command, which holds the prompt, the model and the flags.
 A session with the package adds the package tree the client installs, less the manifests' `version`, README and LICENSE.
-The tree covers the whole package, because a skill reads its siblings' files: `triangulate` reads `../vet-sources/SKILL.md`, and Codex counts that read as a load of `vet-sources`.
+The tree covers the whole package, because a session loads the package as a whole: the description of every skill in it competes for the prompt, and its hooks and rule files apply to the session.
 So a release that changed only a README runs no session, and a skill edit reruns the sessions with the package of every skill in its package.
 The sessions without the package rerun when their prompt or the client command changes, or when the last run's session failed.
 When the fresh sessions ran on another model than the copied ones, the copied ones run again, so a record holds one model.

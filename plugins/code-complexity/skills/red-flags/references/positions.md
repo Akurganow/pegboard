@@ -1,22 +1,17 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Where the book takes a side](#where-the-book-takes-a-side)
-  - [Method length](#method-length)
-  - [Comments](#comments)
-  - [Test-driven development](#test-driven-development)
-  - [Positions argued in the book alone](#positions-argued-in-the-book-alone)
-  - [What the evidence read says](#what-the-evidence-read-says)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- Where the book takes a side
+  - Method length
+  - Comments
+  - Test-driven development
+  - Positions argued in the book alone
+  - What the evidence read says
 
 # Where the book takes a side
 
-The book argues against several common practices. A review that leans on one
-of these positions says whose it is and, where a text of the other side was
-read, what the other side says. Three positions were argued out between John
-Ousterhout and Robert Martin in a written discussion from September 2024 to
-February 2025. Quotations from it name the speaker and the section heading.
+The book argues against several common practices. Where a text of the other
+side was read, it is quoted here. Three positions were argued out between John
+Ousterhout and Robert Martin in their written discussion "A Philosophy of
+Software Design vs Clean Code", held from September 2024 to February 2025.
+Quotations from it name the speaker and the section heading.
 Section numbers are those of the second edition of the book, and "1e" or "2e"
 after a quotation names the edition whose wording is quoted.
 
@@ -27,8 +22,7 @@ evidence that was read.
 
 Ousterhout: the advice in *Clean Code* on method length "is so extreme that it
 encourages programmers to create teeny-tiny methods that suffer from both
-shallow interfaces and entanglement" (Method Length). The book's rule, depth
-before length, is in `decisions.md`.
+shallow interfaces and entanglement" (Method Length).
 
 Martin: "It is certainly possible to over-decompose code", and he decides how
 far to go by the rule that a method should do "One Thing" (Method Length).
@@ -52,16 +46,17 @@ Where they ended (Comments Summary): "We agree that implementation code only
 needs comments when the code is nonobvious." On interfaces, Martin agrees for
 public APIs but sees little need to comment interfaces internal to the team.
 
-For a review: a missing interface comment is a finding under the book, and the
-reader should know the book is one side. Google's reviewer guide is on the same
-side for the reason a comment exists (`decisions.md`).
+This skill's reading: under the book a missing interface comment is a finding,
+and the book is one side of the dispute. Google's reviewer guide is on the same
+side for the reason a comment exists: comments "explain why some code exists,
+and should not be explaining what some code is doing" ("What to look for in a
+code review").
 
 ## Test-driven development
 
-The book: "I am not a fan of test-driven development. The problem with
-test-driven development is that it focuses attention on getting specific
-features working, rather than finding the best design. This is tactical
-programming pure and simple" (§19.4, 1e). Its one exception: write the tests
+The book: "The problem with test-driven development is that it focuses
+attention on getting specific features working, rather than finding the best
+design" (§19.4, 1e). Its one exception: write the tests
 first when fixing bugs.
 
 In the discussion Ousterhout withdrew his description of the practice ("guilty
@@ -70,25 +65,19 @@ developers to work too tactically, in units of development that are too small;
 it discourages design thinking" (Test-Driven Development). Whether the second
 edition's §19.4 keeps the first edition's sentences quoted above is not known.
 His alternative, which Martin names "bundling": write a few methods or a class,
-then their tests.
+then their tests (Test-Driven Development).
 
 Martin: "I think we simply disagree that TDD discourages design" (Test-Driven
 Development). Where they ended (TDD Summary): both agree that unit tests are
 essential and that TDD can produce well-designed systems. The risk of bad
 design under TDD stayed in dispute.
 
-For a review: this skill reviews a design, not a process. It raises the
-position only when the design shows the symptom the book names, features
-accreted with no abstraction between them, and then calls the process one
-candidate cause.
-
 ## Positions argued in the book alone
 
 These were not part of the discussion. Each is the book's, at the section
-given. No text of the other side was read, so none is quoted, and a finding
-that rests on one of these says so.
+given. No text of the other side was read, so none is quoted.
 
-- **Small classes.** "Classitis" (§4.6): see `principles.md`. The target is the
+- **Small classes.** "Classitis" (§4.6). The target is the
   belief that more classes are better, not any particular size.
 - **Implementation inheritance.** It "creates dependencies between the parent
   class and each of its subclasses ... this results in information leakage
@@ -104,7 +93,8 @@ that rests on one of these says so.
 - **Getters and setters.** They "are shallow methods (typically only a single
   line), so they add clutter to the class's interface without providing much
   functionality" (§19.6, 1e).
-- **Over-defensive exceptions.** `decisions.md` quotes the warning (§10.2, 1e).
+- **Over-defensive exceptions.** The book warns against rejecting with an
+  exception anything that looks even a little suspicious (§10.2).
 
 ## What the evidence read says
 
@@ -128,8 +118,8 @@ concern.
   associated with quality and productivity. Quality is functional correctness.
   Single-group study.
 
-**Method length.** No study read isolates one method's length as a cause of
-defects. Nearby work:
+**Method length.** None of the studies below isolates one method's length as a
+cause of defects. Nearby work:
 
 - Landman, Serebrenik and Vinju, ICSME 2014: in 17.8 million Java methods the
   correlation between lines of code and cyclomatic complexity is "only
@@ -144,7 +134,3 @@ defects. Nearby work:
 - Sjøberg and others, *IEEE TSE* 39(8), 2013: once file size and the number of
   changes were controlled, none of 12 code smells was significantly associated
   with more effort. Small sample.
-
-A review states none of the positions above as a research finding. It states
-them as the book's, with the section, and lets the user weigh them against the
-team's practice.

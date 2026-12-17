@@ -1,31 +1,25 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [The catalogue of extraneous load in code](#the-catalogue-of-extraneous-load-in-code)
-  - [Complex conditionals](#complex-conditionals)
-  - [Nested ifs](#nested-ifs)
-  - [Inheritance nightmare](#inheritance-nightmare)
-  - [Too many small methods, classes or modules](#too-many-small-methods-classes-or-modules)
-  - [Responsible for one thing](#responsible-for-one-thing)
-  - [Too many shallow microservices](#too-many-shallow-microservices)
-  - [Feature-rich languages](#feature-rich-languages)
-  - [Business logic and HTTP status codes](#business-logic-and-http-status-codes)
-  - [Abusing DRY principle](#abusing-dry-principle)
-  - [Tight coupling with a framework](#tight-coupling-with-a-framework)
-  - [Layered architecture](#layered-architecture)
-  - [Domain-driven design](#domain-driven-design)
-  - [Cognitive load in familiar projects](#cognitive-load-in-familiar-projects)
-  - [The long-run questions](#the-long-run-questions)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- The catalogue of extraneous load in code
+  - Complex conditionals
+  - Nested ifs
+  - Inheritance nightmare
+  - Too many small methods, classes or modules
+  - Responsible for one thing
+  - Too many shallow microservices
+  - Feature-rich languages
+  - Business logic and HTTP status codes
+  - Abusing DRY principle
+  - Tight coupling with a framework
+  - Layered architecture
+  - Domain-driven design
+  - Cognitive load in familiar projects
+  - The long-run questions
 
 # The catalogue of extraneous load in code
 
 The sections of Artem Zakirullin's "Cognitive load is what matters", a
-practitioner's essay, in its order and wording. Copyright (c) 2023 Artem
-Zakirullin, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The
-quotations are unchanged, and `sources.md` names the copy and its commit. What
-to look for in each section is in the table of Step 4 in `SKILL.md`.
+practitioner's essay, in its order, quoted or paraphrased. Copyright (c) 2023
+Artem Zakirullin, under CC BY 4.0. The quotations are unchanged. A statement
+marked "this skill's reading" is the skill's own.
 
 The essay defines its subject as "how much a developer needs to think in order
 to complete a task", and calls its own model simplistic: "🧠: fresh working
@@ -36,13 +30,13 @@ on this type of cognitive load."
 
 ## Complex conditionals
 
-The fix: "Introduce intermediate variables with meaningful names". The reader
+The move: "Introduce intermediate variables with meaningful names". The reader
 then holds three names instead of five conditions. The essay gives no count
 above which to apply it.
 
 ## Nested ifs
 
-Each level of nesting is a precondition the reader carries. The fix is early
+Each level of nesting is a precondition the reader carries. The move is early
 returns: "We can focus on the happy path only, thus freeing our working memory
 from all sorts of preconditions." The essay gives no depth threshold.
 
@@ -59,10 +53,8 @@ too many shallow modules can make it difficult to understand the project. Not
 only do we have to keep in mind each module's responsibilities, but also all
 their interactions."
 
-In this skill's terms, a deep module keeps the task's elements behind its
+This skill's reading: a deep module keeps the task's elements behind its
 interface, and a shallow one hands them to every caller as extraneous elements.
-The `code-complexity` package of this marketplace, when installed, judges depth
-for each module. This skill counts what the reader must hold.
 
 ## Responsible for one thing
 
@@ -90,8 +82,8 @@ OK, as long as they are orthogonal to each other."
 ## Business logic and HTTP status codes
 
 A custom mapping from numbers to meanings must be rebuilt by every reader, on
-the front end, in QA, in support. "Prefer self-describing strings." It applies
-to a response, a database column or a log.
+the front end and in QA. "Prefer self-describing strings." It applies to all
+numeric statuses, "in the database or wherever".
 
 ## Abusing DRY principle
 
@@ -104,16 +96,14 @@ your code."
 
 "By relying too heavily on a framework, we force all upcoming developers to
 learn that "magic" first." The inner quotation marks are the essay's own. Its
-fix: "Use the framework in a library-like fashion."
+move: "Use the framework in a library-like fashion."
 
 ## Layered architecture
 
 Hexagonal and onion layering, in the essay's experience: "Abstraction is
 supposed to hide complexity, here it just adds indirection." Its rule: "Do not
 add layers of abstractions for the sake of an architecture. Add them whenever
-you need an extension point that is justified for practical reasons." The
-`code-complexity` package's Pass-Through Method flag is the same finding from the
-design side.
+you need an extension point that is justified for practical reasons."
 
 ## Domain-driven design
 
@@ -125,13 +115,14 @@ create a lot of extraneous cognitive load - future developers are doomed."
 
 The essay quotes Dan North: "familiarity is not the same as simplicity." Its
 own sentence: "The more unique mental models there are to learn, the longer it
-takes for a new developer to deliver value. If you keep the cognitive load low,
-people can contribute to your codebase within the first few hours of joining
-your company."
+takes for a new developer to deliver value." Its measure for a newcomer: "If
+they're confused for more than ~40 minutes in a row - you've got things to
+improve in your code."
 
 ## The long-run questions
 
-The essay's test for an architecture, in place of how it feels:
+The essay's test for an architecture, in place of how it feels, from its
+section "Examples":
 
 - "Is it easy to reproduce and debug an issue? Or do you have to jump across
   the call stacks or distributed components, trying to make sense of everything
@@ -141,6 +132,6 @@ The essay's test for an architecture, in place of how it feels:
 - "Can new people add features quickly? Are there some unique mental models to
   learn?"
 
-The essay attaches no threshold to any of the three, and neither does this
-skill. It adds: "Involve junior developers in architecture reviews, they will
-help you to identify the mentally demanding areas."
+The essay attaches no threshold to any of the three. The essay adds: "Involve
+junior developers in architecture reviews, they will help you to identify the
+mentally demanding areas."

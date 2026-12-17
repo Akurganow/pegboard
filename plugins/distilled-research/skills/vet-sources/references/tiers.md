@@ -14,10 +14,6 @@ The Legend text column is what a reply copies.
 
 Commentary is a source that repeats or discusses another source's measurement or document. A news summary is commentary.
 
-## The test
-
-Name who wrote the source and who stands behind it. Check whether it makes the claim first or repeats another source. Search for mentions made outside it (lateral reading), apart from listings and aggregators, which mirror their targets. Assign the highest tier whose row fits.
-
 ## What moves a source
 
 A move up needs the evidence column of the destination tier.
@@ -25,11 +21,15 @@ A move up needs the evidence column of the destination tier.
 - Up one tier: an independent mention by a higher-tier source.
 - Up one tier: a fitting record that rates it well, or a named author with a checkable record.
 - Down one tier: no named author, or a claim copied from another source.
-- Down one tier: a repository with stars but no forks or history.
+- Down one tier: a repository with stars, no forks and a history under a week.
 - Down one tier: a fitting record that flags it, such as for low reliability, or a stale update on a fast-moving topic.
 - Down one tier: a correction notice that changes the source's results, data or conclusions. A correction of metadata (funding, affiliation, typo) goes in `reason` and moves no tier.
-- A retraction or expression-of-concern notice moves no tier. It sets `keep` = `no` by the keep rule in `briefs/vetter.md`.
+
+## What moves no tier
+
+- A retraction or expression-of-concern notice moves no tier.
 - Official authorship says who wrote a source and not that it was audited, so a large vendor repository can stay tier B.
+- A mention by a listing or an aggregator moves no tier, because those mirror their targets.
 - "No mention found" and `not checked` move a source neither way.
 
 ## When the page cannot be read

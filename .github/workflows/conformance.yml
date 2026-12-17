@@ -12,7 +12,7 @@ name: conformance
 # to the branch and once for the pull request — for one identical result.
 #
 # Both events start a run only when a path a job here reads has changed. A
-# change to any other file, such as a page under docs/, starts none, because
+# change to any other file, such as a page under docs/ that no script writes, starts none, because
 # no job would read it. If `main` comes to require a check of this workflow, a
 # pull request that starts no run stays blocked.
 on:
@@ -29,6 +29,7 @@ on:
       - .omp-plugin/**
       - .cursor-plugin/**
       - README.md
+      - docs/get-a-plugin.md
       - LICENSE
       - .gitattributes
       - .gitignore

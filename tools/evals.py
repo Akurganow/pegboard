@@ -483,9 +483,9 @@ def package_tree(bundle: Path) -> str:
 
 # What can change a session's result. The command holds the prompt, the model
 # alias, the thinking level and the arm's flags. The package tree is the whole
-# package, not the skill's folder: a skill reads its siblings' files
-# (triangulate's SKILL.md reads ../vet-sources/SKILL.md), and Codex counts such
-# a read as a load of the sibling. The without arm runs without the package.
+# package, not the skill's folder: a session loads the package as a whole, so
+# a sibling skill's description and the package's hooks and rule files can
+# change the result. The without arm runs without the package.
 def session_inputs(adapter, case: dict, arm: str, tree: str | None) -> str | None:
     if arm == "with" and tree is None:
         return None

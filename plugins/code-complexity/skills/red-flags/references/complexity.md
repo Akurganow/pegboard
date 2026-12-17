@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Complexity, as the book defines it](#complexity-as-the-book-defines-it)
-  - [Definition](#definition)
-  - [The weighting](#the-weighting)
-  - [Change history as a stand-in for time spent](#change-history-as-a-stand-in-for-time-spent)
-  - [Three symptoms](#three-symptoms)
-  - [Two causes](#two-causes)
-  - [Incremental](#incremental)
-  - [What this definition is not](#what-this-definition-is-not)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Complexity, as the book defines it
 
 Section numbers are those of the second edition of *A Philosophy of Software
@@ -21,10 +7,9 @@ Design*. "1e" or "2e" names the edition whose wording is quoted.
 
 Complexity is "anything related to the structure of a software system that
 makes it hard to understand and modify the system" (§2.1, 1e). The reader
-decides: "If someone reading your code says it's not obvious, then it's not
-obvious, no matter how clear it may seem to you" (ch. 18, 2e). It comes down
-to information: how much a developer must hold in mind to do a task, and how
-obvious that information is (`aposd-vs-clean-code`, Introductions).
+decides what is obvious (ch. 18). It comes down to information: how much
+a developer must know to do a task, and how obvious that information is
+(Ousterhout and Martin, Introductions).
 
 ## The weighting
 
@@ -36,9 +21,10 @@ it is never seen "is almost as good as eliminating the complexity entirely."
 
 ## Change history as a stand-in for time spent
 
-No study read tests change frequency times complexity as a ranking, so the
-ranking is this skill's judgement. The studies below bear on its ingredients
-and mostly measure defects, not how hard a design is to understand or change.
+The ranking by how often a part is touched times what a touch costs rests on
+no study, so it is this skill's judgement. The studies below bear on its
+ingredients and mostly measure defects, not how hard a design is to understand
+or change.
 
 - Graves and others, *IEEE TSE* 26(7), 2000 (abstract): in one large system,
   "the number of times code has been changed is a better indication of how
@@ -55,15 +41,15 @@ and mostly measure defects, not how hard a design is to understand or change.
 - Sjøberg and others, *IEEE TSE* 39(8), 2013 (abstract): file size and the
   number of changes explained almost all modelled variation in effort. Limit: 6
   developers, 298 files.
-- Tornhill and Borg, TechDebt 2022 (full text, nearly all): in 39 proprietary
+- Tornhill and Borg, TechDebt 2022: in 39 proprietary
   codebases, low-quality code had 15 times more defects and took 124% more
   development time. Limits: the score comes from the first author's company's
   tool, the data cover 6 to 12 months, and the study shows association and does
   not test change frequency.
 
-For Step 7: three studies compare history with size and favour history. Absolute
-churn, a close relative of a raw commit count, predicted poorly and churn
-relative to size predicted well (Nagappan and Ball).
+Three of these studies compare history with size and favour history. In this
+skill's reading, absolute churn (Nagappan and Ball) is a close relative of a
+raw commit count.
 
 ## Three symptoms
 
@@ -80,9 +66,9 @@ relative to size predicted well (Nagappan and Ball).
 "Of the three manifestations of complexity, unknown unknowns are the worst"
 (§2.2, 1e). The book gives no other overall ranking.
 
-The book's "cognitive load" is an amount of information a developer must know,
-not working-memory load. When a finding is about how many things a reader
-must keep in mind at once, it belongs to the `cognitive-load` package.
+This skill's reading: the book's "cognitive load" is an amount of information a
+developer must know. It is not the load on working memory, which is how many
+things a reader keeps in mind at once.
 
 ## Two causes
 
@@ -101,9 +87,11 @@ result.
 
 ## What this definition is not
 
-Brooks separates essence from accidents, "those difficulties that today attend
-its production but that are not inherent", and puts design inside the essence.
-Ousterhout's complexity cuts across that line: it is how hard one design makes
-a system to understand and change, whichever category the cause falls in. A
-removable finding is therefore not "accidental" by that fact, and the word
-"accidental" is Brooks'. This reading of the two texts is the skill's own.
+Brooks, in "No Silver Bullet", separates essence from accidents, "those
+difficulties that today attend its production but that are not inherent", and
+puts design inside the essence.
+
+This skill's reading: Ousterhout's complexity cuts across that line. It is how
+hard one design makes a system to understand and change, whichever category the
+cause falls in. A removable finding is not "accidental" by that fact, and the
+word "accidental" is Brooks'.

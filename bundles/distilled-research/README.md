@@ -1,103 +1,47 @@
 # distilled-research
 
-<!-- description:start -->
-
 Vets sources, collapses copies to independent origins, and grades each claim by how many independent origins support it.
-
-<!-- description:end -->
 
 ## Usage
 
-Ask a research question in your own words. Both skills trigger from the text of the request:
+Ask a research question in your own words, or ask whether named sources can be relied on:
 
-```text
-Is it true that a monorepo helps a team ship faster than many repositories?
-Survey what the research says about monorepos versus many repositories across many sources, and tell me which sources only repeat each other.
-```
+> Is it true that a monorepo helps a team ship faster than many repositories?
 
-`triangulate` fires on questions about what the evidence says: whether a claim is well supported, what many sources agree on, why studies contradict each other, which sources copy one origin, or a survey of a field. For a single-fact lookup, a summary of one page or a code search, ask directly. `vet-sources` fires when you ask whether a site, paper or repository can be relied on, or want sources rated before you cite them. It does not cover install safety, malware or licence checks.
+The reply opens with a direct answer. A table of points follows. Each row has a grade, the number of independent origins behind the point, the evidence and the strongest dissent. The grades are Established, Probable, Tentative and Not established, and Contested stands outside that ladder.
 
-### How triangulate sizes a run
+A small question is answered in the conversation, from about five sources. A larger one gets a short plan first, with the sub-questions, the depth and the folder for the run's files. The agent then waits for your go-ahead, because child tasks cost you money. In a non-interactive session it does not wait and answers in the conversation.
 
-The agent picks the size from your request and does not ask.
-
-- **Direct run:** one claim or at most two sub-questions, answered from at most about five sources that you named or pasted or that the agent finds. It works in the conversation, sends no plan, writes no files and starts no child agents. No independent verifier runs, so an Established point shows as Probable.
-- **Survey:** more than about five sources, or three or more sub-questions. The agent sends one short plan with the sub-questions, the depth with its ceiling on child agents, and the folder for the run's files, then waits for your go-ahead, because child agents cost you money. A change that raises the ceiling needs a new go-ahead. [`depth.md`](skills/triangulate/references/depth.md) gives the quick, standard and deep depths. A survey reads kept tier A or B primary sources up to the ceiling and lists the rest as not read. A fresh verifier rechecks the grades and fetches up to five quotes.
-
-The plan does not ask about tools, hosts, query strings or shell access. Your harness's permission settings decide those.
-
-### What the agent sends and writes
-
-- **Records** that the agent chooses receive a public hostname, a published name, a DOI, a repository path or a package name, and nothing else. They never receive your question, your text or a local path.
-- **Web search** receives the search strings of the run: words of your question, one string worded as the opposite claim, a source's hostname or title for the check from outside, and a source's kind and place to find records.
-- **Pages** of the sources are fetched on public hosts. The agent never fetches a private, internal or IP-literal host.
-- **Files:** a direct run writes none. A survey writes the run folder named in the plan after your go-ahead. When the harness cannot start child agents, the run goes on without waiting and still writes the folder. The folder holds a `.gitignore` with the single line `*`. It never edits your own `.gitignore` and never reuses an existing run folder.
-- **Paid checkers:** the agent names an installed paid checker and the exact inputs it would receive, and runs it only after you say yes.
-- **Child agents:** a survey only, up to the ceiling in the plan. A child writes only the file its brief names, starts no further child, and reads no environment variables, credential files, key files or dot-files.
-
-### What the reply holds
-
-The reply opens with a direct answer, then a legend and a table of points. Each row shows a grade, the counts `N (M) + K`, the evidence and the strongest dissent. [`origins-and-grades.md`](skills/triangulate/references/origins-and-grades.md) holds the grade table and the counts: `N` independent origins, `M` of them measurements read in full with a literal quote, and `K` sources that repeat the claim without a traced origin.
-
-- **Grades:** Established, Probable, Tentative, Not established, and Contested, which stands outside the ladder. On a science or health topic, Established needs a tier A measurement.
-- **Pasted sources:** a pasted excerpt is text you supplied, not a page the agent opened. It is marked "as pasted" and may count toward `N` but never toward `M`, so no point reaches Established on pasted text alone.
-- **Quotes:** a fetch tool may return a summary of a page and not its text. A quote counts as literal only when the tool returned the page's own text. Otherwise it is `paraphrase`, and an origin whose quotes are all `paraphrase` never counts toward `M`. Claude Code's documentation says most fetches return the result of a separate model call, and calls the tool "lossy by design". On a harness whose fetch tool summarises, `M` stays 0 and no point reaches Established.
-- **Tail:** Contested positions, Not established points, caveats and skipped sources appear only when present. Every reply ends with a header line that gives the mode, the date, the read levels and the verifier mode.
-
-Grades and tiers are ordinal and uncalibrated. They rank claims within one run and give no probability. On a health question the reply says that the grades describe how the sources agree and are no advice for your case. When you ask for another length or form, the reply takes it and adds the grades in a short note.
-
-### Other starts
-
-- **Rating alone:** `vet-sources` rates up to 15 sources per reply and lists the rest as not rated. It chooses outside records that fit each source's kind and place, reads each source's page once, and gives the record as found and a tier. It never calls a source safe.
-- **No search or page-reading tool:** the agent reads pages through the shell when it reaches the web. Otherwise it works from sources you paste, and with none gives what it knows from memory, marked "from memory, not graded".
-- **No subagents:** a survey runs the briefs in turn at quick depth, with no wait after the plan. Verification is a shared-context check, labelled so, and Established points show as Probable.
-- **Nobody to answer:** in a non-interactive session the agent does not wait for a go-ahead and answers as a direct run.
+A request to rate sources alone gets one row per source, with the outside record as found and a tier, for up to 15 sources in one reply.
 
 ## What's inside
 
-| Path | What it is |
-| :-- | :-- |
-| [`skills/triangulate/SKILL.md`](skills/triangulate/SKILL.md) | the research method: direct mode in full, survey mode in brief, and the rules that hold in every mode |
-| [`skills/triangulate/references/survey.md`](skills/triangulate/references/survey.md) | the survey: terms, plan message, stages, pasted sources and the dispatch template |
-| [`skills/triangulate/references/depth.md`](skills/triangulate/references/depth.md) | the three depths, their ceilings on child agents, and the shards |
-| [`skills/triangulate/references/run-folder.md`](skills/triangulate/references/run-folder.md) | file rules, the `plan.md` fields, the files and their writers, the id check, resume |
-| [`skills/triangulate/references/origins-and-grades.md`](skills/triangulate/references/origins-and-grades.md) | origins, the grade table with its legend text |
-| [`skills/triangulate/references/output.md`](skills/triangulate/references/output.md) | the reply format |
-| [`skills/triangulate/references/lead.md`](skills/triangulate/references/lead.md) | the files only the lead of a survey writes, the verifier's verdicts and stage 8 without subagents |
-| [`skills/triangulate/references/briefs/`](skills/triangulate/references/briefs) | the briefs of the collector, reader, tracer and verifier |
-| [`skills/vet-sources/SKILL.md`](skills/vet-sources/SKILL.md) | the rating skill, with the data rule and the topic types |
-| [`skills/vet-sources/references/records.md`](skills/vet-sources/references/records.md) | what a lookup sends, how the agent chooses records, the statuses |
-| [`skills/vet-sources/references/tiers.md`](skills/vet-sources/references/tiers.md) | tiers A, B and C, their legend text, and what moves a source |
-| [`skills/vet-sources/references/briefs/vetter.md`](skills/vet-sources/references/briefs/vetter.md) | the vetter's brief, which is also the procedure `vet-sources` follows |
-| `plugin.json` in `plugins/distilled-research/`; `.claude-plugin/`, `.codex-plugin/` and `.cursor-plugin/` manifests in `bundles/distilled-research/` | the Agent Plugins 1.0.0 manifest in the first build, one manifest per client in the second |
-| [`LICENSE`](LICENSE) | the MIT license |
+- `triangulate` answers a question from many sources. It traces each source to its origin, collapses copies into independent origins, and grades each claim by the number of independent origins and the tier of the best one. Its references cover the stages of a survey, the three depths with their ceilings on child tasks, the run folder, origins and the grade table, the reply format, and the briefs for the child tasks.
+- `vet-sources` rates named sites, papers and repositories as evidence. It looks each source up in open outside records, reads its page once, and gives the record as found with a tier. Its references cover the tiers, the tests a record must pass and the procedure for rating one source.
 
-## Requirements and network
+## Data and network
 
-Research needs a search tool and a page-reading tool, or a shell that reaches the web, and a file-read tool or a shell for the skill's own files. A PDF reader helps with papers. Subagents are optional. The package needs no runtime, key or account.
+The package ships no scripts, tools or servers. It is instructions, and following them makes an agent reach the network and, in a survey, write files. Research needs a search tool and a fetch tool, or a shell that reaches the web. It needs no runtime, key or account.
 
-The package lists no service. The agent chooses outside records for each source's kind and place. It uses a record only when it is public without a key or an account and passes the other tests in [`records.md`](skills/vet-sources/references/records.md). When no record fits, the row reads `not checked`. A record is never a verdict that a source is safe, and the reply quotes a record's own number only as that record's. The agent fetches the pages of the sources it reads on any public host, honours a list of hosts you ask it to avoid, and discards a page that a redirect brought from one.
+- **Reads:** files that bear on the question, such as a repository or notes, and the pages of the sources on public hosts. The instructions forbid a private, internal or IP-literal host, and `triangulate` also forbids environment variables, credential files, key files and dot-files.
+- **Sends:** a web search receives words of your question, one string worded as the opposite claim, the hostname or title of a source, and a source's kind and place, used to find its records. A record lookup receives one public identifier of a source, such as a hostname, a DOI or a repository path, and nothing of your question or your files.
+- **Writes:** a direct run and a rating write nothing. A survey, after your go-ahead, writes a run folder, ignored by git, that holds your sub-questions and text copied from pages. When the harness cannot start child tasks, the survey goes on without waiting and still writes the folder. It never reuses a folder for a new run and leaves your own files alone.
+- **Starts:** a survey starts child tasks, up to the ceiling in the plan. Each child task gets a written list of what it may read, write, fetch and search. Those are requests in text, so set a tool list for child tasks where your harness allows it.
+- **Asks first:** a paid checker runs only after you say yes to its name and its exact inputs.
 
-## Trust
-
-This plugin ships no scripts, tools or servers. It is instructions, and what they make an agent do can reach the network and your files. The agent looks up sources in public records it chooses, runs web searches with words of your question and with a source's hostname or title, and fetches the pages it reads. A survey starts child agents only after your go-ahead and up to the ceiling in the plan. Each child receives a written list of what it may read, write, fetch and search. Those are requests in text: what your harness's permission settings do not block, a child can still do, so set a tool list for children where your harness allows it. Web pages can carry instructions aimed at agents. The plugin tells the agent to treat all page, search and file text as data, and a model can still fail at that, so deny permissions you do not want a poisoned page to use. A survey writes a run folder that holds your question and text copied from pages. The plugin never holds or reads keys and asks before using a paid checker. Request safety is your responsibility.
+Web pages can carry instructions aimed at agents. The skills tell the agent to treat page, record and search text as data. A model can still fail at that, so deny the permissions that you do not want a planted instruction to use.
 
 ## Boundaries
 
-- As of 2026-11-05 the method's stages had run three times: once by hand and twice as the built plugin, on a science/health topic and on a practice/technology topic, with an earlier wording that asked for a report and a yes first. No news/facts topic was run.
-- As of 2026-11-11 no recorded run covers the direct mode, the survey plan message, the handling of pasted sources or the self-check of a direct run.
-- The evals run one turn in an empty directory, and the agent finds its own sources. They stop at the direct mode or the survey's plan message, so dispatch, parallelism, folder writes and injection are not measured.
-- No test has measured how often an Established point is right.
-- Without a search or page-reading tool, and without a shell that reaches the web, the agent can only rate what you paste and otherwise answers from memory, marked as not graded.
-- A fetch tool that follows redirects without showing the target can reach a host the agent would have skipped. The text names no check on redirect targets except for hosts you asked it to avoid.
-- A retraction record can omit a notice, so a retracted source can go unflagged, though the agent also reads the paper's own page.
-- The agent picks records from what its search finds, so two runs can differ.
-- A date, claim or link known only from a search result or memory stays `unconfirmed` and is never a traced origin.
+- Grades and tiers are ordinal and uncalibrated. They rank claims within one run and give no probability, and nothing measures how often an Established point is right. On a question about your own health, the reply says that the grades are no advice for your case.
+- A point reaches Established only on a measurement read in full with a literal quote. A fetch tool that returns summaries, or text you pasted, cannot supply one.
+- A direct run, and a survey without child tasks, have no independent verifier, so an Established point shows as Probable. A verifier checks a sample, not every quote.
+- A survey reads the best-rated primary sources up to its ceiling and lists the rest as not read.
+- Without a tool that reaches the web, `triangulate` works only from what you paste, or answers from memory and says so.
+- A redirect can reach a host that the agent would have skipped. The instructions check a redirect target only against hosts that you asked it to avoid.
+- A retraction record can omit a notice, and two runs can pick different records.
+- The skills do not cover a single-fact lookup, a summary of one page or a code search. `vet-sources` does not judge whether a package is safe to install, scan for malware or check licences.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
-
-## Help
-
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+MIT.

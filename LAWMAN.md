@@ -73,6 +73,7 @@ contract_version: 4
 - .agents/rules/conformance.md
 - .agents/rules/claims.md
 - .agents/rules/slop.md
+- .agents/rules/package-text.md
 - CONTRIBUTING.md
 
 ## Labels

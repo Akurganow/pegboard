@@ -105,9 +105,12 @@ commit.
   - the four catalogues, `.claude-plugin/marketplace.json`,
     `.agents/plugins/marketplace.json`, `.omp-plugin/marketplace.json` and
     `.cursor-plugin/marketplace.json`;
-  - the README regions between `<!-- NAME:start -->` markers;
+  - the regions between `<!-- NAME:start -->` markers in a README and in
+    `docs/get-a-plugin.md`;
   - the rules region of
-    `src/prose-discipline/skills/house-style/SKILL.md`.
+    `src/prose-discipline/skills/house-style/SKILL.md`, and the source-rules
+    region of both `SKILL.md` files of distilled-research;
+  - a file under `src/<name>/shared/`, in each skill of the package.
 
   `tools/build.sh` writes the builds and the catalogues, `tools/regenerate.sh`
   writes the regions and runs the builder last, and `conformance.yml` fails a

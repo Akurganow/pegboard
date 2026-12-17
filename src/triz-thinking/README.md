@@ -14,57 +14,66 @@ Describe the trade-off in your own words:
 > Find a way out that is not a compromise.
 
 The `contradiction` skill reads your code and history when the session has
-them. It states the contradiction and the ideal final result, maps both sides
-to two or three of Altshuller's 39 parameters, reads each pair's cell of the
-contradiction matrix, and writes what each principle in the cell would mean
-in your system. The reply leads with the strongest direction, stated as a
-change to a named part of your system.
+them. It states the contradiction and the ideal final result, separates the
+opposite properties, maps the trade-off to two or three pairs of Altshuller's
+39 parameters, reads each pair's cell of the contradiction matrix, and writes
+what each principle in the cell would mean in your system. The reply leads
+with the strongest direction, then gives up to four numbered directions, each
+a change to a named part of your system with the new trade-off it brings.
 
 A problem that has outlasted earlier fixes, or whose tensions feed each
 other, goes to the `ariz` skill. It walks ARIZ-85C: Parts 1 to 3 compactly in
 the first reply, then directions from Parts 4 and 5, with assumed facts
-marked. A restated technical contradiction goes back to `contradiction`.
+marked. It also checks the direction it recommends, and walks Parts 8 and 9
+only when you ask.
 
 ## What's inside
 
-Two skills. `contradiction` is the matrix route. Its reference texts hold:
+Two skills.
 
-- the 39 parameters, each with a reading for software;
-- the 40 principles with a reading for software and, where one exists, the analogy of Rea or Fulbright, which `ariz` reads too;
-- the classic matrix as 39 files, one per improving parameter, and a record of where each reading came from;
-- where each reference of both skills was read, and what was not read.
+- `contradiction` resolves a trade-off between two requirements with the
+  classic matrix. Its references hold the 39 parameters and the 40 principles,
+  each with a reading for software and, for principles, the analogy of Rea or
+  Fulbright where it adds to the software reading; the classic matrix cell by
+  cell, with the record of how its disputed cells were settled; and the
+  separation principles.
+- `ariz` walks a hard problem through ARIZ-85C. Its reference holds the nine
+  parts and forty steps, with the formulas quoted and a software reading
+  beside them. The skill's references also hold the 40 principles and the
+  separation principles.
 
-`ariz` is the ARIZ-85C walk, for a problem that has outlasted earlier fixes. Its reference text holds the nine parts and forty steps of ARIZ-85C, with the formulas quoted and a software gloss.
+Both skills carry a bibliography. The principles follow Altshuller, «Алгоритм
+изобретения» (The Algorithm of Invention, 1973), and the matrix is that book's
+table as the Altshuller Foundation's text and public transcriptions give it.
+The four separations are taught in the MATRIZ glossary and the TETRIS
+handbook, and the 1979 wording of some principles comes from Altshuller's
+«Творчество как точная наука» (Creativity as an Exact Science, 1979). ARIZ-85C
+is his algorithm of 1985.
 
-The package carries instructions and reference text only and needs no network
-access. A lookup reads one file of the matrix.
+## Data and network
 
-The matrix is the classic 39-by-39 table with 1,248 non-empty cells, settled
-by majority from several public transcriptions. [The Altshuller Foundation's
-page](https://www.altshuller.ru/triz/technique2.asp) of the table presents
-itself as Appendix 1 of the 1973 edition of «Алгоритм изобретения». The 1973 print was not read.
-The matrix's provenance record lists every reading of each disputed cell.
+Following either skill makes an agent read what the session already holds,
+such as code, history, logs, tests and documents, and the skill's own
+reference files. In `ariz`, step 7.3 compares the novelty of the recommended
+direction with published designs. An agent with web access searches for them. Neither skill writes a
+file or sends a message. Text the user asks for, such as a ticket comment or a
+letter, is drafted in the reply and not sent.
 
 ## Boundaries
 
 - The matrix, the principles and ARIZ give directions, not guarantees. Your
   knowledge of your system decides which direction survives.
-- A problem with no trade-off in it is not a TRIZ problem. Both skills say so.
+- A problem with no trade-off in it is not a TRIZ problem.
 - The software readings of the parameters and principles are this package's
-  own, except the analogies marked with their author. The bibliography reports
-  finding no published mapping of the parameters to software, no study of the
-  classic matrix on software problems, and no published software reading of
-  the 76 standard solutions. The package carries ARIZ-85C's table of typical
-  transformations, not the standard solutions or the pointer to physical
+  own, except the analogies marked with their author. They rest on no
+  published mapping of the parameters or of the 76 standard solutions to
+  software, and on no study of the classic matrix on software problems. The
+  package carries ARIZ-85C's table of typical transformations, not the
+  standard solutions, the earlier solved problems or the pointer to physical
   effects.
-- A tangle of symptoms with no trade-off in sight belongs to the `root-cause`
-  skill of [toc-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/toc-thinking).
-  Both skills hand over only when it is available in the session.
+- The matrix was settled by majority from several public transcriptions. The
+  1973 print was not read, so the disputed cells rest on the transcriptions.
 
 ## License
 
-MIT. Each build of the plugin carries a copy of the license.
-
-## Help
-
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+MIT.

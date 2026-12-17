@@ -6,7 +6,6 @@
   - [The set of tools](#the-set-of-tools)
   - [Current Reality Tree](#current-reality-tree)
   - [What a root cause is](#what-a-root-cause-is)
-  - [Drawing a tree](#drawing-a-tree)
   - [Evaporating Cloud](#evaporating-cloud)
   - [Future Reality Tree and Negative Branch Reservation](#future-reality-tree-and-negative-branch-reservation)
   - [Prerequisite Tree](#prerequisite-tree)
@@ -16,7 +15,7 @@
 
 # The tools, as published
 
-The structure of each diagram. `sources.md` says where each source was read. TOCICO quotations are from the *TOCICO Dictionary*, second edition,
+The structure of each diagram. TOCICO quotations are from the *TOCICO Dictionary*, second edition,
 and Dettmer quotations from *The Logical Thinking Process* (2007).
 
 ## Two logics
@@ -33,9 +32,10 @@ questioning the validity of the assumptions underlying the relationship".
 
 ## The set of tools
 
-Goldratt's original set was five trees for three questions (Dettmer, chapter 7). This skill uses the
-original five and the negative branch reservation. TOCICO's strategy and tactics tree is outside its
-procedure.
+Goldratt's original set was five tools, the four trees and the cloud, for three questions (Dettmer,
+chapter 7). The skill's reading,
+not a published source: it uses the original five and the negative branch reservation, and TOCICO's
+strategy and tactics tree is outside its procedure.
 
 ## Current Reality Tree
 
@@ -48,16 +48,16 @@ Two terms at the bottom of the tree, with UDE for undesirable effect:
   ones", it may be labeled the core problem. The 70% rule "is only a guideline", and Dettmer rejects it
   because the most serious UDEs may sit in the excluded 30% (chapter 4, "The '70 Percent' Criterion").
 
-Loops: Dettmer, chapter 4: "eliminating the critical root cause that produces a negative reinforcing
-loop is one of the most powerful changes for good that you can make."
+Loops: Dettmer, chapter 4, "Negative Reinforcing Loops": "eliminating the critical root cause that
+produces a negative reinforcing loop is one of the most powerful changes for good that you can make."
 
 ## What a root cause is
 
 In this method a root cause is the entity at the bottom of a branch where the tree builder had no
-further cause to postulate. TOCICO distinguishes it from the TQM term, where a fishbone diagram yields
-"the cause responsible for" a problem: a root cause here is "a state or condition over which a manager
-has some degree of influence". The tree allows more than one root cause, and joins co-causes with
-*and*.
+further cause to postulate. TOCICO, *root cause*, distinguishes it from the TQM term, where a fishbone
+diagram yields "the cause responsible for" a problem: a root cause here is "a state or condition over
+which a manager has some degree of influence". The tree allows more than one root cause, and joins
+co-causes with *and*.
 
 Dettmer's second reason for giving up a single core problem: the wider the variety of UDEs, "the
 broader the statement of a core problem is required to connect them", until it is "not discrete enough
@@ -69,36 +69,23 @@ The critique of single root causes:
 
 - Cook, *How Complex Systems Fail*, point 7 (online text): "Post-accident attribution to a 'root
   cause' is fundamentally wrong."
-- Allspaw, "Each necessary, but only jointly sufficient", Kitchen Soap, 2012-02-10 (blog post): "for
-  complex systems: there is no root cause."
-- Google, *Site Reliability Engineering*, chapter 15, "Postmortem Culture" (online text): a postmortem
-  records "the root cause(s)", and "all contributing root cause(s)" are to be understood.
+- Allspaw, "Each necessary, but only jointly sufficient", Kitchen Soap (blog post): "for complex
+  systems: there is no root cause."
+- Lunney and Lueder, "Postmortem Culture: Learning from Failure", chapter 15 of *Site Reliability
+  Engineering*: a postmortem records "the root cause(s)", and "all contributing root cause(s)" are to
+  be understood.
 
-The skill's reading, not a published source: the *and* connector, separate arrows for independent
-causes, and separate root causes when branches do not meet answer the critique. A root cause still
-marks only where the builder stopped asking, and the checks test the links, not which facts entered the
-tree. Read the facts from logs and history, not from the memory of the incident.
-
-## Drawing a tree
-
-The *if-then* sentences stay the primary form, because the links are read from them. A Mermaid diagram
-can come in addition when the tree has more than a handful of entities. Effects go above causes, a
-junction node stands for *and*, and causes that suffice alone point to the effect without a junction.
-
-```mermaid
-flowchart BT
-  R1["Order saves are not idempotent"] --> J(("and"))
-  R2["The client retries on timeout"] --> J
-  J --> U1["Customers are charged twice"]
-```
+The skill's reading, not a published source: branches that do not meet end in separate root causes, a
+root cause marks only where the builder stopped asking, and the checks test the links, not which facts
+entered the tree.
 
 ## Evaporating Cloud
 
-TOCICO: "A cloud is composed of an objective A, two requirements (B and C) that must be met to achieve
+TOCICO, *cloud*: "A cloud is composed of an objective A, two requirements (B and C) that must be met to achieve
 A and two prerequisites (D and D') that express the conflict." Requirements are needs and
 prerequisites are wants. The five arrows A-B, A-C, B-D, C-D' and D-D' carry the assumptions (TOCICO,
-*three-cloud approach*). An injection is "a state, condition, or action that invalidates one or more
-assumptions underlying the relationships". Dettmer, chapter 5: "All Arrows Are Fair Game."
+*three-cloud approach*). TOCICO, *injection*: "a state, condition, or action that invalidates one or
+more assumptions underlying the relationships". Dettmer, chapter 5: "All Arrows Are Fair Game."
 
 ## Future Reality Tree and Negative Branch Reservation
 
@@ -110,9 +97,12 @@ TOCICO, *negative branch reservation*: "An unintended negative consequence (i.e.
 effect) of a proposed problem solution or injection." "NBRs require a secondary or trimming injection
 at the point where the tree branch starts turning negative".
 
+Dettmer, chapter 6, "Additional Cause": "There is one reservation that we can ignore in scrutinizing a
+Future Reality Tree: additional cause."
+
 ## Prerequisite Tree
 
-TOCICO: a necessity-based diagram that answers "how to cause the change?" by relating an injection, the
+TOCICO, *prerequisite tree*: a necessity-based diagram that answers "how to cause the change?" by relating an injection, the
 obstacles that block it and the intermediate objectives that overcome them. It "shows the sequence in
 which the intermediate objectives must be achieved". An *obstacle* "blocks or prevents a desirable
 system condition". An *intermediate objective* is "A transitional condition or milestone that must be
@@ -120,8 +110,7 @@ achieved before a main objective can be attained."
 
 ## Transition Tree
 
-TOCICO: a sufficiency-based diagram that answers "how to cause the change?" with "a detailed,
-step-by-step set of actions". Dettmer, chapter 7: "The repeating structure of the original TT had only
-four elements" (existing reality, need, action, expected effect), and Goldratt added a fifth, the
-rationale for the action. This skill keeps the five-element tree because a software change needs the
-step-level plan.
+TOCICO, *transition tree*: a sufficiency-based diagram that answers "how to cause the change?" with "a
+detailed, step-by-step set of actions". Dettmer, chapter 7, "The Five-Element Transition Tree": "The
+repeating structure of the original TT had only four elements" (existing reality, need, action,
+expected effect), and Goldratt added a fifth, the rationale for the action.

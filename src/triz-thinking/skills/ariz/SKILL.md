@@ -52,13 +52,12 @@ you assume.
 
 ## Reference files
 
-The last two files belong to `contradiction`.
-
 | File | Read when |
 | --- | --- |
-| [`references/ariz-85c.md`](references/ariz-85c.md), formulas, tables and software glosses | before Part 1, and at each part as you reach it |
-| [`../contradiction/references/principles.md`](../contradiction/references/principles.md), the 40 principles | the user asks for them at step 5.3, or you compare the solution with them at step 9.2 |
-| [`../contradiction/references/sources.md`](../contradiction/references/sources.md), where each reference was read | the user asks where a formula or step comes from |
+| `references/ariz-85c.md`, formulas, tables and software readings | before Part 1, and at each part as you reach it |
+| `references/principles.md`, the 40 principles | the user asks for them at step 5.3, or you compare the solution with them at step 9.2 |
+| `references/separation.md`, the four separations and Altshuller's own lists of them | step 5.3, when the physical contradiction fits one of the four separations |
+| `references/sources.md`, the works the skill rests on and the part each supports | the user asks where a formula or step comes from |
 
 ## Step 1: take the problem in
 
@@ -77,11 +76,11 @@ Write each part as a short block holding the formulation, with the user's
 facts in the wording `references/ariz-85c.md` gives. Head each block with what
 it states, not with a part number. A part that adds nothing gets one line
 saying so. The default depth is Parts 1 to 5. Add Part 6 when
-nothing came out and Part 7 for the direction you recommend. Add Parts 8 and
+Parts 4 and 5 gave no direction, and Part 7 for the direction you recommend. Add Parts 8 and
 9 only when the user asks.
 
-- **Part 1.** Write the mini-problem (1.1), with TC-1 and TC-2 as "if <state
-  of the tool>, then <good effect>, but <bad effect>". Name the tool and the
+- **Part 1.** Write the mini-problem (1.1), with TC-1 and TC-2 as "if (state
+  of the tool), then (good effect), but (bad effect)". Name the tool and the
   product (1.2) and the shape of each contradiction (1.3). Choose the one
   whose good effect is the main function, and keep its state: no middle value
   (1.4). Write it at its limit, in the user's own parameter (1.5), then the
@@ -89,16 +88,21 @@ nothing came out and Part 7 for the direction you recommend. Add Parts 8 and
 - **Part 2.** Name the operating zone, the operating time and the resources
   the system already holds.
 - **Part 3.** Write IFR-1, the macro-level physical contradiction and IFR-2.
-  The micro-level statement is one line.
+  State the physical contradiction as the English pattern of 3.3 does, with
+  both opposite states required. The micro-level statement is one line.
 - **Parts 4 and 5.** Write at least one direction for the user's system.
   Part 5 applies the table of eleven typical transformations (5.3). The
   package does not carry the standard solutions (1.7, 3.6, 5.1), the earlier
-  solved problems (5.2) or the pointer to physical effects (5.4), and no
-  published software reading of the standards was found. Say this once. Read
-  the 40 principles at 5.3 only when the user asks.
-- **Parts 6 to 9.** Part 6 restates the problem. Part 7 checks the recommended
-  direction, and a failed check sends you back to 1.1.
-  Parts 8 and 9 apply the answer and review the walk.
+  solved problems (5.2) or the pointer to physical effects (5.4), and it rests on
+  no published mapping of the standard solutions to software.
+  Say this once. When the physical contradiction fits one of the four
+  separations, state it as a change to the user's system: in time (a feature
+  flag), in space (a write primary and a read replica), on condition (a circuit
+  breaker), between the parts and the whole (a large store made of small
+  shards). Read the 40 principles at 5.3 only when the user asks.
+- **Parts 6 to 9.** In Part 6, restate the problem. In Part 7, check the
+  recommended direction, and return to 1.1 when the check fails. In Parts 8 and
+  9, apply the answer and review the walk.
 
 ## Step 3: write the result
 
@@ -113,17 +117,14 @@ conclusion.
 
 ## Step 4: hand back
 
-- When Part 6 restates the problem as a new technical contradiction between
-  two parameters, load `contradiction` for it: the matrix may crack it in one
-  lookup. A problem that came from `contradiction` is not handed back to it
-  in the same reply.
-- When the physical contradiction of Part 3 fits a separation of later
-  teaching, use Step 4 of `contradiction`.
-- Offer the `root-cause` skill of `toc-thinking` when the problem is a tangle
-  of symptoms rather than a trade-off, and only when it is installed.
+When Part 6 restates the problem as a new technical contradiction between two
+parameters, load `contradiction` for it: the matrix may crack it in one
+lookup. Pass on the restated contradiction and the ideal final result. A
+problem that came from `contradiction` is not handed back to it in the same
+reply. Without `contradiction`, go on to Part 7 with the best direction so far
+and say what stays open.
 
 ## Boundaries
 
-ARIZ gives directions, not guarantees. The software glosses are this skill's
-own. Drop a direction that contradicts what the user knows about their
-system.
+ARIZ gives directions, not guarantees. The software readings are this skill's own.
+Drop a direction that contradicts what the user knows about their system.

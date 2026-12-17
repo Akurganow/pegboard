@@ -10,18 +10,16 @@ Depth applies to survey mode only and sets how wide it searches and how many chi
 
 ## Choosing the depth
 
-Choose without asking. The user may change it in the reply to the plan.
-
 - Quick for up to four sub-questions.
 - Standard for a survey of a field or five or more sub-questions.
 - Deep only when the user asks for exhaustive coverage, because the ceiling, and so the cost, rises with depth.
 
 ## Rules for every depth
 
-- The verifier always runs when child tasks exist, because it is the only check on the grades that starts with no context from the run. Without child tasks, `lead.md` gives the shared-context check.
+- The verifier always runs when child tasks exist.
 - Kept sources never exceed lanes x rows. A row cut by a lane's row cap goes to the overflow-leads list.
-- Readers allowed = ceiling − collectors − vetters − tracers − 1 verifier. Size the reader set last, best tier first, and record the sources over the limit in `plan.md`.
-- At quick depth an origin that the lead cannot date from the cards is a gap. Standard and deep have one tracer per theme, with at most 6 themes at standard and 8 at deep, so that tracers leave readers a share of the ceiling. Merge surplus sub-questions when you write the plan.
+- Readers allowed = ceiling − collectors − vetters − tracers − 1 verifier.
+- At quick depth an origin that the lead cannot date from the cards is a gap. Standard and deep have one tracer per theme, with at most 6 themes at standard and 8 at deep, so that tracers leave readers a share of the ceiling.
 
 ## Shards
 

@@ -27,6 +27,7 @@ rule bears on every change.
 | `claims.md` | what a sentence about a client may rest on, and what a document does not hold |
 | `conformance.md` | the check, what the check is allowed to be, source and builds, package shape, versions |
 | `design-vocabulary.md` | the words for a design objection, and the shapes in this tree that already answer one |
+| `package-text.md` | what the text of a package holds: its README, its skills, their references and the bibliography |
 | `slop.md` | what generator residue looks like here, and what is protected from that judgement |
 | `tests.md` | what counts as a test here, how to read the evals records, and which protections are not findings |
 

@@ -106,7 +106,7 @@ while IFS= read -r -d '' file; do
   if [ "$(wc -l <"$file")" -gt 100 ] || grep -q '^<!-- START doctoc ' "$file"; then
     tocs+=("$file")
   fi
-done < <(find src/*/skills/*/references -type f -name '*.md' -print0 2>/dev/null | sort -z)
+done < <(find src/*/skills/*/references src/*/shared/references -type f -name '*.md' -print0 2>/dev/null | sort -z)
 if [ "${#tocs[@]}" -gt 0 ]; then
   run_doctoc "${tocs[@]}"
 fi
@@ -116,7 +116,7 @@ fi
 
 # 4. prose-discipline: the full rules in the house-style skill, because Hermes
 #    loads nothing else from the package. Then the Hermes auto_load lines, in
-#    the README.
+#    Get a plugin.
 rules=src/prose-discipline/rules/prose-discipline.md
 full_text "$rules" >"$WORK/full-rules.md"
 strip_front_matter "$WORK/full-rules.md" >"$WORK/rules.md" ||
@@ -127,7 +127,14 @@ pd_name=$(jq -r .name src/prose-discipline/source.json) ||
 namespace=$(hermes_namespace "$pd_name")
 printf '```yaml\nskills:\n  auto_load:\n    - %s:house-style\n```\n' "$namespace" >"$WORK/auto-load.md" ||
   die "cannot write $WORK/auto-load.md"
-replace_region src/prose-discipline/README.md hermes-auto-load "$WORK/auto-load.md"
+replace_region docs/get-a-plugin.md hermes-auto-load "$WORK/auto-load.md"
 
-# 5. The builds and the catalogues, from the files above.
+# 5. distilled-research: the rules on sources that both skills apply, in each
+#    SKILL.md, because a skill reads only its own folder.
+replace_region src/distilled-research/skills/triangulate/SKILL.md source-rules \
+  src/distilled-research/rules/source-rules.md
+replace_region src/distilled-research/skills/vet-sources/SKILL.md source-rules \
+  src/distilled-research/rules/source-rules.md
+
+# 6. The builds and the catalogues, from the files above.
 bash tools/build.sh
