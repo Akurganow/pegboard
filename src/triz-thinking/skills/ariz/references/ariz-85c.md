@@ -19,15 +19,14 @@
 
 The algorithm Altshuller published in 1985, in his order of steps,
 paraphrased in English. The formulas are quoted: the Russian ones from the
-Altshuller Foundation's text of ARIZ-85-В, the English patterns from MATRIZ's
-English text unless a line names another copy. The software glosses are this
-skill's own. [`sources.md`](../../contradiction/references/sources.md) says
-which pages and copies were read.
+Altshuller Foundation's text of ARIZ-85C, the English patterns from MATRIZ's
+English text unless a line names another copy. Every passage that starts with
+"Software reading" is this skill's own.
 
-One English copy opens with a warning: "ARIZ is a complicated tool. Do not
-apply it to solve new practical problems without at least 80 academic hours
-of preliminary study." Of the three texts read, only the 33-page copy carries it. The Foundation's
-Russian text and MATRIZ's English text do not.
+The 33-page English copy opens with a warning: "ARIZ is a complicated tool. Do
+not apply it to solve new practical problems without at least 80 academic
+hours of preliminary study." The Foundation's Russian text and MATRIZ's
+English text carry no such warning.
 
 ## The name
 
@@ -36,10 +35,10 @@ Altshuller's history (1986) lists ARIZ-85-А, -Б and -В. English texts write
 the Cyrillic В as C, by position, or V, by sound: the Foundation says
 "АРИЗ-85-В", MATRIZ "ARIZ-85-C", the 33-page copy "ARIZ 85c".
 
-The algorithm has nine parts and forty steps. The text does not name the contradiction matrix. Altshuller's history says
-ARIZ-77 kept that table «в качестве вспомогательного материала» [as auxiliary
-material]. This reference does not equate the «приемы» [techniques] of step
-9.2 with the 40 principles.
+The algorithm has nine parts and forty steps. The text does not name the
+contradiction matrix. Altshuller's history says ARIZ-77 kept that table «в
+качестве вспомогательного материала» [as auxiliary material]. The text does
+not say whether the «приемы» [techniques] of step 9.2 are the 40 principles.
 
 ## Part 1. Analysis of the problem
 
@@ -62,10 +61,9 @@ Neither text fixes the wording of a contradiction. Both examples write it as
 "if ..., then ..., but ...": «если молниеотводов много, они надежно
 защищают антенну от молний, но поглощают радиоволны» [if there are many
 lightning rods, they protect the antenna from lightning, but absorb radio
-waves]. This skill uses that shape because it keeps the state, the good effect
-and the bad effect apart.
+waves]. This skill writes each contradiction in that shape.
 
-Software gloss: the tool is the component whose setting is in question, and
+Software reading: the tool is the component whose setting is in question, and
 the product is what it acts on. TC-1: "If the cache holds an entry for an
 hour, then the database is idle, but readers see old data."
 
@@ -91,24 +89,25 @@ MATRIZ's names, with A the tool and B the product:
 9. Uncontrollable (in particular, excessive) action: A acts on B in a way
    that cannot be controlled where control is required.
 
-In software A and B are components or data, and the actions are calls and
-events.
+Software reading: A and B are components or data, and the actions are calls
+and events.
 
 **1.4** Choose the contradiction whose good effect is the system's main
 function. Note 12 forbids replacing the chosen state with an "optimal" middle
 one: the algorithm sharpens the conflict and does not smooth it.
 
 **1.5** Intensify the conflict: push the tool's state to its extreme. Rule 3
-turns "few elements" into "no element": not "a long TTL" but "an entry that
-is never evicted".
+turns "few elements" into "no element". Software reading: not "a long TTL"
+but "an entry that is never evicted".
 
 **1.6** Write the problem model: the conflicting pair, the intensified
 conflict, and what the X-element must keep and what it must remove, improve
 or provide. The X-element (икс-элемент) is the change not yet known and the
 subject of the ideal final result. It need not be a new part (note 16).
 
-**1.7** Check whether a standard solution resolves the model. The package
-carries none: go on to Part 2, as the algorithm recommends in any case.
+**1.7** Check whether a standard solution resolves the model. If the problem
+is not solved, go on to Part 2. The algorithm recommends going on even when it
+is solved. This skill carries no standard solutions.
 
 ## Part 2. Analysis of the problem model
 
@@ -117,8 +116,8 @@ carries none: go on to Part 2, as the algorithm recommends in any case.
 **2.2** Define the operating time (ОВ): when it happens, and what precedes it.
 
 **2.3** List the substance-field resources (ВПР, SFR) of the system, its
-environment and the product: what the solution may use. In software: data held, events emitted, idle capacity, a clock, a log, a
-version number, a client that already polls.
+environment and the product: what the solution may use. Software reading: data held, events emitted, idle
+capacity, a clock, a log, a version number, a client that already polls.
 
 ## Part 3. The ideal final result and the physical contradiction
 
@@ -136,7 +135,7 @@ Operating Zone, while maintaining the ability of the tool to perform
 (indicate the useful action)."
 
 **3.2** Strengthen IFR-1: no new substances and no new fields, so the
-solution uses the resources of 2.3. In software: no new service, store or
+solution uses the resources of 2.3. Software reading: no new service, store or
 protocol before the existing ones have been tried.
 
 **3.3** Write the physical contradiction at the macro level. MATRIZ's
@@ -147,14 +146,14 @@ physical macro-state, for example, "cold") to perform (indicate another
 conflicting action or requirement)." The Foundation's template writes the
 second half as «и не должна (...)» [and must not (...)], which read literally
 states no contradiction. Its own example does not read it that way: the air
-column must be conducting and must be non-conducting. Use the English form.
+column must be conducting and must be non-conducting.
 
 **3.4** Write the physical contradiction at the micro level. MATRIZ's
 pattern: "The particles of a substance (indicate their physical state or
 action) should be in the Operating Zone in order to provide (indicate the
 required macro-state according to step 3.3) and should not be there ... in
-order to provide (indicate another macro-state)." In software the particles
-are the records, requests or cells that make up the zone.
+order to provide (indicate another macro-state)." Software reading: the
+particles are the records, requests or cells that make up the zone.
 
 **3.5** Write IFR-2:
 
@@ -167,7 +166,9 @@ MATRIZ's pattern: "The Operating Zone (indicate) during the Operating Time
 micro-state)."
 
 **3.6** Check whether a standard solution resolves the physical problem as
-IFR-2 states it. The package carries none: go on to Part 4.
+IFR-2 states it. If the problem is not solved, go on to Part 4. The algorithm
+recommends going on even when it is solved. This skill carries no standard
+solutions.
 
 ## Part 4. Mobilising and applying the resources
 
@@ -186,7 +187,7 @@ resource substances (4.3); a void in place of a resource, or of a mixture
 of a substance, or two interacting electric fields (4.6); a pair of a field
 and an additive that responds to it (4.7).
 
-Software gloss for 4.3 to 4.7: substances are data and components, fields are
+Software reading for 4.3 to 4.7: substances are data and components, fields are
 the interactions between them. A "void" is an absence used on purpose, such as
 a gap in a schedule or a missing entry that means something. A "derived
 substance" is a projection, a hash, a digest or a version of data already
@@ -197,11 +198,11 @@ an event or a heartbeat, that does the work a stored copy or a poll did.
 ## Part 5. Applying the information fund
 
 **5.1** Try the standard solutions on the problem as IFR-2 states it, with
-the resources refined in Part 4. The Foundation lists 76 in five classes. The
-package carries none.
+the resources refined in Part 4. The Foundation lists 76 in five classes. This
+skill carries none.
 
-**5.2** Try analogy with non-standard problems solved earlier by ARIZ. The
-package carries none.
+**5.2** Try analogy with non-standard problems solved earlier by ARIZ. This
+skill carries none.
 
 **5.3** Try the typical transformations for removing a physical
 contradiction, in Table 2, "Principles for Eliminating Physical
@@ -224,12 +225,11 @@ the 33-page copy's English.
 | 10 | Phase transition 4: substitution of a mono-phase substance with a dual-phase state | 5.3.4 and 5.3.5 |
 | 11 | Physical-chemical transition: substance appearance-disappearance as a result of decomposition-combination, ionization-recombination | 5.5.1 and 5.5.2 |
 
-The 33-page copy cites 2.3.3 for row 2 and 3.2 for row 6. The rule beside the
-step: "Only solution concepts that completely match the IFR or come close to
-it are acceptable." The four separations of `contradiction`, Step 4, come from
-later teaching ([`principles.md`](../../contradiction/references/principles.md)).
+The 33-page copy cites 2.3.3 for row 2 and 3.2 for row 6. Rule 11 of the step
+reads: "Only solution concepts that completely match the IFR or come close to
+it are acceptable."
 
-Software gloss. Rows 3 to 6 are system-level moves: services clustered as one
+Software reading. Rows 3 to 6 are system-level moves: services clustered as one
 system, a service and its inverse, a rigid whole of loose parts, a finer
 grain. Rows 7 to 11 are changes of state: a representation that switches with
 the conditions, a resource that exists only while needed. Row 9 uses what
@@ -242,9 +242,9 @@ builds and decomposes a thing, such as a derived table.
 Physical Effects and Phenomena]. Note 42 says its sections were published in
 the journal «Техника и наука» (1981, nos. 1-9; 1983, nos. 3-8) and the book
 «Дерзкие формулы творчества» (Petrozavodsk: Karelia, 1987). MATRIZ calls it
-a "library of scientific effects and phenomena". The package does not carry
-it. The nearest software counterpart, this skill's own reading, is a
-catalogue of known mechanisms, such as algorithms and protocols.
+a "library of scientific effects and phenomena". This skill does not carry
+it. Software reading: the nearest counterpart is a catalogue of known
+mechanisms, such as algorithms and protocols.
 
 ## Part 6. Changing or replacing the problem
 
@@ -260,7 +260,7 @@ supersystem, repeating as needed.
 **7.1** Check the solution concept. MATRIZ's text: "Consider each introduced
 substance and field. Is it possible to apply available or derived SFR
 instead of introducing the substance/field? Can self-controlling substances
-be applied?" In software: for each component the solution adds, ask whether a
+be applied?" Software reading: for each component the solution adds, ask whether a
 resource from 2.3 does the same job, and whether a part can change its state
 by itself.
 
@@ -274,8 +274,8 @@ fails.
   controlled?
 - Does a solution found for one cycle hold under many cycles?
 
-**7.3** Check the formal novelty of the solution against patent data, in
-software against published designs.
+**7.3** Check the formal novelty of the solution against patent data.
+Software reading: against published designs.
 
 **7.4** Write the sub-problems the idea raises: inventive, design,
 calculation and organisational.

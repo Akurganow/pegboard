@@ -2,11 +2,9 @@
 
 The parameters of the classic contradiction matrix, numbered as the matrix
 numbers them. The names are English renderings of the row labels of the
-Altshuller Foundation's table (`sources.md`), with a variant where an English
-transcription words one differently. The parameters describe physical
-systems. The software reading beside each is this skill's own, not
-Altshuller's text: use it to find the parameter that plays the same role in
-the system at hand, not as a definition.
+Altshuller Foundation's table, with a variant where an English transcription
+words one differently. The parameters describe physical systems. The software
+reading beside each is this skill's own, not Altshuller's text.
 
 "Moving" and "stationary" in parameters 1 to 8, 15, 16, 19 and 20 are read
 here as "while the system runs" and "at rest": source, build output,

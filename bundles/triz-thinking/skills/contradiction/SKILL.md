@@ -57,11 +57,12 @@ assume.
 
 | File | Read when |
 | --- | --- |
-| [`references/parameters.md`](references/parameters.md), the 39 parameters with software readings | Step 5 |
-| [`references/matrix/`](references/matrix/), `01.md` to `39.md`, one file per improving parameter | Step 6, one file per candidate pair |
-| [`references/principles.md`](references/principles.md), the 40 principles with software readings | Step 7, for each principle you consider |
-| [`references/matrix/provenance.md`](references/matrix/provenance.md), how the matrix was built and every reading of its disputed cells | a direction rests on a `(disputed)` cell, or the user asks where a cell comes from |
-| [`references/sources.md`](references/sources.md), where each reference of both skills was read | the user asks where a principle or formula comes from |
+| `references/parameters.md`, the 39 parameters with software readings | Step 5 |
+| `references/matrix/01.md` to `references/matrix/39.md`, one file per improving parameter | Step 6, one file per candidate pair |
+| `references/principles.md`, the 40 principles with software readings | Step 7, for each principle you consider |
+| `references/separation.md`, the four separations and Altshuller's own lists of them | Step 4, when the user asks where the four come from |
+| `references/matrix/provenance.md`, how the matrix was built and every reading of its disputed cells | Step 6, when a direction rests on a `(disputed)` cell, or the user asks where a cell comes from |
+| `references/sources.md`, the works the skill rests on and the part each supports | the user asks where a principle, a formula or a reading comes from |
 
 ## Step 1: state the contradiction
 
@@ -92,8 +93,8 @@ beats everything the tables return, give it.
 
 ## Step 4: separate the opposite properties
 
-For a physical contradiction, later TRIZ teaching gives four ways to hold
-both properties.
+For a physical contradiction, the MATRIZ glossary and the TETRIS handbook
+give four ways to hold both properties.
 
 - **In time.** A feature flag, a build-time check absent at run time.
 - **In space.** A write primary and a read replica, client and server
@@ -121,19 +122,19 @@ NN being its number with two digits. A file holds a heading and one line per
 non-empty cell, `<worsening number>: <principles in the matrix's order>`. Open
 the file and read the line that starts with the worsening number. Do not
 search. Improving 9 (speed) against worsening 27
-(reliability): `matrix/09.md` holds `27: 11 35 27 28`, so principles 11, 35,
+(reliability): `references/matrix/09.md` holds `27: 11 35 27 28`, so principles 11, 35,
 27 and 28.
 
 - Quote each line with its pair, "9 vs 27: 11 35 27 28", so the user can
   check it.
-- The matrix is not symmetric: 27 vs 9 is another cell, in `27.md`. No
+- The matrix is not symmetric: 27 vs 9 is another cell, in `references/matrix/27.md`. No
   parameter pairs with itself.
 - A worsening number with no line is an empty cell, and the matrix recommends
   nothing. Use your other pairs, then the physical contradiction of Step 4.
   Do not read the reverse pair instead: it states a different trade-off.
 - `(disputed)` ends a line on which the sources differ. Use the line. Open
   `references/matrix/provenance.md` only when a direction rests on a
-  principle of that cell.
+  principle of that cell or the user asks where it comes from.
 
 ## Step 7: adapt the principles
 
@@ -171,12 +172,10 @@ added nothing beyond the direct solution, say so in one sentence.
   final result and the reason. A problem that came from `ariz` is not handed
   back in the same reply. Without `ariz`, finish Steps 4 to 8 and say what
   stays open.
-- **`root-cause` skill of `toc-thinking`.** Offer it when symptoms tangle
-  with no trade-off in sight, and only when it is installed.
 
 ## Boundaries
 
 The matrix and the principles give directions, not guarantees. The software
-readings are this skill's own, because no published mapping of the parameters
-to software was found. Drop a direction that contradicts what the user knows
-about their system.
+readings are this skill's own and rest on no published mapping of the
+parameters to software. Drop a direction that contradicts what the user
+knows about their system.
