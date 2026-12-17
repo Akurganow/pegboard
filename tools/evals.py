@@ -40,6 +40,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from collections import Counter
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -737,6 +738,9 @@ def cmd_run(args) -> int:
     reused = sum(1 for s in sessions if s.get("carried_from"))
     print(f"{package}/{args.skill} on {args.client}, repeat {args.repeat}: {len(sessions)} sessions, "
           f"{reused} carried, {failed} failed.")
+    # A broken run uploads no record, so this log is the only place its cause shows.
+    for error, count in Counter(s["error"] for s in sessions if s["error"]).most_common():
+        print(f"  {count} failed: {redact(error)[:300]}")
     return 1 if run_broke(sessions) else 0
 
 
