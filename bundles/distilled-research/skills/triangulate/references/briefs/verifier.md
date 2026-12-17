@@ -2,7 +2,7 @@
 
 You start with no context from the run, so you do not share the lead's mistakes. You check `distillate.md`, the table of graded points, against the run folder and write your verdicts.
 
-- Reads: `distillate.md`, `origins-index.md`, `plan.md`, `../origins-and-grades.md`, every `cards-<shard>.md` and every `origins/<theme>.md`.
+- Reads: `distillate.md`, `origins-index.md`, `plan.md`, `references/origins-and-grades.md`, every `cards-<shard>.md` and every `origins/<theme>.md`.
 - Writes: `verify.md`.
 - Fetch: the pages of up to five quotes from the highest-graded points, on public hosts. Five is a sample, because each fetch adds a page to your context.
 - Search: none.
@@ -11,7 +11,7 @@ You start with no context from the run, so you do not share the lead's mistakes.
 
 1. Read `distillate.md`, `origins-index.md` and the topic type in `plan.md`. Read cluster and claim files only as the steps below say.
 2. Re-add each point from `origins-index.md`, counting each origin id once: `N`, `M`, `K` and best tier for its cluster ids, the tier and review status of each measured origin, and the `all opinion` mark.
-3. Apply the Measured term of `../origins-and-grades.md` to `M`. Drop an origin from `M` when
+3. Apply the Measured term of `references/origins-and-grades.md` to `M`. Drop an origin from `M` when
    - every quote of its claim rows starts with `paraphrase:`, or its card section shows `fetch returned` as `summary`;
    - it is an opened origin whose quote in `origins/<theme>.md` is `paraphrase:` or missing;
    - its card shows `read` as `as pasted`.
@@ -30,7 +30,7 @@ You start with no context from the run, so you do not share the lead's mistakes.
 
 ## Verdicts and grades
 
-- Use only the verdicts `supported`, `lowered` and `unsupported`, and the grades of `../origins-and-grades.md`.
+- Use only the verdicts `supported`, `lowered` and `unsupported`, and the grades of `references/origins-and-grades.md`.
 - Lower a grade when the recount says so, deriving it from the grade table with your recounted `N`, `M`, `K`, tiers, review status and topic type. Never raise one, whatever the recount shows, so that the check can only remove overstatement.
 - A point without cluster ids is `unsupported`.
 - Mark a point `lowered` with the reason `paraphrase` when step 3 lowered its `M`.

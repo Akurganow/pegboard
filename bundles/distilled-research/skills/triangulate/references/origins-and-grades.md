@@ -28,7 +28,7 @@ Two axes grade each point: how many independent origins state it, and how good t
 
 ## Output form
 
-Each point shows `N (M) + K` and its best tier, taken among the traced origins. `M` is a subset of `N`, and `M` = 0 reads as unmeasured. Each count counts an origin id once across the point's clusters. `K` never enters a grade. A measurement with review status `preprint` is unreviewed. Tier names come from `../../vet-sources/references/tiers.md`.
+Each point shows `N (M) + K` and its best tier, taken among the traced origins. `M` is a subset of `N`, and `M` = 0 reads as unmeasured. Each count counts an origin id once across the point's clusters. `K` never enters a grade. A measurement with review status `preprint` is unreviewed.
 
 Counts legend text: `N (M) + K: N is independent origins. M is measurements among them, read in full with a literal quote. K is sources that repeat the claim without a traced origin.`
 
@@ -40,13 +40,13 @@ A quote is literal in two cases only: the fetch tool returned the page's own tex
 
 A pasted excerpt is not a page the run opened, because anyone can paste a fabricated one with a made-up URL.
 
-- When a pasted source carries a URL or a DOI and a fetch tool is at hand, open it once. If the page opens and holds the quoted words, treat the source like any other. Otherwise it stays "as pasted".
-- Rate an as-pasted source by `../../vet-sources/references/tiers.md`, "Pasted sources". Its author, date and URL are "as pasted, not confirmed". For the Traced origin row, its identity and date as pasted stand in for an opened page.
-- An as-pasted source may count toward `N` and never toward `M`, because a measurement counts only when the run read it at its source. So no point reaches Established on pasted text alone. The reply marks such sources and points (`output.md`).
+- A pasted source whose URL or DOI opens a page that holds the quoted words counts like any other source. Otherwise it stays "as pasted".
+- An as-pasted source has its author, date and URL "as pasted, not confirmed". For the Traced origin row, its identity and date as pasted stand in for an opened page.
+- An as-pasted source may count toward `N` and never toward `M`, because a measurement counts only when the run read it at its source. So no point reaches Established on pasted text alone. The reply marks such sources and points.
 
 ## Grade table
 
-Apply the rows in order, and the first row that fits sets the grade. The ladder, highest first: Established, Probable, Tentative, Not established. Contested stands outside it. The reply copies the Legend text of each grade it shows.
+The rows apply in order, and the first row that fits sets the grade. The ladder, highest first: Established, Probable, Tentative, Not established. Contested stands outside it.
 
 | Grade | Rule | Legend text |
 | :-- | :-- | :-- |

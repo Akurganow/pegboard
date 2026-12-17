@@ -23,37 +23,27 @@ The lead writes it from the go-ahead. It holds:
 - Depth and folder.
 - Sub-questions, each with a theme.
 - Lanes: one slug each, with its sub-question, query strings, opposite-claim string and row cap.
-- Topic type, as `../../vet-sources/SKILL.md` defines it.
+- Topic type: practice/technology, science/health, news/facts or other.
 - Out-of-topic list: the subjects and hosts that make a source off topic, or that the user asked to avoid, written from the user's request.
 - Canonical-id rule: the form two finds of one source share, such as a DOI, `owner/repo`, or a URL without scheme, `www.`, fragment and trailing slash. Keep query parameters except tracking ones such as `utm_source`.
-- Not read, over the child limit: the kept ids no reader gets, written before readers dispatch.
+- Not-read list: the kept ids no reader gets because of the child limit, written before readers dispatch.
 - Dispatch log: one line appended for each child the lead starts. On resume the lead counts those lines against the ceiling, and stops when it cannot read the count.
 
 ## Files
 
-| File | Writer | Format in |
-| :-- | :-- | :-- |
-| `plan.md` | lead | above |
-| `candidates-<lane>.md` | collector; the lead for `candidates-user.md` | `briefs/collector.md` |
-| `merged.tsv` | lead | below |
-| `vet-<shard>.md` | vetter | `../../vet-sources/references/briefs/vetter.md` |
-| `cards-<shard>.md` | reader | `briefs/reader.md` |
-| `pasted-<id>.md` | lead | "Pasted sources in a survey" in `survey.md` |
-| `origins/<theme>.md` | tracer | `briefs/tracer.md` |
-| `origins-index.md`, `distillate.md`, `appendix.md` | lead | `lead.md` |
-| `verify.md` | verifier | `briefs/verifier.md` |
-| `verify-shared.md` | lead | `lead.md` |
+| File | Writer |
+| :-- | :-- |
+| `plan.md` | lead |
+| `candidates-<lane>.md` | collector; the lead for `candidates-user.md` |
+| `merged.tsv` | lead |
+| `vet-<shard>.md` | vetter |
+| `cards-<shard>.md` | reader |
+| `pasted-<id>.md` | lead |
+| `origins/<theme>.md` | tracer |
+| `origins-index.md`, `distillate.md`, `appendix.md` | lead |
+| `verify.md` | verifier |
+| `verify-shared.md` | lead |
 
 ## merged.tsv
 
 One tab-separated row per canonical id: `canonical_id`, `source`. Line 1 is the opening line and line 2 the column names. `source` is the candidate `id` from the first lane in `plan.md` order.
-
-## Id check
-
-Every `source` value in `merged.tsv` must end with exactly one outcome. The lead checks after stage 4 that each id has one vet row, and after stage 5 that each `keep` = `yes` id and each pasted source outside the plan's not-read list has one card. On a missing or doubled id, redispatch that shard once and check again. A redispatch counts toward the ceiling. With none left, list the source as not read. If it still fails, list the source as not read with the cause "lost in the run" and go on. The reply's Skipped section names it.
-
-## Resume
-
-1. Redispatch a child file without a final `## Done` line once. If it is still incomplete, name the file and list its stage as skipped. Grade only what the finished stages support, and say so in the reply. When no later stage can run without that file, say so and end the run there.
-2. The user may ask to resume a stopped run and name its folder. Redispatch once each shard that is incomplete, lacks an id or doubles one. The new file replaces the faulty one. Rerun the id check.
-3. Resume at the first stage whose files are missing, lack `## Done` or failed the id check.
