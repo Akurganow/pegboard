@@ -1,10 +1,6 @@
 # distilled-research
 
-<!-- description:start -->
-
 Vets sources, collapses copies to independent origins, and grades each claim by how many independent origins support it.
-
-<!-- description:end -->
 
 ## Usage
 

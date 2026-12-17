@@ -1,10 +1,6 @@
 # code-complexity
 
-<!-- description:start -->
-
 Reviews a software design for complexity with the red flags and principles of Ousterhout's A Philosophy of Software Design, each finding cited by chapter.
-
-<!-- description:end -->
 
 ## Usage
 
@@ -50,12 +46,10 @@ Chapter quotations are a few sentences at most.
   complexity records that no study read tests change frequency times
   complexity as a ranking.
 - A trade-off between two measured qualities belongs to the `contradiction`
-  skill of [triz-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/triz-thinking). Many symptoms with
-  one unclear cause belong to `root-cause` in
-  [toc-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/toc-thinking). What a reader cannot hold
-  in their head belongs to `extraneous` in
-  [cognitive-load](https://github.com/Akurganow/pegboard/tree/main/plugins/cognitive-load). The skill offers a hand-over
-  only to a skill available in the session.
+  skill of the triz-thinking package. Many symptoms with one unclear cause
+  belong to `root-cause` in the toc-thinking package. What a reader cannot hold
+  in their head belongs to `extraneous` in the cognitive-load package. The
+  skill offers a hand-over only to a skill available in the session.
 
 ## License
 
@@ -63,4 +57,4 @@ MIT. Each build of the plugin carries a copy of the license.
 
 ## Help
 
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.

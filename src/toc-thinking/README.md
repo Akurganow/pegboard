@@ -40,7 +40,7 @@ the bibliography names the public copy of each by commit.
 - A failure often has several root causes, and the skill reports them separately when the branches do
   not meet.
 - A cloud that reduces to a trade-off between two measurable parameters belongs to the `contradiction`
-  skill of [triz-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/triz-thinking).
+  skill of the triz-thinking package.
   `root-cause` hands over only when `contradiction` is available in the session.
 
 ## License
@@ -49,4 +49,4 @@ MIT. Each build of the plugin carries a copy of the license.
 
 ## Help
 
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.

@@ -1,10 +1,6 @@
 # cognitive-load
 
-<!-- description:start -->
-
 Separates the cognitive load a task needs from the load a code base's structure adds, and names the change that removes the second.
-
-<!-- description:end -->
 
 ## Usage
 
@@ -41,12 +37,11 @@ matters", under CC BY 4.0.
   so. Its count of what a reader holds is the skill's own trace of a path
   through the code, not a measurement of a human reader.
 - An interface as wide as what it hides, or one change that touches many places,
-  belongs to the `red-flags` skill of
-  [code-complexity](https://github.com/Akurganow/pegboard/tree/main/plugins/code-complexity).
+  belongs to the `red-flags` skill of the code-complexity package.
   A trade-off between two measured qualities belongs to `contradiction` in
-  [triz-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/triz-thinking).
+  the triz-thinking package.
   Many complaints with one unclear cause belong to `root-cause` in
-  [toc-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/toc-thinking).
+  the toc-thinking package.
   The skill hands over only to a skill available in the session.
 
 ## License
@@ -55,4 +50,4 @@ MIT. Each build of the plugin carries a copy of the license.
 
 ## Help
 
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.

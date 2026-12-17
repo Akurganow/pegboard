@@ -1,10 +1,6 @@
 # triz-thinking
 
-<!-- description:start -->
-
 Resolves software trade-offs with TRIZ: the contradiction matrix and 40 inventive principles, the separation principles, and ARIZ-85C walked part by part.
-
-<!-- description:end -->
 
 ## Usage
 
@@ -40,9 +36,9 @@ The package carries instructions and reference text only and needs no network
 access. A lookup reads one file of the matrix.
 
 The matrix is the classic 39-by-39 table with 1,248 non-empty cells, settled
-by majority from several public transcriptions. [The Altshuller Foundation's
-page](https://www.altshuller.ru/triz/technique2.asp) of the table presents
-itself as Appendix 1 of the 1973 edition of «Алгоритм изобретения». The 1973 print was not read.
+by majority from several public transcriptions. The Altshuller Foundation's
+page of the table presents itself as Appendix 1 of the 1973 edition of
+«Алгоритм изобретения». The 1973 print was not read.
 The matrix's provenance record lists every reading of each disputed cell.
 
 ## Boundaries
@@ -58,7 +54,7 @@ The matrix's provenance record lists every reading of each disputed cell.
   transformations, not the standard solutions or the pointer to physical
   effects.
 - A tangle of symptoms with no trade-off in sight belongs to the `root-cause`
-  skill of [toc-thinking](https://github.com/Akurganow/pegboard/tree/main/plugins/toc-thinking).
+  skill of the toc-thinking package.
   Both skills hand over only when it is available in the session.
 
 ## License
@@ -67,4 +63,4 @@ MIT. Each build of the plugin carries a copy of the license.
 
 ## Help
 
-See [Support](https://github.com/Akurganow/pegboard/blob/main/SUPPORT.md) for questions and defects. [Get a plugin](https://github.com/Akurganow/pegboard/blob/main/docs/get-a-plugin.md) has a section for each client. [pegboard](https://github.com/Akurganow/pegboard#plugins) lists the other packages.
+Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.

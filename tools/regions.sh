@@ -8,6 +8,7 @@
 #   short_form FILE                   print the text inside the hook-text region
 #   full_text FILE                    print FILE without the hook-text region
 #   strip_front_matter FILE           print FILE without its front matter
+#   without_markers FILE              print FILE without the marker lines of any region
 #   write_if_changed SOURCE DEST      copy SOURCE over DEST unless they are equal
 #
 # replace_region skips a file with neither marker, so a region takes effect
@@ -18,6 +19,17 @@
 #
 # The caller defines `die`, which must exit. replace_region also needs `WORK`,
 # a writable directory.
+
+# without_markers FILE: FILE without the start and end lines of every region,
+# for a copy that nothing fills again. Each marker goes with the blank line
+# after it, so the text around a region keeps one blank line on each side.
+without_markers() {
+  awk '
+    /^<!-- [a-z-]+:(start|end) -->$/ { after_marker = 1; next }
+    after_marker && /^[ \t]*$/ { after_marker = 0; next }
+    { after_marker = 0; print }
+  ' "$1"
+}
 
 # write_if_changed SOURCE DEST: copy SOURCE over DEST unless they are equal,
 # creating DEST's directory first. `cat >` keeps DEST's mode; a symlink at

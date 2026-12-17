@@ -1,10 +1,6 @@
 # prose-discipline
 
-<!-- description:start -->
-
 An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labelled review comments.
-
-<!-- description:end -->
 
 ## Usage
 
@@ -78,15 +74,11 @@ plugin skill in its system prompt. To keep the standard active, pin the
 skill with `skills.auto_load` in `config.yaml`. Merge the lines into an
 existing `skills:` block:
 
-<!-- hermes-auto-load:start -->
-
 ```yaml
 skills:
   auto_load:
     - agent-plugin-prose-discipline-cf518319:house-style
 ```
-
-<!-- hermes-auto-load:end -->
 
 Hermes then puts the whole skill, core rules included, into the system
 prompt of every new session and marks it as active guidance. The name has

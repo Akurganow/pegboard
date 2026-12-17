@@ -114,6 +114,13 @@ copy_into() {
   cp -R "$1" "$2" || die "cannot copy $1 to $2"
 }
 
+# copy_readme NAME DEST: the package README without its region markers. Only
+# tools/regenerate.sh reads the markers, and it reads src/.
+copy_readme() {
+  without_markers "src/$1/README.md" >"$2" ||
+    die "awk cannot write $2 from src/$1/README.md"
+}
+
 # build_bundle NAME: the install every client except Agent Plugins reads. It
 # has no root plugin.json, because next to one Codex drops a package's hooks.
 build_bundle() {
@@ -131,7 +138,7 @@ build_bundle() {
     --arg skills "$skills" --arg hooks "$hooks"
   project "$from" "$out/.cursor-plugin/plugin.json" \
     '{name, description, version, author: {name: .author.name}, homepage, repository, license, keywords}'
-  copy_into "src/$1/README.md" "$out/README.md"
+  copy_readme "$1" "$out/README.md"
   copy_into LICENSE "$out/LICENSE"
   if [ "$skills" = 1 ]; then
     copy_into "src/$1/skills" "$out/skills"
@@ -152,7 +159,7 @@ build_agent_plugin() {
   project "src/$1/source.json" "$out/plugin.json" \
     '{"$schema": $schema, name, version, description, author, homepage, repository, license, keywords}' \
     --arg schema "$SCHEMA_ID"
-  copy_into "src/$1/README.md" "$out/README.md"
+  copy_readme "$1" "$out/README.md"
   copy_into LICENSE "$out/LICENSE"
   if [ -d "src/$1/skills" ]; then
     copy_into "src/$1/skills" "$out/skills"
