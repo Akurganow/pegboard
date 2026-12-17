@@ -113,15 +113,13 @@ only count them.
 
 ## Step 3: Evaporating Cloud
 
-A conflict usually keeps a core problem in place.
+A conflict usually keeps a core problem in place. The cloud has five boxes:
 
-```
-A  objective      what both sides want
-B  requirement    a need that must be met to reach A
-C  requirement    a second need that must be met to reach A
-D  prerequisite   what is wanted to meet B
-D' prerequisite   what is wanted to meet C, and cannot coexist with D
-```
+- A, the objective: what both sides want.
+- B, a requirement: a need that must be met to reach A.
+- C, a requirement: a second need that must be met to reach A.
+- D, a prerequisite: what is wanted to meet B.
+- D', a prerequisite: what is wanted to meet C, and cannot coexist with D.
 
 Read each arrow from its head: "to have A, we must have B". The conflict is between D and D'. To build
 the cloud from Step 2, put the practice the core problem describes in D and the opposite practice in

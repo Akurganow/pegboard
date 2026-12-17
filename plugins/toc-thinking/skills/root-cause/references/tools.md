@@ -84,13 +84,9 @@ tree. Read the facts from logs and history, not from the memory of the incident.
 The *if-then* sentences stay the primary form, because the links are read from them. A Mermaid diagram
 can come in addition when the tree has more than a handful of entities. Effects go above causes, a
 junction node stands for *and*, and causes that suffice alone point to the effect without a junction.
-
-```mermaid
-flowchart BT
-  R1["Order saves are not idempotent"] --> J(("and"))
-  R2["The client retries on timeout"] --> J
-  J --> U1["Customers are charged twice"]
-```
+The diagram is a flowchart that runs from the bottom to the top. For example, the root causes "Order
+saves are not idempotent" and "The client retries on timeout" each point to one round node labelled
+"and", and that node points to the effect "Customers are charged twice".
 
 ## Evaporating Cloud
 
