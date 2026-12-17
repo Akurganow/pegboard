@@ -46,18 +46,19 @@ three, and say what you did not see when it limits the conclusion.
 ## Step 1: classify the problem
 
 The Thinking Processes answer three questions in order: what to change, to what, and how to cause the
-change (TOCICO Dictionary). Pick the entry point from the description.
+change (TOCICO Dictionary). Pick the entry point from what the user describes.
 
 - Many symptoms, unclear cause: Current Reality Tree (CRT).
 - Two requirements that block each other: Evaporating Cloud (EC).
 - A known change that needs a plan: Prerequisite Tree (PRT).
 - A proposed change that needs checking: Future Reality Tree (FRT).
 
-When unsure, start with the CRT, and stop at the tool that answers the question. A symptom list with
-"what should we change?" goes from the CRT to the EC when a conflict holds the core problem, then to
-the FRT on its injection, then to the PRT and the Transition Tree (TT). A request for a plan alone
-takes the user's change as the PRT objective. Read `references/tools.md` before building any tree or
-cloud, and `references/sources.md` before attributing a statement to Goldratt, Dettmer or TOCICO.
+When unsure, start with the CRT, and stop at the tool that answers the question. For a symptom
+list with "what should we change?", go from the CRT to the EC when a conflict holds the core problem,
+then to the FRT on its injection, then to the PRT and the Transition Tree (TT). A request for a plan alone
+takes the user's change as the PRT objective. Read `references/tools.md`, the published structure and logic of
+each tree and of the cloud, before building any of them. Read `references/sources.md`, the bibliography,
+before attributing a statement to Goldratt, Dettmer or TOCICO.
 
 ## Scrutiny becomes checks
 
@@ -88,7 +89,7 @@ cause. "p99 latency exceeds 5 seconds during concurrent writes" qualifies. "The 
 not. One UDE is enough to start (Dettmer, chapter 4).
 
 A root cause is an entity at the bottom of the tree with no cause below it. Several may exist, and the
-tree joins co-causes with *and* (`references/tools.md`). The core problem is
+tree joins co-causes with *and*. The core problem is
 the root cause whose branches reach most of the UDEs, including the most serious: weigh them, do not
 only count them.
 
@@ -97,18 +98,19 @@ only count them.
    measured or seen, where, and its source: "Android login takes 8 seconds (user)." A label such as "reliability gap" is not a UDE.
 2. For each UDE, ask what condition produces it, reading the code and history that touch it. Write
    each link as a full sentence: *if* cause *then* effect, with the measured values, or mark it
-   assumed when nothing was measured. Join causes needed together with *and*, and draw causes that
-   suffice alone as separate arrows. Check the links and show each predicted effect with its result.
+   assumed when nothing was measured. Join causes needed together with *and*. Draw causes that
+   suffice alone as separate arrows. Check the links. Show each predicted effect with its result.
 3. Mark a loop, an effect that feeds a cause below it. Removing the root cause behind a loop is among
-   the most effective changes (`references/tools.md`).
+   the most effective changes (Dettmer, chapter 4).
 4. Build down until each branch ends in a root cause, and note which ones someone within the user's
    reach can change. A core problem can be too broad to act on or outside the decision maker's
-   control (Dettmer): then name the narrower root causes someone can change.
+   control (Dettmer, chapter 4): then name the narrower root causes someone can change.
 5. When the branches do not meet, report separate root causes, because an invented common cause points
    the fix at nothing.
-6. Show the tree as if-then sentences, and add a Mermaid diagram when it has more than a handful of
-   entities (`references/tools.md`). When the analysis runs over several turns and the session can
-   write files, offer to keep the tree in one Markdown file and update it instead of restating it.
+6. Show the tree as if-then sentences. When the tree has more than a handful of entities, add a
+   Mermaid diagram that puts effects above causes. Use one junction node for causes that act together,
+   and none for a cause that suffices alone. When the analysis runs over several turns and the session
+   can write files, offer to keep the tree in one Markdown file and update it instead of restating it.
 7. Name the core problem, or say there are several and give the UDEs of each.
 
 ## Step 3: Evaporating Cloud
@@ -139,7 +141,7 @@ can do, because a vague cloud has no assumption to attack.
 
 ## Step 4: Future Reality Tree
 
-Dettmer sets additional cause aside here: the question is whether the injection produces the effect,
+Dettmer, chapter 6, sets additional cause aside here: the question is whether the injection produces the effect,
 not whether something else also could.
 
 1. Put the injection at the bottom and build sufficiency chains upward: *if* injection *then* effect.
@@ -148,8 +150,9 @@ not whether something else also could.
    for where it would show: call sites, queues, limits, callers.
 3. Write each one out as a Negative Branch Reservation, and trim it with a second injection where the
    branch turns negative. When a serious branch cannot be trimmed, reconsider the main injection.
-4. Check the links. Nothing has run yet, so a check is a prediction to confirm on a staging run, a
-   canary or after release, or evidence from a similar past change.
+4. Check the links. Nothing has run yet, so a check is a prediction. Confirm it on a staging run or a
+   canary when one exists, and otherwise after release. Cite evidence from a similar past change where
+   there is one.
 
 When the user brought a proposed change, it is the injection. Spend the answer on the negative
 branches: each chain, its place and its trimming injection.
@@ -162,7 +165,7 @@ branches: each chain, its place and its trimming injection.
    those are at hand.
 3. For each obstacle, state the intermediate objective that overcomes it, and order the objectives.
 4. Write each arrow as "In order to reach X, we must first reach Y, because" and the obstacle it
-   overcomes, for the reason in Step 3. Question the assumption under each arrow.
+   overcomes, for the reason given in Step 3, Evaporating Cloud. Question the assumption under each arrow.
 
 ## Step 6: Transition Tree
 
@@ -172,9 +175,3 @@ and the rationale (why the action is needed and why the previous effect was not 
 sufficiency, *if* the existing reality *and* the action *then* the expected effect, and check the
 links. The tree is the implementation plan. Add "Observed by:" to each step, naming the command, test
 or metric that shows its expected effect.
-
-## Hand-over
-
-A cloud that reduces to a trade-off between two measurable parameters belongs to the `contradiction`
-skill of this marketplace's `triz-thinking` package, which resolves it with the contradiction matrix
-and hands a hard case to `ariz`. Offer it then, if `contradiction` is installed.

@@ -4,45 +4,47 @@ Applies Goldratt's Thinking Processes to software: finds the core problem behind
 
 ## Usage
 
-List what you observe:
+Describe symptoms, two requirements that block each other, a change that needs a plan, or a change to
+check. The skill starts at the tool that fits the question and stops at the tool that answers it.
 
 > Deploys fail about once a week, the nightly build is flaky, and on-call
 > pages keep coming back after every fix. Find the core problem.
 
-The `root-cause` skill reads the code, history and logs first when the session has them. It builds a
-Current Reality Tree from the symptoms down to the root causes, and checks each link that carries the
-conclusion by naming an effect that must also exist if the link is true. It then resolves the conflict
-that keeps the problem in place with an Evaporating Cloud, tests the fix with a Future Reality Tree and
-plans the change with a Prerequisite Tree and a Transition Tree. It answers in one reply, as a draft
-with its assumptions marked.
+The reply is one draft with its assumptions marked. It holds the undesirable effects with their
+sources, the if-then links with a predicted effect marked present, absent or not yet checked, and the
+core problem, or separate root causes when the branches do not meet. Where the question needs them, it
+also holds the cloud with the assumption under each arrow and the injection that removes one, the new
+harms the change could cause, and a plan whose steps each name the check that shows the step worked.
 
 ## What's inside
 
-One skill, `root-cause`, holds the procedure. Its reference texts cover:
+One skill, `root-cause`, traces symptoms to the core problem, resolves the conflict that holds it, and
+tests and plans the change. It rests on the TOCICO Dictionary and on Dettmer's *The Logical Thinking
+Process*. Its references cover:
 
-- the structure of each tree and of the cloud, and what a root cause is;
+- the published structure of each tree and of the cloud, and what a root cause is;
 - the eight Categories of Legitimate Reservation, with software examples;
-- the sources and what stays unread.
+- the bibliography, with the works read and the works not read.
 
-The package carries instructions and reference text only and needs no network access.
+## Data and network
 
-The references rest on the TOCICO Dictionary and on Dettmer's *The Logical Thinking Process*, and
-the bibliography names the public copy of each by commit.
+The skill reads the code, history, logs, metrics, tests, tickets and documents of the session. It runs
+checks such as a command or a query, and it writes the tree to one Markdown file when you accept its
+offer. It pauses before an action that spends money, sends private data out, loads a shared system or
+cannot be undone. The package sends and fetches nothing itself.
 
 ## Boundaries
 
-- The skill says which facts it read, which you gave and which it assumed. It does not replace a
-  profiler, a debugger or a test.
-- A failure often has several root causes, and the skill reports them separately when the branches do
-  not meet.
-- A cloud that reduces to a trade-off between two measurable parameters belongs to the `contradiction`
-  skill of the triz-thinking package.
-  `root-cause` hands over only when `contradiction` is available in the session.
+- It does not replace a profiler, a debugger or a test.
+- A present predicted effect raises confidence without proving a link, because a rival cause may
+  predict it too.
+- A check of a proposed change is a prediction until a staging run, a canary or a release confirms it.
+- A root cause marks where the builder stopped asking. The checks test the links, not which facts went
+  into the tree.
+- With no environment at hand, the skill works only from what you give it.
+- The classification, the checks on each link and the software examples are the skill's own, not TOC
+  as published. It makes no claim about how effective the Thinking Processes are.
 
 ## License
 
-MIT. Each build of the plugin carries a copy of the license.
-
-## Help
-
-Questions and defects go to the Support page of the pegboard repository. Its Get a plugin page has a section for each client, and its README lists the other packages.
+MIT.
