@@ -96,8 +96,9 @@ only count them.
 1. Collect the UDEs from the environment first (alerts, dashboards, logs, tickets, incident history),
    then add the user's. List them in the reply, one present-tense sentence each, with what is
    measured or seen, where, and its source: "Android login takes 8 seconds (user)." A label such as "reliability gap" is not a UDE.
-   Take a fact from the record of the time, not from an account written after the failure, which
-   selects the facts that fit it (Cook, *How Complex Systems Fail*, point 8).
+   Prefer the record of the time to an account written after the failure, which selects the facts
+   that fit it (Cook, *How Complex Systems Fail*, point 8), and mark a fact that only such an account
+   gives.
 2. For each UDE, ask what condition produces it, reading the code and history that touch it. Write
    each link as a full sentence: *if* cause *then* effect, with the measured values, or mark it
    assumed when nothing was measured. Join causes needed together with *and*: "order saves are not
