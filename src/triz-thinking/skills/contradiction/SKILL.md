@@ -61,7 +61,7 @@ assume.
 | `references/matrix/01.md` to `references/matrix/39.md`, one file per improving parameter | Step 6, one file per candidate pair |
 | `references/principles.md`, the 40 principles with software readings | Step 7, for each principle you consider |
 | `references/separation.md`, the four separations and Altshuller's own lists of them | Step 4, when the user asks where the four come from |
-| `references/matrix/provenance.md`, how the matrix was built and every reading of its disputed cells | Step 6 |
+| `references/matrix/provenance.md`, how the matrix was built and every reading of its disputed cells | Step 6, when a direction rests on a `(disputed)` cell, or the user asks where a cell comes from |
 | `references/sources.md`, the works the skill rests on and the part each supports | the user asks where a principle, a formula or a reading comes from |
 
 ## Step 1: state the contradiction
