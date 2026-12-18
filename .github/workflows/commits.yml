@@ -89,14 +89,17 @@ jobs:
       # the whole diff, because a commit that a later one undoes still counts.
       # The range is the two parents of the merge commit GitHub checks out: the
       # base tip and the head. It holds the pull request's own commits and none
-      # of main's, where the release commits change the builds.
+      # of main's, where the release commits change the builds. -c reads a
+      # merge commit too and names only a file that differs from every parent,
+      # so a build edited while merging main is refused and a build that main
+      # brought is not.
       - name: Refuse a commit that changes a build or a catalogue
         env:
           RANGE: ${{ github.sha }}^1..${{ github.sha }}^2
         run: |
           status=0
-          for sha in $(git rev-list --no-merges "$RANGE"); do
-            paths=$(git diff-tree --no-commit-id --name-only -r "$sha" |
+          for sha in $(git rev-list "$RANGE"); do
+            paths=$(git diff-tree --no-commit-id --name-only -r -c "$sha" |
               grep -E '^(bundles/|plugins/|(\.claude-plugin|\.agents/plugins|\.omp-plugin|\.cursor-plugin)/marketplace\.json$)' || true)
             if [ -n "$paths" ]; then
               echo "::error::Commit $sha changes a build or a catalogue. The release writes them from src/, so take these paths out of the commit."
