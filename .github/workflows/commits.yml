@@ -92,12 +92,23 @@ jobs:
       # of main's, where the release commits change the builds. -c reads a
       # merge commit too and names only a file that differs from every parent,
       # so a build edited while merging main is refused and a build that main
-      # brought is not.
+      # brought is not. A merge that keeps the branch's older copy of a build
+      # differs from one parent only, so the merge result is compared with the
+      # base tip as well.
       - name: Refuse a commit that changes a build or a catalogue
         env:
+          MERGE: ${{ github.sha }}
           RANGE: ${{ github.sha }}^1..${{ github.sha }}^2
         run: |
           status=0
+          merged=$(git diff --name-only "$MERGE^1" "$MERGE" -- bundles plugins \
+            .claude-plugin/marketplace.json .agents/plugins/marketplace.json \
+            .omp-plugin/marketplace.json .cursor-plugin/marketplace.json)
+          if [ -n "$merged" ]; then
+            echo "::error::Merging this pull request would change a build or a catalogue in main. The release writes them from src/, so the branch must hold them as main does."
+            printf '  %s\n' $merged
+            status=1
+          fi
           # An assignment, so a range git cannot read fails the step.
           shas=$(git rev-list "$RANGE")
           for sha in $shas; do
