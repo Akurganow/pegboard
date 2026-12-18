@@ -129,7 +129,7 @@ The reasons built on these facts are in [About this repository's design](design.
 - Start a new session after you install a plugin, before you use its skills.
 - By default the listing holds each skill's name and where to read it, without the description.
   It tells the model it "must use that skill" when a task clearly matches the name.
-- With `features.omit_skill_descriptions` set to `false`, or `--disable omit_skill_descriptions` on the command line, the listing holds the description, and the same rule matches on it.
+- With `omit_skill_descriptions = false` under `[features]` in the configuration and a restart of Codex, or with `--disable omit_skill_descriptions` on the command line, the listing holds the description, and the same rule matches on it.
 - Codex exposes a plugin skill as `<plugin>:<skill>`, with the prefix taken from the manifest `name`.
 
 ### Always-on instructions
@@ -189,7 +189,8 @@ The reasons built on these facts are in [About this repository's design](design.
 ### Measured on hosted runners
 
 - Codex adds this marketplace and every package on Ubuntu, macOS and Windows.
-- `codex debug prompt-input` lists each skill as `- <plugin>:<skill>: ` followed by its description.
+- `codex debug prompt-input` lists each skill as `- <plugin>:<skill>: `.
+  The Codex that `integration.yml` pins follows it with the description, because that version lists descriptions by default.
 - CI runs the installed hook commands outside Codex, so it shows what they print and not that Codex delivers it.
 
 ## Oh-My-Pi
