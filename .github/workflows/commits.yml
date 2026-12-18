@@ -1,11 +1,11 @@
 name: commits
 
 # Checks each commit of a pull request, because each reaches main as written
-# and the release reads it. A commit touching a path the release reads must be
-# conventional, and a commit that changes src/ or a shared file must carry the
-# builds it produces. The release bump silently skips a package commit that
-# does not parse. A commit that touches no path the release reads releases
-# nothing, so its message may be free-form.
+# and the release reads it. A commit that touches src/ must be conventional,
+# and no commit changes a build or a catalogue, which release.yml writes. The
+# release bump silently skips a package commit that does not parse, so its type
+# sets no version and the changelog leaves it out. The bump counts no other
+# path a pull request may change, so a commit outside src/ may be free-form.
 #
 # No path list: GitHub filters a pull request by its whole diff, and a commit
 # whose change a later commit undoes is not in that diff.
@@ -52,7 +52,7 @@ jobs:
 
       # A failing cog check that names no commit is a failure, so an unread
       # output format cannot pass the step.
-      - name: Refuse a non-conventional commit that touches a path the release reads
+      - name: Refuse a non-conventional commit that touches src/
         env:
           RANGE: ${{ github.event.pull_request.base.sha }}..${{ github.sha }}
           NO_COLOR: "1"
@@ -72,71 +72,53 @@ jobs:
           fi
           bad=0
           for sha in $shas; do
-            paths=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^(src/|bundles/|plugins/|LICENSE|tools/build\.sh|tools/regions\.sh)' || true)
+            paths=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^src/' || true)
             if [ -n "$paths" ]; then
-              echo "::error::Commit $sha is not conventional and touches a path the release reads, so the release bump would skip it."
+              echo "::error::Commit $sha is not conventional and touches src/, so the release bump would skip it."
               printf '  %s\n' $paths
               bad=1
             fi
           done
-          [ "$bad" -eq 0 ] && echo "Every non-conventional commit in $RANGE leaves the release paths untouched."
+          [ "$bad" -eq 0 ] && echo "Every non-conventional commit in $RANGE leaves src/ untouched."
           exit "$bad"
 
-      # The builder needs jq, which the check job installs for the same reason.
-      - name: Install jq
-        run: command -v jq >/dev/null || { sudo apt-get update && sudo apt-get install -y jq; }
-
-      # A commit that changes src/ or a shared file must carry the builds
-      # tools/build.sh writes from it. Without this, its builds land in a later
-      # commit, and the release counts that commit's builds, so the earlier
-      # commit releases nothing.
-      - name: Build each commit that changes src/ or a shared file
+      # release.yml writes bundles/, plugins/ and the four catalogues on main,
+      # and cog.toml counts a package's builds toward its release. A build
+      # committed here would release the package from a hand-written copy, and
+      # the next run of the builder would overwrite it. Each commit is read, not
+      # the whole diff, because a commit that a later one undoes still counts.
+      # The range is the two parents of the merge commit GitHub checks out: the
+      # base tip and the head. It holds the pull request's own commits and none
+      # of main's, where the release commits change the builds. -c reads a
+      # merge commit too and names only a file that differs from every parent,
+      # so a build edited while merging main is refused and a build that main
+      # brought is not. A merge that keeps the branch's older copy of a build
+      # differs from one parent only, so the merge result is compared with the
+      # base tip as well.
+      - name: Refuse a commit that changes a build or a catalogue
         env:
-          RANGE: ${{ github.event.pull_request.base.sha }}..${{ github.sha }}
+          MERGE: ${{ github.sha }}
+          RANGE: ${{ github.sha }}^1..${{ github.sha }}^2
         run: |
           status=0
-          for sha in $(git rev-list --reverse "$RANGE"); do
-            changed=$(git diff-tree --no-commit-id --name-only -r "$sha")
-            grep -qE '^(src/|LICENSE$|tools/build\.sh$|tools/regions\.sh$)' <<<"$changed" || continue
-            git checkout --quiet --force "$sha"
-            git clean -fdq
-            bash tools/build.sh
-            drift=$(git status --porcelain -- .)
-            if [ -n "$drift" ]; then
-              echo "::error::Commit $sha changes src/ or a shared file, and tools/build.sh writes a different tree from it. Run bash tools/build.sh on that commit and commit the builds with it."
-              printf '%s\n' "$drift"
+          merged=$(git diff --name-only "$MERGE^1" "$MERGE" -- bundles plugins \
+            .claude-plugin/marketplace.json .agents/plugins/marketplace.json \
+            .omp-plugin/marketplace.json .cursor-plugin/marketplace.json)
+          if [ -n "$merged" ]; then
+            echo "::error::Merging this pull request would change a build or a catalogue in main. The release writes them from src/, so the branch must hold them as main does."
+            printf '  %s\n' $merged
+            status=1
+          fi
+          # An assignment, so a range git cannot read fails the step.
+          shas=$(git rev-list "$RANGE")
+          for sha in $shas; do
+            paths=$(git diff-tree --no-commit-id --name-only -r -c "$sha" |
+              grep -E '^(bundles/|plugins/|(\.claude-plugin|\.agents/plugins|\.omp-plugin|\.cursor-plugin)/marketplace\.json$)' || true)
+            if [ -n "$paths" ]; then
+              echo "::error::Commit $sha changes a build or a catalogue. The release writes them from src/, so take these paths out of the commit."
+              printf '  %s\n' $paths
               status=1
             fi
           done
+          [ "$status" -eq 0 ] && echo "No commit in $RANGE changes a build or a catalogue."
           exit "$status"
-
-      # Probe, protected by .agents/rules/tests.md, "Protected", item 1. It commits a
-      # change to tools/build.sh without its builds. The step fails when the per-commit
-      # check above would pass that commit.
-      - name: Probe the per-commit check with a builder change and no builds
-        run: |
-          scratch=$(mktemp -d)
-          tar --exclude=.git --exclude=node_modules -cf - . | tar -xf - -C "$scratch"
-          cd "$scratch"
-          git init --quiet
-          bash tools/build.sh
-          git add --all
-          git -c user.name=probe -c user.email=probe@invalid commit --quiet -m "base"
-          bash tools/build.sh
-          if [ -n "$(git status --porcelain)" ]; then
-            echo "::error::The probe base is not clean after tools/build.sh, so the probe proves nothing."
-            exit 1
-          fi
-          # The builder writes a file the base commit does not carry.
-          printf '%s\n' 'printf probe > probe-output.txt' >> tools/build.sh
-          git -c user.name=probe -c user.email=probe@invalid commit --quiet -am "change the builder"
-          changed=$(git diff-tree --no-commit-id --name-only -r HEAD)
-          if ! grep -qE '^(src/|LICENSE$|tools/build\.sh$|tools/regions\.sh$)' <<<"$changed"; then
-            echo "::error::The per-commit trigger does not select a commit that changes tools/build.sh."
-            exit 1
-          fi
-          bash tools/build.sh
-          if [ -z "$(git status --porcelain)" ]; then
-            echo "::error::The per-commit check would pass a commit that changes tools/build.sh without its builds."
-            exit 1
-          fi

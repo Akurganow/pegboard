@@ -1,15 +1,15 @@
 #!/usr/bin/env bash
-# Regenerates every generated file in this repository from its source.
+# Regenerates every generated region and table of contents of a hand-written
+# file from its source.
 #
-# Each generated file has one source, named in the step that writes it.
-# CI runs this script, then fails when the tree differs from the commit.
-# So a copy edited by hand, or a source edited without a rerun, does not
-# merge. A second run changes nothing.
+# Each region has one source, named in the step that writes it. CI runs this
+# script, then fails when a hand-written file differs from the commit. So a
+# region edited by hand, or a source edited without a rerun, does not merge.
+# A second run changes nothing.
 #
-# A generated region inside a hand-written file sits between two marker
-# lines. tools/regions.sh owns the markers and the rules for them. The last
-# step runs tools/build.sh, which writes bundles/, plugins/ and the
-# catalogues from src/.
+# A generated region sits between two marker lines. tools/regions.sh owns the
+# markers and the rules for them. This script writes no build: tools/build.sh
+# writes bundles/, plugins/ and the catalogues, and the release runs it.
 set -euo pipefail
 
 die() {
@@ -135,6 +135,3 @@ replace_region src/distilled-research/skills/triangulate/SKILL.md source-rules \
   src/distilled-research/rules/source-rules.md
 replace_region src/distilled-research/skills/vet-sources/SKILL.md source-rules \
   src/distilled-research/rules/source-rules.md
-
-# 6. The builds and the catalogues, from the files above.
-bash tools/build.sh
