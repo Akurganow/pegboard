@@ -5,8 +5,6 @@
   "author": {
     "name": "Alexander Kurganov"
   },
-  "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/cognitive-load",
-  "repository": "https://github.com/Akurganow/pegboard",
   "license": "MIT",
   "keywords": [
     "cognitive-load",

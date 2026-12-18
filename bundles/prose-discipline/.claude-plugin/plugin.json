@@ -3,11 +3,8 @@
   "version": "2.3.5",
   "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labeled review comments.",
   "author": {
-    "name": "Alexander Kurganov",
-    "url": "https://github.com/Akurganow"
+    "name": "Alexander Kurganov"
   },
-  "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/prose-discipline",
-  "repository": "https://github.com/Akurganow/pegboard",
   "license": "MIT",
   "keywords": [
     "prose",
