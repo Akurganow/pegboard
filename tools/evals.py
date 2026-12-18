@@ -165,9 +165,11 @@ class Codex:
 
     # On GitHub's ubuntu-latest the read-only sandbox failed every command with
     # "bwrap: loopback: Failed RTM_NEWADDR", so Codex never read SKILL.md.
+    # By default Codex lists a skill to the model by name alone. The prompts
+    # test the description, so the feature that omits it is switched off.
     def command(self, prompt: str, arm: str) -> list[str]:
         cmd = ["codex", "exec", "--json", "--skip-git-repo-check", "--sandbox", "danger-full-access",
-               "-m", self.model]
+               "-m", self.model, "--disable", "omit_skill_descriptions"]
         if arm == "without":
             cmd += ["--disable", "plugins"]
         return cmd + [prompt]
@@ -1283,6 +1285,7 @@ def _selftest_parsers() -> None:
     joined = Omp("design-review", "red-flags").parse([spoke, broken] + events("omp"))
     assert joined.error is None and joined.answer.startswith("Reading the skill first.\n\nReview per"), joined.answer
 
+    assert Codex("p", "s").command("q", "with")[-3:] == ["--disable", "omit_skill_descriptions", "q"]
     assert Codex("p", "s").command("q", "without")[-3:] == ["--disable", "plugins", "q"]
     assert Omp("p", "s").command("q", "without")[-3:] == ["--no-skills", "--no-rules", "q"]
     assert {k: (cls.name, cls.model, key) for k, (cls, key) in CLIENTS.items()} == {

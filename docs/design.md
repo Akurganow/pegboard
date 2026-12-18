@@ -396,6 +396,8 @@ A skill may add five positive and five near-miss prompts in `held-out.yaml`.
 They run with the package once per client, on the first repeat, and are not graded.
 Nobody reads them while editing a description, so their load count checks the trigger rate on prompts the description was not tuned on.
 The same guide warns against adding keywords from failed queries to a description, and a held-out set is what shows whether that happened.
+Codex runs with `--disable omit_skill_descriptions`, because its default listing leaves out the description that the prompts test ([Codex](clients.md#codex)).
+So the Codex records show how a skill loads for a user who made that setting.
 Each client runs a small model, so that every release can afford its run.
 Oh-My-Pi runs a cheap model that loads `red-flags` reliably, which not every cheap model does.
 In Claude Code, `haiku` loads the on-demand skills less often than `sonnet`.
