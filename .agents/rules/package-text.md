@@ -22,16 +22,16 @@ These hold for the README, for `SKILL.md` and for every reference.
   neighbours, so a name that points outside reaches nothing.
 - **No web address and no link.** A source, a tool or a standard is named in
   words. A file of the same skill is named by its path in backticks, with no
-  link syntax. An address stands in three places only, and the builder writes
-  each: the link fields of the Agent Plugins manifest, the author's address
-  in a bundle's Claude manifest, and the package's `LICENSE`, where a
-  hand-written `src/<name>/NOTICE` names material quoted under another license
-  with the address that license asks for. No other text names the `LICENSE`.
-  The Anthropic directory refuses an update that changes the text of a live
-  plugin while a file of its bundle holds an address. It also refuses a
-  version whose author differs from the live one, so the author's address
-  stays. `docs/clients.md`, "Anthropic plugin directory", records what its
-  findings named.
+  link syntax. An address stands in two places only, and the builder writes
+  both: the link fields of a manifest, which each client's manifest reference
+  documents, and the package's `LICENSE`, where a hand-written
+  `src/<name>/NOTICE` names material quoted under another license with the
+  address that license asks for. No other text names the `LICENSE`. The
+  Anthropic directory has refused an update that changes the text of a live
+  plugin and named a manifest and the `LICENSE` as files that hold an
+  address. It also refuses a version whose author differs from the live one.
+  `docs/clients.md`, "Anthropic plugin directory", records what its findings
+  named.
 - **No fenced block and no command.** A layout, a template or an example is a
   list, a table or a block quote. A diagram is written as sentences. The same
   check refuses a fenced block.
