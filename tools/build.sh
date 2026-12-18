@@ -159,7 +159,9 @@ copy_skills() {
 # has no root plugin.json, because next to one Codex drops a package's hooks.
 # The Claude manifest keeps the whole author, because the Anthropic directory
 # refuses a version of a live plugin whose author differs from the live one.
-# Cursor's manifest reference documents no url in author.
+# Its displayName is the name with a capital on each word and a space for each
+# hyphen, which is the name the directory shows on a listing. Cursor's manifest
+# reference documents no url in author and no displayName.
 build_bundle() {
   local from="src/$1/source.json" out="bundles/$1" skills=0 hooks=0
   [ -d "src/$1/skills" ] && skills=1
@@ -167,7 +169,9 @@ build_bundle() {
   mkdir -p "$out/.claude-plugin" "$out/.codex-plugin" "$out/.cursor-plugin" ||
     die "cannot create $out"
   project "$from" "$out/.claude-plugin/plugin.json" \
-    '{name, version, description, author, homepage, repository, license, keywords}'
+    '{name,
+      displayName: (.name | split("-") | map((.[0:1] | ascii_upcase) + .[1:]) | join(" ")),
+      version, description, author, homepage, repository, license, keywords}'
   project "$from" "$out/.codex-plugin/plugin.json" \
     '{name, version, description, keywords}
      + (if $skills == "1" then {skills: "./skills/"} else {} end)

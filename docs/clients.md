@@ -59,7 +59,9 @@ The reasons built on these facts are in [About this repository's design](design.
   A relative `source` must start with `./`.
 - An entry accepts `description`, `category` and `homepage`.
   When an entry and `plugin.json` both set `version`, `plugin.json` wins, and `claude plugin validate` warns if they differ.
-- The Fields table of the manifest reference lists `name`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`, and no `category`.
+- The Fields table of the manifest reference lists `name`, `displayName`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`, and no `category`.
+  Only `name` is required.
+  The publishing page says to set `displayName` "for the label users see", and to set `description`, `author`, `homepage` and `repository`.
 - With `--strict`, a manifest that carries `category` fails with `Field 'category' belongs in the marketplace entry (marketplace.json), not plugin.json`.
   A catalogue entry that carries Codex's `policy` or `interface` warns as an unknown field.
 - A top-level `renames` map in the catalogue maps a former plugin name to its current name, or to `null` for a removed plugin.
