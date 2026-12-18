@@ -1,12 +1,13 @@
 name: release
 
-# Releases each package that has a feat, fix or breaking commit since its last
-# tag, straight on main, with cocogitto.
+# Writes the builds into main and releases each package whose build changed
+# or that has a feat, fix or breaking commit since its last tag, straight on
+# main, with cocogitto.
 # cog.toml names the packages and writes the version into source.json, then
 # builds every manifest from it.
 #
 # Loop guard: a push made with GITHUB_TOKEN starts no new workflow run,
-# so the version commit and its tags cannot rerun this workflow.
+# so the commits and tags pushed here cannot rerun this workflow.
 # The "main" ruleset forbids only deletion and non-fast-forward pushes, so
 # the fast-forward push below is allowed.
 on:
@@ -25,7 +26,7 @@ concurrency:
 jobs:
   release:
     runs-on: ubuntu-latest
-    # Pushing the commit and the tags and creating releases need contents: write.
+    # Pushing the commits and the tags and creating releases need contents: write.
     permissions:
       contents: write
     outputs:
@@ -77,11 +78,30 @@ jobs:
           done
           exit "$status"
 
-      - name: Bump every package with releasable commits
-        id: bump
+      # A pull request carries src/ and no build, and commits.yml refuses a
+      # commit that changes one, so this step is the only writer of bundles/,
+      # plugins/ and the catalogues. cog.toml counts a package's builds toward
+      # its release and gives `ship` a patch bump, so the commit made here
+      # releases each package whose build changed. A change to a catalogue
+      # alone releases nothing, and the push step still pushes its commit.
+      - name: Write the builds from src/
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          source=$(git rev-parse --short HEAD)
+          bash tools/build.sh
+          git add --all
+          if git diff --cached --quiet; then
+            echo "The builds in main equal what tools/build.sh writes from src/."
+            exit 0
+          fi
+          git commit --quiet -m "ship: write the builds from the sources at $source"
+          git show --stat --format=%s HEAD
+
+      - name: Bump every package with releasable commits
+        id: bump
+        run: |
+          : > "$RUNNER_TEMP/new-tags"
           before=$(git rev-parse HEAD)
           cog bump --auto
           if [ "$(git rev-parse HEAD)" = "$before" ]; then
@@ -94,9 +114,15 @@ jobs:
           echo "tags=$(tr '\n' ' ' < "$RUNNER_TEMP/new-tags")" >> "$GITHUB_OUTPUT"
           echo "released=true" >> "$GITHUB_OUTPUT"
 
-      - name: Push the version commit and its tags
-        if: steps.bump.outputs.released == 'true'
-        run: git push --atomic origin HEAD:main $(sed 's#^#refs/tags/#' "$RUNNER_TEMP/new-tags")
+      # origin/main is the commit this run checked out. The tag list is empty
+      # when the builds changed and no package was released.
+      - name: Push the new commits and the version tags
+        run: |
+          if [ "$(git rev-parse HEAD)" = "$(git rev-parse origin/main)" ]; then
+            echo "This run made no commit."
+            exit 0
+          fi
+          git push --atomic origin HEAD:main $(sed 's#^#refs/tags/#' "$RUNNER_TEMP/new-tags")
 
       # The notes are the new section of the package's CHANGELOG.md, which
       # cocogitto heads "## <tag> - <date>".

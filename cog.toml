@@ -2,10 +2,10 @@
 # Each package under src/ is released on its own, from the conventional
 # commits that touched its source or its shipped builds. include counts
 # bundles/<name>/ and plugins/<name>/ beside the package path, so a commit
-# that changes a package's builds releases it. Builds are counted rather than
-# the shared tools files: a builder change then releases only the packages
-# whose output it changes, and CI requires every commit to carry the builds
-# it produces.
+# that changes a package's builds releases it. Only release.yml makes such a
+# commit: it runs the builder on main and commits what changed. Builds are
+# counted rather than the shared tools files: a builder change then releases
+# only the packages whose output it changes.
 
 # Tags read <name>--v<version>, the form Claude Code documents for plugin
 # dependencies.
@@ -29,6 +29,12 @@ pre_package_bump_hooks = [
   "jq --arg v '{{version}}' '.version = $v' source.json > source.json.next && mv source.json.next source.json",
   "bash ../../tools/build.sh",
 ]
+
+# release.yml commits the builds under this type. The patch bump gives a
+# version to a package whose build changed with no feat or fix commit, such
+# as after a docs commit to its text or a change to the builder.
+[commit_types]
+ship = { changelog_title = "Build", bump_patch = true }
 
 # The package changelog template names no author and writes no HTML, unlike
 # the built-in one. package_template takes a custom template path, read
