@@ -1,11 +1,11 @@
 name: commits
 
 # Checks each commit of a pull request, because each reaches main as written
-# and the release reads it. A commit touching a path the release reads must be
-# conventional, and no commit changes a build or a catalogue, which release.yml
-# writes. The release bump silently skips a package commit that does not parse.
-# A commit that touches no path the release reads releases nothing, so its
-# message may be free-form.
+# and the release reads it. A commit that touches src/ must be conventional,
+# and no commit changes a build or a catalogue, which release.yml writes. The
+# release bump silently skips a package commit that does not parse, so its type
+# sets no version and the changelog leaves it out. The bump counts no other
+# path a pull request may change, so a commit outside src/ may be free-form.
 #
 # No path list: GitHub filters a pull request by its whole diff, and a commit
 # whose change a later commit undoes is not in that diff.
@@ -52,7 +52,7 @@ jobs:
 
       # A failing cog check that names no commit is a failure, so an unread
       # output format cannot pass the step.
-      - name: Refuse a non-conventional commit that touches a path the release reads
+      - name: Refuse a non-conventional commit that touches src/
         env:
           RANGE: ${{ github.event.pull_request.base.sha }}..${{ github.sha }}
           NO_COLOR: "1"
@@ -72,14 +72,14 @@ jobs:
           fi
           bad=0
           for sha in $shas; do
-            paths=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^(src/|LICENSE|tools/build\.sh|tools/regions\.sh)' || true)
+            paths=$(git diff-tree --no-commit-id --name-only -r "$sha" | grep -E '^src/' || true)
             if [ -n "$paths" ]; then
-              echo "::error::Commit $sha is not conventional and touches a path the release reads, so the release bump would skip it."
+              echo "::error::Commit $sha is not conventional and touches src/, so the release bump would skip it."
               printf '  %s\n' $paths
               bad=1
             fi
           done
-          [ "$bad" -eq 0 ] && echo "Every non-conventional commit in $RANGE leaves the release paths untouched."
+          [ "$bad" -eq 0 ] && echo "Every non-conventional commit in $RANGE leaves src/ untouched."
           exit "$bad"
 
       # release.yml writes bundles/, plugins/ and the four catalogues on main,

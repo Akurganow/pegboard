@@ -104,15 +104,13 @@ jobs:
           node-version: "26"
 
       # tools/regenerate.sh writes regions and tables of contents inside
-      # hand-written files, and a commit carries them. The builds differ from
-      # the commit by design after the build step above, so the comparison
-      # leaves them and the catalogues out.
+      # hand-written files under these paths, and a commit carries them. The
+      # builds differ from the commit by design after the build step above,
+      # so the comparison names the paths the script writes.
       - name: Check generated regions
         run: |
           bash tools/regenerate.sh
-          git diff --exit-code -- . ':!bundles' ':!plugins' \
-            ':!.claude-plugin/marketplace.json' ':!.agents/plugins/marketplace.json' \
-            ':!.omp-plugin/marketplace.json' ':!.cursor-plugin/marketplace.json' || {
+          git diff --exit-code -- src README.md docs/get-a-plugin.md || {
             echo "::error::Generated regions differ from their sources. Run bash tools/regenerate.sh and commit the result."
             exit 1
           }

@@ -54,8 +54,8 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
-      # The builder needs jq and POSIX tools, which the three runner images
-      # carry, and it stops with a message when one is missing.
+      # The builder needs jq, which later steps of this workflow use too,
+      # and it stops with a message when a tool is missing.
       - &build
         name: Build the packages
         shell: bash

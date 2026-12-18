@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Regenerates every generated region of a hand-written file from its source.
+# Regenerates every generated region and table of contents of a hand-written
+# file from its source.
 #
 # Each region has one source, named in the step that writes it. CI runs this
 # script, then fails when a hand-written file differs from the commit. So a

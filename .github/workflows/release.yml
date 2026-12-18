@@ -79,7 +79,7 @@ jobs:
           exit "$status"
 
       # A pull request carries src/ and no build, and commits.yml refuses a
-      # commit that changes one, so this step is the only writer of bundles/,
+      # commit that changes one, so this job is the only writer of bundles/,
       # plugins/ and the catalogues. cog.toml counts a package's builds toward
       # its release and gives `ship` a patch bump, so the commit made here
       # releases each package whose build changed. A change to a catalogue

@@ -10,8 +10,8 @@
 # from src/<name>/ leaves no copy. Nothing is deleted before every source has
 # been read and the prose-discipline short form has passed its limits. The
 # release runs this script on main and commits what it writes, and no other
-# commit carries a build. CI runs it in each job that reads a build. A second
-# run changes nothing. It needs jq and POSIX tools, no node.
+# commit carries a build. conformance.yml and integration.yml run it before
+# they read a build. A second run changes nothing. It needs jq and POSIX tools, no node.
 set -euo pipefail
 
 die() {
