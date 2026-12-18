@@ -98,7 +98,9 @@ jobs:
           RANGE: ${{ github.sha }}^1..${{ github.sha }}^2
         run: |
           status=0
-          for sha in $(git rev-list "$RANGE"); do
+          # An assignment, so a range git cannot read fails the step.
+          shas=$(git rev-list "$RANGE")
+          for sha in $shas; do
             paths=$(git diff-tree --no-commit-id --name-only -r -c "$sha" |
               grep -E '^(bundles/|plugins/|(\.claude-plugin|\.agents/plugins|\.omp-plugin|\.cursor-plugin)/marketplace\.json$)' || true)
             if [ -n "$paths" ]; then
