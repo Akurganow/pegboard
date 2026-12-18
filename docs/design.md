@@ -34,7 +34,7 @@ The failure message names the command that repairs it.
 No pull request carries a build.
 The builds are a function of `src/` and the builder, so a pull request that carried them would show every change twice.
 The release job runs the builder on `main` and commits what it writes, and CI refuses a pull request commit that changes a build or a catalogue.
-Each CI job that reads a build runs the builder first, so the checks judge the files the release writes from the same source.
+`conformance.yml` and `integration.yml` run the builder before they read a build, so the checks judge the files the release writes from the same source.
 
 One command per kind of copy would leave a contributor to remember which command follows which edit.
 The release puts files on `main` that no pull request showed.
@@ -313,7 +313,7 @@ The commit, the tags and the push would then be a shell loop kept here.
 Without a tag, cocogitto reads a package's history from the repository's first commit.
 It also starts that package from version 0.0.0.
 For a package past that version, the release would be lower than the one users hold.
-So each package has one seed tag, carrying the version its manifest held at the tagged commit.
+So each package has one seed tag, carrying the version the package held at the tagged commit.
 The release workflow refuses to run while any package in `cog.toml` has no reachable tag.
 
 ### Changelogs
@@ -328,21 +328,24 @@ The template keeps `BREAKING:` as text, and drops the HTML and the author credit
 A squash merge folds a branch's commits into one commit, and the bump then loses each commit's type and paths.
 So the repository settings allow merge commits only.
 The bump drops a commit whose message does not parse, and says nothing.
-That is why CI checks the messages of pull request commits that touch `src/` or a file the builder shares.
+That is why CI checks the messages of pull request commits that touch `src/`.
+The bump counts no other path a pull request may change.
 
 ### Trade-offs
 
 The release runs beside the conformance run on the same push, not after it.
 The same checks run on a pull request that changes a path they read, before its merge.
 A release can still publish a commit whose check on `main` then fails.
+No workflow runs on the commits the release pushes.
+The builds in `main` are checked as the same build made in a job, on the pull request and on the push that merges it.
 
 ## CI checks structure and installation
 
 CI runs these checks without a model:
 
-- the conformance check against the vendored schema, on a build made in the job, and the regeneration diff, which covers the regions inside hand-written files;
+- the conformance check against the vendored schema, on a build made in the job, and the regeneration diff, which covers the regions and tables of contents inside hand-written files;
 - one probe per builder limit and per conformance rule, each feeding a bad input in a scratch copy and failing when it passes;
-- a refusal of each pull request commit that changes a build or a catalogue, and the messages of pull request commits that touch a path the release reads;
+- a refusal of each pull request commit that changes a build or a catalogue, and the messages of pull request commits that touch `src/`;
 - the validators that Claude Code, the Agent Skills project and Hermes publish: `claude plugin validate --strict` on every bundle and on the Claude catalogue, the same command with `--profile directory` on every bundle, and `skills-ref` and `hermes plugins validate` on `plugins/<name>`;
 - the evals runner's selftest, and `tools/evals.py validate` over every folder under `evals/`;
 - an install matrix, where each client installs every package from a build made in the job.

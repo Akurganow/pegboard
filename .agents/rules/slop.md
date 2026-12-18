@@ -104,8 +104,9 @@ validate`, `skills-ref validate`, and `hermes plugins validate` with
 words have legitimate readings. Anything the check or a validator names cannot
 exist on a green `main`; a finding of it is a misread. The same holds for a
 generated region that differs from its source: CI runs `tools/regenerate.sh`
-and fails on any difference. A build differs from `src/` only between a merge
-and the release that follows it, because the release writes the builds. Slop is judged strictly above all of them: text that
+and fails on any difference. A build that differs from `src/` is no finding
+either: the release writes the builds, so `main` holds those of the last
+release. Slop is judged strictly above all of them: text that
 passes every check and still says nothing. A tell that recurs and could be
 named by a pattern is a proposal to the maintainer, not a check added on the
 spot.

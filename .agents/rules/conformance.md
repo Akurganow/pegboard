@@ -19,7 +19,8 @@ Without that, a catalogue lists `./bundles/<folder>` while the manifest there
 installs under another name.
 
 Run it before saying a package conforms; "it looks right" is not a result the
-check produced.
+check produced. It reads `plugins/` and `bundles/`, which in a checkout are
+those of the last release, so run `bash tools/build.sh` first.
 
 ## What the check is allowed to be
 
@@ -88,8 +89,8 @@ The rules that decide whether a client loads a package at all:
   package at the same path. `tools/build.sh` writes two builds from it. Only
   the release commits them: `.github/workflows/release.yml` runs the builder
   on `main`. A build is never edited by hand and never committed in a pull
-  request, and CI refuses a commit that changes one. Each CI job that reads a
-  build runs the builder first.
+  request, and CI refuses a commit that changes one. `conformance.yml` and
+  `integration.yml` run the builder before they read a build.
 - `plugins/<name>/` is the Agent Plugins 1.0.0 package. Its manifest is a
   real file at the plugin root, beside `README.md`, `LICENSE` and `skills/`.
   No vendor discovery path and no other manifest sits in it. §5.1 says: "No
@@ -156,7 +157,7 @@ output commands, not scripts. No build ships an image, and `docs/design.md`,
 published elsewhere and referenced from here. This repository runs four programs
 of its own. The first is its check, `tools/check-conformance.py`. The second is its
 regeneration entry point, `tools/regenerate.sh`, which writes every generated
-region of a hand-written file from its one source. The third is the builder,
+region and table of contents of a hand-written file from its one source. The third is the builder,
 `tools/build.sh`, which writes `bundles/`, `plugins/` and the four catalogues
 from `src/`. `tools/regions.sh` is not a program: both scripts source it for
 their region logic. `.github/workflows/conformance.yml` runs the builder, the

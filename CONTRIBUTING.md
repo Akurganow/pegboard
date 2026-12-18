@@ -42,10 +42,10 @@ outside a package's source.
 
 Pull requests merge with a merge commit, so each commit reaches `main` as
 written. CI refuses a pull request with a non-conventional commit that touches
-`src/`, `LICENSE`, `tools/build.sh` or `tools/regions.sh`, because the release
-would skip that commit. It also refuses a commit that changes `bundles/`,
-`plugins/` or a catalogue, because the release writes them. The `commits` job in
-[`commits.yml`](.github/workflows/commits.yml) runs both checks.
+`src/`, because the release would skip that commit. It also refuses a commit
+that changes `bundles/`, `plugins/` or a catalogue, because the release writes
+them. The `commits` job in [`commits.yml`](.github/workflows/commits.yml) runs
+both checks.
 
 Never edit `version` in a `source.json` or in a manifest, and never edit a
 package's `CHANGELOG.md`. [`release.yml`](.github/workflows/release.yml) writes
@@ -129,8 +129,13 @@ bash tools/build.sh
 
 Never commit what the builder writes. The release runs it on `main` and
 commits the result, and CI refuses a pull request commit that changes
-`bundles/`, `plugins/` or a catalogue. `git restore bundles plugins` puts the
-released copies back.
+`bundles/`, `plugins/` or a catalogue. These two commands put the released
+copies back and remove the files a local build added:
+
+```
+git restore bundles plugins .claude-plugin .agents/plugins .omp-plugin .cursor-plugin
+git clean -fdq bundles plugins
+```
 
 The regeneration script needs `jq`, Node.js with `npm`, and `shasum` or
 `sha256sum`. It installs doctoc from `tools/package-lock.json` when
@@ -249,7 +254,7 @@ package into each client that
 10. Add the package to the `[monorepo.packages]` table in `cog.toml`, with the `include` globs of the other entries.
 11. For each skill, write `evals/<name>/<skill>/cases.yaml` and `rubric.yaml` by [these rules](#write-a-skills-evals-cases).
 12. Run `bash tools/regenerate.sh`, then the checks above, and commit the source without the builds.
-13. After the merge, the release run stops, because the package has no seed tag. A maintainer pushes the seed tag `<name>--v<version>` at the merge commit and runs that run again. It writes the package's builds and releases the package one patch above the seed.
+13. After the merge, the release run stops, because the package has no seed tag. A maintainer pushes the seed tag `<name>--v<version>` at the merge commit and runs that run again. It writes the package's builds and releases the package one patch above the seed. Until then the plugin table of the root README links to a build that `main` does not hold.
 
 A renamed package needs a seed tag too, carrying the version the package held
 under its old name. The maintainer pushes it on the last commit before the

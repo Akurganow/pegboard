@@ -113,8 +113,8 @@ commit.
   - a file under `src/<name>/shared/`, in each skill of the package.
 
   `tools/build.sh` writes the builds and the catalogues, and only
-  `release.yml` commits them. `tools/regenerate.sh` writes the regions, and
-  `conformance.yml` fails a region that differs. `commits.yml` refuses a pull
+  `release.yml` commits them. `tools/regenerate.sh` writes the regions and
+  tables of contents, and `conformance.yml` fails one that differs. `commits.yml` refuses a pull
   request commit that changes a build or a catalogue. The records are the
   `docs/design.md` sections "One source for every copy" and "One rules file,
   one documented route per client", which records the rules region. The
