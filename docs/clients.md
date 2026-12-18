@@ -124,10 +124,12 @@ The reasons built on these facts are in [About this repository's design](design.
 
 ### Skills
 
-- Codex starts with each skill's name and description, and loads the full `SKILL.md` when it uses the skill.
+- Codex starts with a listing of the skills, and loads the full `SKILL.md` when it uses a skill.
   Users run `/skills` or type `$` to mention one.
 - Start a new session after you install a plugin, before you use its skills.
-- The listing tells the model it "must use that skill" when a task clearly matches the description.
+- By default the listing holds each skill's name and where to read it, without the description.
+  It tells the model it "must use that skill" when a task clearly matches the name.
+- With `features.omit_skill_descriptions` set to `false`, or `--disable omit_skill_descriptions` on the command line, the listing holds the description, and the same rule matches on it.
 - Codex exposes a plugin skill as `<plugin>:<skill>`, with the prefix taken from the manifest `name`.
 
 ### Always-on instructions
