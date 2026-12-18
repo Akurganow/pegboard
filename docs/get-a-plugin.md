@@ -30,6 +30,10 @@ codex plugin add <name>@pegboard
 
 CI installs it on Ubuntu, macOS and Windows.
 
+Codex shows the model each skill's name without its description, so a skill here loads on fewer requests than its description covers.
+To show the descriptions, set `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml` and restart Codex.
+Or type `$` to pick a skill yourself.
+
 A package that carries hooks, such as `prose-discipline`, runs them in Codex only after you review and trust them.
 Codex asks again after each release, because a release changes the installed package.
 
