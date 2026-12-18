@@ -3,6 +3,14 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.5 - 2026-12-18
+#### Bug Fixes
+- (**distilled-research**) ask for the go-ahead when the request names helpers (04c43b7)
+- ship the bundle manifests without web addresses (ebe00e4)
+
+- - -
+
+
 ## distilled-research--v0.3.4 - 2026-12-17
 #### Bug Fixes
 - (**distilled-research**) keep two limits where the step applies them (2009a35)

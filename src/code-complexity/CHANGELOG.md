@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## code-complexity--v0.5.3 - 2026-12-18
+#### Bug Fixes
+- ship the bundle manifests without web addresses (ebe00e4)
+
+- - -
+
+
 ## code-complexity--v0.5.2 - 2026-12-17
 #### Bug Fixes
 - (**code-complexity**) remove repeats and restore what the rewrite lost (5eb665b)

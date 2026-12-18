@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.6 - 2026-12-18
+#### Bug Fixes
+- ship the bundle manifests without web addresses (ebe00e4)
+
+- - -
+
+
 ## prose-discipline--v2.3.5 - 2026-12-17
 #### Bug Fixes
 - (**prose-discipline**) state the pruning patterns as matter (3aa6751)

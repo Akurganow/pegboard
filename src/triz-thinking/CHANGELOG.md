@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## triz-thinking--v0.4.4 - 2026-12-18
+#### Bug Fixes
+- ship the bundle manifests without web addresses (ebe00e4)
+
+- - -
+
+
 ## triz-thinking--v0.4.3 - 2026-12-17
 #### Bug Fixes
 - (**triz-thinking**) keep the condition in the table of references (cd3e967)

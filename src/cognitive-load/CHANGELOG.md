@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## cognitive-load--v0.4.4 - 2026-12-18
+#### Bug Fixes
+- ship the bundle manifests without web addresses (ebe00e4)
+
+- - -
+
+
 ## cognitive-load--v0.4.3 - 2026-12-17
 #### Bug Fixes
 - (**cognitive-load**) carry the notice that the quoted essay's license asks for (a1a4137)

@@ -1,7 +1,7 @@
 {
   "name": "cognitive-load",
   "description": "Separates the cognitive load a task needs from the load the structure adds, and names the change that removes the second.",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "author": {
     "name": "Alexander Kurganov"
   },
