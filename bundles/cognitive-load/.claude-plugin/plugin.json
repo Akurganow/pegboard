@@ -3,11 +3,8 @@
   "version": "0.4.3",
   "description": "Separates the cognitive load a task needs from the load the structure adds, and names the change that removes the second.",
   "author": {
-    "name": "Alexander Kurganov",
-    "url": "https://github.com/Akurganow"
+    "name": "Alexander Kurganov"
   },
-  "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/cognitive-load",
-  "repository": "https://github.com/Akurganow/pegboard",
   "license": "MIT",
   "keywords": [
     "cognitive-load",
