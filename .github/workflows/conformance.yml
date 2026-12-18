@@ -1,9 +1,11 @@
 name: conformance
 
-# Runs the repository's checks. They are Agent Plugins 1.0.0 conformance of
-# plugins/, the metadata of each src/ package, and that no symlink sits under a
-# generated directory. Every generated file must equal what the builder writes,
-# and the builder must refuse each input its limits name. The evals runner's
+# Runs the repository's checks on a build made in the job, because a pull
+# request carries src/ and release.yml writes the builds. They are Agent
+# Plugins 1.0.0 conformance of plugins/, the metadata of each src/ package, and
+# that no symlink sits under a generated directory. Every generated region of a
+# hand-written file must equal what tools/regenerate.sh writes, and the builder
+# must refuse each input its limits name. The evals runner's
 # selftest runs, and every evals folder must have a matching skill and load.
 # Hosted Linux runners, no services, no model calls.
 #
@@ -20,14 +22,8 @@ on:
     branches: [main]
     paths: &read
       - src/**
-      - bundles/**
-      - plugins/**
       - evals/**
       - tools/**
-      - .claude-plugin/**
-      - .agents/plugins/**
-      - .omp-plugin/**
-      - .cursor-plugin/**
       - README.md
       - docs/get-a-plugin.md
       - LICENSE
@@ -77,6 +73,16 @@ jobs:
           python -m pip install --disable-pip-version-check
           jsonschema==4.26.0 pyyaml==6.0.3
 
+      # `ubuntu-latest` moves between images, and jq is not promised on
+      # every one. The builder needs it.
+      - name: Install jq
+        run: command -v jq >/dev/null || { sudo apt-get update && sudo apt-get install -y jq; }
+
+      # The check reads plugins/ and bundles/. The copies in the checkout are
+      # those of the last release, so the builder writes them from this src/.
+      - name: Build the packages
+        run: bash tools/build.sh
+
       - name: Check conformance
         run: python tools/check-conformance.py
 
@@ -97,20 +103,17 @@ jobs:
         with:
           node-version: "26"
 
-      # `ubuntu-latest` moves between images, and jq is not promised on
-      # every one. The builder needs it.
-      - name: Install jq
-        run: command -v jq >/dev/null || { sudo apt-get update && sudo apt-get install -y jq; }
-
-      # `--intent-to-add` makes a generated file missing from the commit show
-      # in `git diff`, which otherwise ignores untracked files. The builder runs
-      # last in regenerate.sh, so a bundle or catalogue that differs fails here.
-      - name: Check generated files
+      # tools/regenerate.sh writes regions and tables of contents inside
+      # hand-written files, and a commit carries them. The builds differ from
+      # the commit by design after the build step above, so the comparison
+      # leaves them and the catalogues out.
+      - name: Check generated regions
         run: |
           bash tools/regenerate.sh
-          git add --intent-to-add --all
-          git diff --exit-code -- . || {
-            echo "::error::Generated files differ from their sources. Run bash tools/regenerate.sh and commit the result."
+          git diff --exit-code -- . ':!bundles' ':!plugins' \
+            ':!.claude-plugin/marketplace.json' ':!.agents/plugins/marketplace.json' \
+            ':!.omp-plugin/marketplace.json' ':!.cursor-plugin/marketplace.json' || {
+            echo "::error::Generated regions differ from their sources. Run bash tools/regenerate.sh and commit the result."
             exit 1
           }
 
