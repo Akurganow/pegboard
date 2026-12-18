@@ -157,8 +157,9 @@ copy_skills() {
 
 # build_bundle NAME: the install every client except Agent Plugins reads. It
 # has no root plugin.json, because next to one Codex drops a package's hooks.
-# Its manifests hold no web address: the Anthropic directory refuses an update
-# that changes the text of a live plugin while any of its files holds one.
+# Its manifests carry no homepage and no repository field. The Claude manifest
+# keeps the whole author, because the Anthropic directory refuses a version of
+# a live plugin whose author differs from the live one.
 build_bundle() {
   local from="src/$1/source.json" out="bundles/$1" skills=0 hooks=0
   [ -d "src/$1/skills" ] && skills=1
@@ -166,7 +167,7 @@ build_bundle() {
   mkdir -p "$out/.claude-plugin" "$out/.codex-plugin" "$out/.cursor-plugin" ||
     die "cannot create $out"
   project "$from" "$out/.claude-plugin/plugin.json" \
-    '{name, version, description, author: {name: .author.name}, license, keywords}'
+    '{name, version, description, author, license, keywords}'
   project "$from" "$out/.codex-plugin/plugin.json" \
     '{name, version, description, keywords}
      + (if $skills == "1" then {skills: "./skills/"} else {} end)
