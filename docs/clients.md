@@ -417,10 +417,10 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
   Its list of files is not known to be complete.
 - A web address does not stop a plugin that has no live version.
   Once the plugin is live, the finding "Text changed in a plugin with commands" refuses an update that changes its text while a file holds a code block or a web address.
-  An address passes when it stands only in the top-level README, the changelog, the license or a link field such as `homepage`, and no other text names those files or fields.
+  A manifest's link field counts, such as `homepage`, and so does an address in the license file.
+  The finding refuses an update when the only files it names are `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json`.
   The finding's list of files includes files the update did not change.
 - `claude plugin validate --profile directory` does not report that finding.
-  It also includes the top-level README and manifests whose only addresses stand in links and link fields, and whether those alone stop an update is not known.
 - A plugin's page in the directory shows a Source link to the repository.
 - For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".
   The advice is no finding, and the command exits 0.
