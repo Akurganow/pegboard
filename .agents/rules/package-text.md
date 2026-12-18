@@ -27,11 +27,10 @@ These hold for the README, for `SKILL.md` and for every reference.
   documents, and the package's `LICENSE`, where a hand-written
   `src/<name>/NOTICE` names material quoted under another license with the
   address that license asks for. No other text names the `LICENSE`. The
-  Anthropic directory has refused an update that changes the text of a live
-  plugin and named a manifest and the `LICENSE` as files that hold an
-  address. It also refuses a version whose author differs from the live one.
-  `docs/clients.md`, "Anthropic plugin directory", records what its findings
-  named.
+  Anthropic directory's findings name a manifest and the `LICENSE` among the
+  files that hold an address, and ask that a live plugin's author stay what
+  its live version has. `docs/clients.md`, "Anthropic plugin directory",
+  records them.
 - **No fenced block and no command.** A layout, a template or an example is a
   list, a table or a block quote. A diagram is written as sentences. The same
   check refuses a fenced block.
