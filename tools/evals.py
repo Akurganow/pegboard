@@ -398,7 +398,9 @@ def run_session(adapter, case: dict, kind: str, arm: str) -> dict:
     error = parsed.error
     if proc.returncode != 0:
         # A client can exit non-zero with nothing on stderr and its reason on stdout.
-        reason = proc.stderr[-500:] or f"{parsed.error}: {(parsed.answer or proc.stdout)[-500:]}"
+        # The text is redacted before the cut, because the redactor misses a key the cut split.
+        detail = redact(parsed.answer or proc.stdout)[-500:]
+        reason = redact(proc.stderr)[-500:] or (f"{parsed.error}: {detail}" if parsed.error else detail)
         error = f"exit {proc.returncode}: {reason}"
     return {"case": case["id"], "kind": kind, "arm": arm, "fired": parsed.fired, "answer": parsed.answer,
             "cost_usd": parsed.cost_usd, "tokens": parsed.tokens, "model": parsed.model,
@@ -742,7 +744,8 @@ def cmd_run(args) -> int:
           f"{reused} carried, {failed} failed.")
     # A broken run uploads no record, so this log is the only place its cause shows.
     for error, count in Counter(s["error"] for s in sessions if s["error"]).most_common():
-        print(f"  {count} failed: {redact(error)[:300]}")
+        # On one line: client text at the start of a line can be a workflow command to the job log.
+        print(f"  {count} failed: {' '.join(redact(error).split())[:300]}")
     return 1 if run_broke(sessions) else 0
 
 
@@ -1331,12 +1334,27 @@ def _selftest_core() -> None:
     # A refused key makes Claude Code exit 1 with its reason in the result event
     # on stdout and nothing on stderr. The session's error must keep that reason.
     class Refused(Claude):
+        subtype = "error_during_execution"
+
         def command(self, prompt: str, arm: str) -> list[str]:
-            event = {"type": "result", "subtype": "error_during_execution", "is_error": True, "result": prompt}
+            event = {"type": "result", "subtype": self.subtype, "is_error": self.subtype != "success", "result": prompt}
             return [sys.executable, "-c", f"import sys; print({json.dumps(event)!r}); sys.exit(1)"]
 
-    refused = run_session(Refused("p", "s"), {"id": "c", "prompt": "the key was refused"}, "positive", "with")
-    assert refused["error"].startswith("exit 1: ") and "the key was refused" in refused["error"], refused["error"]
+    def refused(prompt: str) -> str:
+        return run_session(Refused("p", "s"), {"id": "c", "prompt": prompt}, "positive", "with")["error"]
+
+    assert refused("the key was refused") == "exit 1: result error_during_execution: the key was refused"
+    # The cut would keep the second half of a key that starts 510 characters from the end.
+    key, os.environ["ANTHROPIC_API_KEY"] = os.environ.get("ANTHROPIC_API_KEY"), "first-half-second-half"
+    try:
+        assert "second-half" not in refused("first-half-second-half" + "x" * 488)
+    finally:
+        if key is None:
+            del os.environ["ANTHROPIC_API_KEY"]
+        else:
+            os.environ["ANTHROPIC_API_KEY"] = key
+    Refused.subtype = "success"
+    assert refused("the key was refused") == "exit 1: the key was refused"
 
     assert regressed("trigger_hit", [0.8, 0.9, 0.9], [0.5, 0.6, 0.7])
     assert not regressed("trigger_hit", [0.8, 0.9, 0.9], [0.7, 0.8, 0.9])
