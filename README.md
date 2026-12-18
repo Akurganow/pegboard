@@ -71,7 +71,7 @@ reach a host the agent would skip. Its
 
 - [How each client loads a package](docs/clients.md): what each client reads.
 - [About this repository's design](docs/design.md): why the builds, the catalogues and the conformance check are shaped as they are.
-- [CONTRIBUTING.md](CONTRIBUTING.md#run-the-checks): how to regenerate the builds and run the conformance check.
+- [CONTRIBUTING.md](CONTRIBUTING.md#run-the-checks): how to build the packages and run the conformance check.
 - [Agent Plugins 1.0.0](https://agent-plugins.org/specification): the specification that `plugins/<name>` follows.
 
 ## Contributing and support

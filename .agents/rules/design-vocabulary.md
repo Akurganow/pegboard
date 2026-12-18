@@ -112,14 +112,15 @@ commit.
     region of both `SKILL.md` files of distilled-research;
   - a file under `src/<name>/shared/`, in each skill of the package.
 
-  `tools/build.sh` writes the builds and the catalogues, `tools/regenerate.sh`
-  writes the regions and runs the builder last, and `conformance.yml` fails a
-  copy that differs. The records are the `docs/design.md` sections "One source
-  for every copy" and "One rules file, one documented route per client", which
-  records the rules region. The `pre_package_bump_hooks` of `cog.toml` run the
-  builder, so the version commit carries the version in each copy. A copy
-  edited by hand, or two sources for one fact, is the defect. A generated copy
-  is not.
+  `tools/build.sh` writes the builds and the catalogues, and only
+  `release.yml` commits them. `tools/regenerate.sh` writes the regions, and
+  `conformance.yml` fails a region that differs. `commits.yml` refuses a pull
+  request commit that changes a build or a catalogue. The records are the
+  `docs/design.md` sections "One source for every copy" and "One rules file,
+  one documented route per client", which records the rules region. The
+  `pre_package_bump_hooks` of `cog.toml` run the builder, so the version commit
+  carries the version in each copy. A copy edited by hand, or two sources for
+  one fact, is the defect. A generated copy is not.
 - **The schema duplicates, the digest and the `$id` check.** The `$schema`
   check, the closed field set, `CANONICAL_SCHEMA_ID` and the `$id` comparison
   repeat what the vendored schema says. The records are
@@ -140,7 +141,7 @@ commit.
 - **Guards with the reason beside them.**
   - `within_limit` and the `ISSUE_LIMIT` comment in `tools/evals.py`;
   - `doctoc_install_is_stale` in `tools/regenerate.sh`;
-  - the `jq` install steps in `conformance.yml`, `commits.yml` and `release.yml`;
+  - the `jq` install steps in `conformance.yml` and `release.yml`;
   - the limits in `check_short_form` in `tools/build.sh`, each of which names
     the failure it prevents;
 - **Overlapping fences.** Five checks judge the same packages, each as a

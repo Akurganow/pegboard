@@ -22,19 +22,25 @@ So each package has one hand-written source, `src/<name>/`, and its `source.json
 No client reads `src/`, and no catalogue points into it.
 A client manifest could not hold the metadata, because that client would load the source.
 `tools/build.sh` writes `bundles/<name>/`, `plugins/<name>/` and the four catalogues from `src/`.
-`tools/regenerate.sh` fills the regions and tables of contents first, with ready-made tools such as `jq` and `doctoc`, and then runs the builder.
+`tools/regenerate.sh` fills the regions and tables of contents inside the hand-written files, with ready-made tools such as `jq` and `doctoc`.
 The builder copies a package README and each Markdown file of a skill into both builds without region markers or `doctoc`'s comments, because only `tools/regenerate.sh` reads them and it reads `src/`.
 It writes each entry of a table of contents as its title alone, because the text of a package holds no link (`.agents/rules/package-text.md`).
 A file that two skills of one package read stands once under `src/<name>/shared/`, and the builder copies it into each skill, so no skill reads outside its own folder.
 `src/distilled-research/rules/source-rules.md` is the one source of the rules on sources that both skills of that package apply, and `tools/regenerate.sh` writes it into a region of each `SKILL.md`.
 The builder is a separate script because the release job runs it alone, and that job has `jq` and no Node.js, which `doctoc` needs.
-CI runs `tools/regenerate.sh` and fails when the tree then differs from the commit.
+A commit carries the regions, because they sit inside hand-written files.
+CI runs `tools/regenerate.sh` and fails when a hand-written file then differs from the commit.
 The failure message names the command that repairs it.
-For each pull request commit that changes `src/` or a file the builder shares, CI also runs the builder on that commit alone.
-cocogitto counts a package's builds toward its release, so builds that land in a later commit would leave the earlier commit with nothing to release.
+No pull request carries a build.
+The builds are a function of `src/` and the builder, so a pull request that carried them would show every change twice.
+The release job runs the builder on `main` and commits what it writes, and CI refuses a pull request commit that changes a build or a catalogue.
+Each CI job that reads a build runs the builder first, so the checks judge the files the release writes from the same source.
 
 One command per kind of copy would leave a contributor to remember which command follows which edit.
-A CI job that commits the copies back would put changes on `main` that no pull request showed.
+The release puts files on `main` that no pull request showed.
+CI builds the same files from the pull request's `src/` and checks them there.
+Builds carried by every pull request commit would keep `main` equal to its source at each commit.
+They would also change a package's text on `main` under a version already released.
 Keeping the source in `plugins/<name>/` would let a client read hand-written files, and the Hermes install command reads that path.
 
 ## Two builds from one source
@@ -75,7 +81,7 @@ A job there loads a symlink that a default user checkout breaks.
 
 The Agent Plugins build holds the only root manifest, and it holds no other manifest.
 Agent Plugins 1.0.0 §5.1 says no other file can "replace, supplement, or override the core fields in root `plugin.json`".
-The cost of two builds is the same skills twice, which the builder and CI keep equal.
+The cost of two builds is the same skills twice, and the builder writes both from one source.
 
 ## What conformance buys
 
@@ -281,15 +287,17 @@ A release should follow the commit that earned it, with no release pull request 
 `cog bump --auto` derives each package's next version from the conventional commits that touched its paths.
 A package's paths are `src/<name>/` and, through `include` in `cog.toml`, `bundles/<name>/**` and `plugins/<name>/**`.
 Shared files such as `tools/build.sh` are not paths of any package.
-A commit to one therefore releases the packages whose builds it changes, because CI requires it to carry those builds.
+Before the bump, the release job runs the builder on `main` and commits what changed under the type `ship`, which `cog.toml` gives a patch bump.
+So a package is released whenever its build changes: after a `feat` or `fix` commit, after a commit of another type that changes its text, and after a change to the builder that changes its output.
+A package's build therefore reaches `main` only in a push that also carries its new version.
 The bump runs a hook per package that writes the new version into `src/<name>/source.json` and runs the builder, so every manifest in both builds carries the version in the version commit.
 A package whose source did not change gets byte-identical output, so the version commit holds no change for it.
 A failing hook fails the release job, and no tag is pushed.
 It writes one version commit and one tag per bumped package.
 `cog.toml` sets the separator `--` and the prefix `v`, so tags read `<name>--v<version>`.
-A workflow on each push to `main` runs the bump and publishes one GitHub release per new tag.
+A workflow on each push to `main` writes the builds, runs the bump and publishes one GitHub release per new tag.
 It pushes with `GITHUB_TOKEN`, and a push made with that token starts no workflow run.
-So the version commit cannot start the release again.
+So its commits cannot start the release again.
 
 The other release tools fit worse.
 release-please works through release pull requests.
@@ -320,7 +328,7 @@ The template keeps `BREAKING:` as text, and drops the HTML and the author credit
 A squash merge folds a branch's commits into one commit, and the bump then loses each commit's type and paths.
 So the repository settings allow merge commits only.
 The bump drops a commit whose message does not parse, and says nothing.
-That is why CI checks the messages of pull request commits that touch `src/`, `bundles/`, `plugins/` or a file the builder shares.
+That is why CI checks the messages of pull request commits that touch `src/` or a file the builder shares.
 
 ### Trade-offs
 
@@ -332,12 +340,12 @@ A release can still publish a commit whose check on `main` then fails.
 
 CI runs these checks without a model:
 
-- the conformance check against the vendored schema, and the regeneration diff, which covers the builds and the catalogues;
+- the conformance check against the vendored schema, on a build made in the job, and the regeneration diff, which covers the regions inside hand-written files;
 - one probe per builder limit and per conformance rule, each feeding a bad input in a scratch copy and failing when it passes;
-- the builder on each pull request commit that changes `src/` or a file the builder shares, and the messages of pull request commits that touch a path the release reads;
+- a refusal of each pull request commit that changes a build or a catalogue, and the messages of pull request commits that touch a path the release reads;
 - the validators that Claude Code, the Agent Skills project and Hermes publish: `claude plugin validate --strict` on every bundle and on the Claude catalogue, the same command with `--profile directory` on every bundle, and `skills-ref` and `hermes plugins validate` on `plugins/<name>`;
 - the evals runner's selftest, and `tools/evals.py validate` over every folder under `evals/`;
-- an install matrix, where each client installs every package from the checkout.
+- an install matrix, where each client installs every package from a build made in the job.
 
 In the matrix, Claude Code, Codex and Oh-My-Pi install through the catalogues at the root, which point at `bundles/<name>`, and Hermes installs from `plugins/<name>`.
 Claude Code, Codex and Oh-My-Pi must list every skill after the install.

@@ -85,10 +85,11 @@ The rules that decide whether a client loads a package at all:
 
 - `src/<name>/` is the hand-written source of a package, and no client reads
   it. A file under `src/<name>/shared/` is copied into each skill of the
-  package at the same path. `tools/build.sh` writes two committed builds from it, and
-  `tools/regenerate.sh` runs the builder last. A build is never edited by
-  hand. CI runs the same scripts and fails on any difference, so a hand edit
-  does not merge.
+  package at the same path. `tools/build.sh` writes two builds from it. Only
+  the release commits them: `.github/workflows/release.yml` runs the builder
+  on `main`. A build is never edited by hand and never committed in a pull
+  request, and CI refuses a commit that changes one. Each CI job that reads a
+  build runs the builder first.
 - `plugins/<name>/` is the Agent Plugins 1.0.0 package. Its manifest is a
   real file at the plugin root, beside `README.md`, `LICENSE` and `skills/`.
   No vendor discovery path and no other manifest sits in it. §5.1 says: "No
@@ -137,8 +138,9 @@ by hand, ever.** Each is a
 claim about a released artifact: a hand edit asserts a version no release
 produced, and the next release overwrites it without noticing.
 cocogitto counts `src/<name>/`, `bundles/<name>/**` and `plugins/<name>/**`
-toward a package's release, so every commit carries the builds it produces,
-and CI checks that per commit.
+toward a package's release. Before the bump, the release commits the builds
+that changed, so a package whose build changed is released, whatever the type
+of the commit that changed it.
 **No catalogue carries a version at all**: `.claude-plugin/marketplace.json`,
 `.agents/plugins/marketplace.json`, `.omp-plugin/marketplace.json` and
 `.cursor-plugin/marketplace.json` have no top-level `version`, none under
@@ -154,12 +156,12 @@ output commands, not scripts. No build ships an image, and `docs/design.md`,
 published elsewhere and referenced from here. This repository runs four programs
 of its own. The first is its check, `tools/check-conformance.py`. The second is its
 regeneration entry point, `tools/regenerate.sh`, which writes every generated
-copy from its one source and runs the builder last. The third is the builder,
+region of a hand-written file from its one source. The third is the builder,
 `tools/build.sh`, which writes `bundles/`, `plugins/` and the four catalogues
 from `src/`. `tools/regions.sh` is not a program: both scripts source it for
-their region logic. `.github/workflows/conformance.yml` runs the check and
-the regeneration, and fails when a regenerated copy differs from the
-committed one. The fourth is the evals runner, `tools/evals.py`,
+their region logic. `.github/workflows/conformance.yml` runs the builder, the
+check and the regeneration, and fails when a regenerated region differs from
+the committed one. The fourth is the evals runner, `tools/evals.py`,
 which `.github/workflows/evals.yml` runs after a release.
 `conformance.yml` runs its selftest, which calls no model, and its `validate`
 subcommand, which checks that every folder under `evals/` has its skill and

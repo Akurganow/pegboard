@@ -8,11 +8,12 @@ file and that file disagree, that file is right and this one is stale.
 
 A public marketplace of agent plugins. `README.md` owns what it publishes and
 which clients it claims. `src/<name>/` holds each package's hand-written source,
-and no client reads it. `tools/build.sh` writes two committed builds from it:
+and no client reads it. `tools/build.sh` writes two builds from it:
 `bundles/<name>/`, one tree with a manifest folder per client, and
 `plugins/<name>/`, an Agent Plugins 1.0.0 package. It also writes four
 catalogues, which index the bundles. Everything under `bundles/` and
-`plugins/` and every catalogue is a generated copy of `src/`.
+`plugins/` and every catalogue is a generated copy of `src/`, and only the
+release commits one.
 `.agents/rules/conformance.md` owns the layout.
 
 ## Read these before changing anything

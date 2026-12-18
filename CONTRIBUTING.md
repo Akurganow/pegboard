@@ -25,6 +25,12 @@ cocogitto versions each package from the commits that touched its source,
 `src/<name>/`, or its builds, `bundles/<name>/` and `plugins/<name>/`. It
 writes that package's `CHANGELOG.md`.
 
+Only the release commits a build. It runs the builder on `main` and commits
+what changed, and that commit releases a patch version of each package whose
+build changed. So a commit of any type that changes a package's shipped text
+releases that package, and so does a change to the builder that changes its
+output.
+
 cocogitto never bumps a package below 1.0.0 to 1.0.0, even for a breaking
 change. Below 1.0.0 the type alone sets the version: `feat!:` releases a
 minor version and `fix!:` a patch version.
@@ -32,13 +38,14 @@ minor version and `fix!:` a patch version.
 Put the package name in the scope, as in `fix(triz-thinking): correct one matrix cell`.
 Renaming a skill breaks its users, so it takes `!`, as in
 `feat(triz-thinking)!: rename the skill`. Use `docs:`, `ci:` or `chore:` for changes
-outside a package's source and builds.
+outside a package's source.
 
 Pull requests merge with a merge commit, so each commit reaches `main` as
 written. CI refuses a pull request with a non-conventional commit that touches
-`src/`, `bundles/`, `plugins/`, `LICENSE`, `tools/build.sh` or
-`tools/regions.sh`, because the release would skip that commit. The `commits` job in
-[`commits.yml`](.github/workflows/commits.yml) runs that check.
+`src/`, `LICENSE`, `tools/build.sh` or `tools/regions.sh`, because the release
+would skip that commit. It also refuses a commit that changes `bundles/`,
+`plugins/` or a catalogue, because the release writes them. The `commits` job in
+[`commits.yml`](.github/workflows/commits.yml) runs both checks.
 
 Never edit `version` in a `source.json` or in a manifest, and never edit a
 package's `CHANGELOG.md`. [`release.yml`](.github/workflows/release.yml) writes
@@ -72,7 +79,7 @@ plugins/<name>/                   generated; the Agent Plugins 1.0.0 package
 .omp-plugin/marketplace.json      generated catalogue, read by Oh-My-Pi
 .cursor-plugin/marketplace.json   generated catalogue, read by Cursor
 tools/build.sh                    writes bundles/, plugins/ and the catalogues from src/
-tools/regenerate.sh               fills the regions and tables of contents, then runs the builder
+tools/regenerate.sh               fills the regions and tables of contents of hand-written files
 tools/regions.sh                  region helpers both scripts source
 tools/check-conformance.py        the conformance check
 tools/evals.py                    the post-release evals runner, with selftest and validate
@@ -101,27 +108,34 @@ before you push.
 
 Edit `src/` only. `bundles/`, `plugins/`, the four catalogues and the
 generated regions come from it. Never edit one by hand, because
-the next run rewrites it and CI fails on the difference.
+the next run rewrites it.
 
 [`tools/regenerate.sh`](tools/regenerate.sh) fills the regions and tables of
-contents, then runs [`tools/build.sh`](tools/build.sh):
+contents inside the hand-written files:
 
 ```
 bash tools/regenerate.sh
 ```
 
-Commit what it changes in the same commit as the change that produced it. CI
-checks every commit of a pull request. For each commit that changes `src/`,
-`LICENSE`, `tools/build.sh` or `tools/regions.sh`, it runs the builder and
-fails when the tree differs. cocogitto counts the builds toward a package's
-release, so builds that land in a later commit leave the earlier commit with
-nothing to release.
+Commit what it changes with the change that produced it. CI runs the script
+and fails when a hand-written file then differs from the commit.
 
-The script needs `jq`, Node.js with `npm`, and `shasum` or `sha256sum`. It
-installs doctoc from `tools/package-lock.json` when `tools/node_modules` does
-not match it. That install needs the npm registry. The builder needs `jq` and
-POSIX tools, so `bash tools/build.sh` runs alone when no region and no table of contents
-changes.
+[`tools/build.sh`](tools/build.sh) writes the builds and the catalogues. The
+checks below read them, so build before you run a check:
+
+```
+bash tools/build.sh
+```
+
+Never commit what the builder writes. The release runs it on `main` and
+commits the result, and CI refuses a pull request commit that changes
+`bundles/`, `plugins/` or a catalogue. `git restore bundles plugins` puts the
+released copies back.
+
+The regeneration script needs `jq`, Node.js with `npm`, and `shasum` or
+`sha256sum`. It installs doctoc from `tools/package-lock.json` when
+`tools/node_modules` does not match it. That install needs the npm registry.
+The builder needs `jq` and POSIX tools.
 
 Each package's listing icon is `src/<name>/icon.svg`, and no build ships it.
 To change the listing icon, render the SVG with
@@ -201,7 +215,7 @@ It must exit 0. CI runs it in the `check` job.
 
 ### Validate with Claude Code
 
-With Claude Code installed, validate each bundle you changed and the Claude
+With Claude Code installed, validate each bundle you built and the Claude
 catalogue:
 
 ```
@@ -234,8 +248,8 @@ package into each client that
 9. Put each skill in `skills/<skill>/SKILL.md` with `license: MIT` in its front matter.
 10. Add the package to the `[monorepo.packages]` table in `cog.toml`, with the `include` globs of the other entries.
 11. For each skill, write `evals/<name>/<skill>/cases.yaml` and `rubric.yaml` by [these rules](#write-a-skills-evals-cases).
-12. Run `bash tools/regenerate.sh`, then the checks above, and commit the builds with the source.
-13. After the merge, a maintainer pushes the seed tag `<name>--v<version>` at the merge commit.
+12. Run `bash tools/regenerate.sh`, then the checks above, and commit the source without the builds.
+13. After the merge, the release run stops, because the package has no seed tag. A maintainer pushes the seed tag `<name>--v<version>` at the merge commit and runs that run again. It writes the package's builds and releases the package one patch above the seed.
 
 A renamed package needs a seed tag too, carrying the version the package held
 under its old name. The maintainer pushes it on the last commit before the
