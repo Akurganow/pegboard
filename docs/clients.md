@@ -192,7 +192,7 @@ The reasons built on these facts are in [About this repository's design](design.
 
 - Codex adds this marketplace and every package on Ubuntu, macOS and Windows.
 - `codex debug prompt-input` lists each skill as `- <plugin>:<skill>: `.
-  The Codex that `integration.yml` pins follows it with the description, because that version lists descriptions by default.
+  The Codex that `.github/clients.json` pins follows it with the description, because that version lists descriptions by default.
 - CI runs the installed hook commands outside Codex, so it shows what they print and not that Codex delivers it.
 
 ## Oh-My-Pi

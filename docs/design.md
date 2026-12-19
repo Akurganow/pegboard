@@ -357,6 +357,14 @@ Hermes has no model-free command that prints a portable package's skills ([Herme
 The matrix leaves out Hermes on Windows.
 There the installer clones a branch before it checks out the pinned commit, so the install depends on that branch at run time ([Hermes](clients.md#hermes)).
 Every client installs on the hosted runners with no account signed in ([How each client loads a package](clients.md)).
+`.github/clients.json` pins each client: an npm version for Claude Code, Codex and Oh-My-Pi, and a release tag with its commit for Hermes.
+Renovate updates the pins through `customManagers` in `renovate.json`, and for Hermes it takes only tags of the form `vX.Y.Z`, because upstream also tags daily builds.
+The Hermes installer clones the pinned tag at depth one and skips the setup wizard, Playwright and the Computer Use driver.
+Each job caches a client's program files under a key of the runner's system and architecture, the client and its pin, and for Hermes also its home directory, because its venv holds absolute paths.
+A cache holds no marketplace, no installed package and no config that a plugin command writes, so every assertion runs on a client state made in the job.
+On a cache hit the Hermes installer does not run, because over an existing checkout it resets to upstream `main` and ignores the pinned commit.
+Its own path and config stages then write the launchers and the files of its home.
+GitHub scopes a cache saved by a pull request run to that pull request, so every push to `main` runs the workflow and refreshes the caches that pull requests read.
 For `prose-discipline`, the Claude Code and Codex cells also run the installed hook commands, `sh -c` on every runner and `cmd /C` for Codex's `commandWindows` on Windows.
 They compare what the commands print with the short form in `src/`.
 That proves the commands print the text, not that a client delivers it.
