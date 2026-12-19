@@ -3,6 +3,16 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.7 - 2026-12-19
+#### Build
+- write the builds from the sources at 986747c (83c88bc)
+#### Bug Fixes
+- (**distilled-research**) keep a large set of supplied sources a survey (7fa14ff)
+- (**distilled-research**) let the claim count pick the triangulate mode (7aad5ab)
+
+- - -
+
+
 ## distilled-research--v0.3.6 - 2026-12-19
 #### Build
 - write the builds from the sources at 314a901 (5da11da)
