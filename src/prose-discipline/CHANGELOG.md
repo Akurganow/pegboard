@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## prose-discipline--v2.3.7 - 2026-12-19
+#### Build
+- write the builds from the sources at 314a901 (5da11da)
+
+- - -
+
+
 ## prose-discipline--v2.3.6 - 2026-12-18
 #### Bug Fixes
 - ship the bundle manifests without web addresses (ebe00e4)

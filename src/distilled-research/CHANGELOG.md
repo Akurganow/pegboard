@@ -3,6 +3,13 @@ All notable changes to this project will be documented in this file. See [conven
 
 - - -
 
+## distilled-research--v0.3.6 - 2026-12-19
+#### Build
+- write the builds from the sources at 314a901 (5da11da)
+
+- - -
+
+
 ## distilled-research--v0.3.5 - 2026-12-18
 #### Bug Fixes
 - (**distilled-research**) ask for the go-ahead when the request names helpers (04c43b7)

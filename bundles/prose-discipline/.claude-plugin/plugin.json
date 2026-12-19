@@ -1,7 +1,7 @@
 {
   "name": "prose-discipline",
   "displayName": "Prose Discipline",
-  "version": "2.3.6",
+  "version": "2.3.7",
   "description": "An engineering prose standard for agent-written text: short active sentences, plain words, comments that explain why, and labeled review comments.",
   "author": {
     "name": "Alexander Kurganov",
