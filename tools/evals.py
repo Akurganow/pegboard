@@ -68,7 +68,8 @@ NOT_APPLICABLE_ALWAYS_ON = ("trigger_hit", "compliance")
 # The repeats of one release move together on the scored metrics, so their
 # spread understates the change between releases. A scored metric regresses
 # when its change over the sessions of all repeats, with a 95% interval
-# clustered by prompt, lies wholly below zero and is at least MIN_DROP.
+# clustered by prompt, lies wholly below zero and is at least MIN_DROP at the
+# two decimals the summary shows.
 # trigger_hit and false_fire keep the range rule in `regressed`.
 SCORED_METRICS = ("compliance", "improvement")
 MIN_DROP = 0.05
@@ -1480,11 +1481,13 @@ def _selftest_core() -> None:
     assert compare(runs(hit), runs(miss, 2))["regressed"] == {}
 
     # A score compares the sessions of all repeats, clustered by prompt.
-    def scored(per_prompt, without=0.5):
+    def scored(per_prompt, without=0.5, unfired=None):
         return [{"cases_sha256": "a", "rubric_sha256": "r", "sessions": [
             s for case, values in per_prompt.items() for s in (
                 _session(case, "positive", "with", True, {"q": values[repeat]}),
-                _session(case, "positive", "without", False, {"q": without}))]} for repeat in range(REPEATS)]
+                _session(case, "positive", "without", False, {"q": without}),
+                *([_session(case, "positive", "with", False, {"q": unfired})] if unfired is not None else []))]}
+            for repeat in range(REPEATS)]
 
     base = {f"p{i}": [0.6 + 0.01 * i, 0.603 + 0.01 * i, 0.606 + 0.01 * i] for i in range(6)}
     lower = {case: [v - 0.10 for v in values] for case, values in base.items()}
@@ -1494,6 +1497,17 @@ def _selftest_core() -> None:
     # Every repeat falls below every old one, but on one prompt only.
     one = dict(base, p0=[v - 0.30 for v in base["p0"]])
     assert compare(scored(base), scored(one))["regressed"] == {}
+    # Shifts that differ between prompts are noise between prompts, not a drop.
+    mixed = {case: [v + shift for v in values]
+             for (case, values), shift in zip(base.items(), (-0.40, -0.20, 0.0, 0.0, 0.05, 0.05))}
+    assert compare(scored(base), scored(mixed))["regressed"] == {}
+    # A prompt keeps its level across releases, so prompts far apart do not hide a uniform drop.
+    wide = {f"p{i}": [0.2 + 0.14 * i + 0.003 * r for r in range(REPEATS)] for i in range(6)}
+    narrower = {case: [v - 0.10 for v in values] for case, values in wide.items()}
+    assert "compliance" in compare(scored(wide), scored(narrower))["regressed"]
+    # Better answers without the package lower improvement, and compliance reads only fired sessions.
+    assert set(compare(scored(base), scored(base, without=0.8))["regressed"]) == {"improvement"}
+    assert "compliance" not in compare(scored(base), scored(base, unfired=0.0))["regressed"]
     found = compare(scored(base), scored(lower))["regressed"]["compliance"]
     assert round(found["change"], 2) == -0.10 and found["interval"][1] < 0, found
 
