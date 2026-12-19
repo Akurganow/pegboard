@@ -59,7 +59,9 @@ The reasons built on these facts are in [About this repository's design](design.
   A relative `source` must start with `./`.
 - An entry accepts `description`, `category` and `homepage`.
   When an entry and `plugin.json` both set `version`, `plugin.json` wins, and `claude plugin validate` warns if they differ.
-- The Fields table of the manifest reference lists `name`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`, and no `category`.
+- The Fields table of the manifest reference lists `name`, `displayName`, `version`, `description`, `author`, `homepage`, `repository`, `license` and `keywords`, and no `category`.
+  Only `name` is required.
+  The publishing page says to set `displayName` "for the label users see", and to set `description`, `author`, `homepage` and `repository`.
 - With `--strict`, a manifest that carries `category` fails with `Field 'category' belongs in the marketplace entry (marketplace.json), not plugin.json`.
   A catalogue entry that carries Codex's `policy` or `interface` warns as an unknown field.
 - A top-level `renames` map in the catalogue maps a former plugin name to its current name, or to `null` for a removed plugin.
@@ -420,10 +422,14 @@ Kiro is closed source, and CI installs nothing into Kiro, so these facts rest on
   Its list of files is not known to be complete.
 - A web address does not stop a plugin that has no live version.
   Once the plugin is live, the finding "Text changed in a plugin with commands" refuses an update that changes its text while a file holds a code block or a web address.
-  A manifest's link field counts, such as `homepage`, and so does an address in the license file.
+  The finding names files and no field.
+  It named `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json` while each held `homepage`, `repository` and an address in `author`, and it named a license file that holds an address.
   The finding refuses an update when the only files it names are `.claude-plugin/plugin.json` and `.cursor-plugin/plugin.json`.
   The finding's list of files includes files the update did not change.
 - `claude plugin validate --profile directory` does not report that finding.
+- The finding "A name or listing text that can't be accepted automatically" refused a version of a live plugin whose `author` in `.claude-plugin/plugin.json` had lost the `url` that the live version holds.
+  Its text asks for a new version "in which name, displayName, and author in .claude-plugin/plugin.json are what the live version has", and for `displayName` set to the name on the listing when they already match.
+- The directory's documentation describes neither of the two findings.
 - A plugin's page in the directory shows a Source link to the repository.
 - For a README with no line that installs the plugin, the same command prints advice: "This README has no line that installs" the plugin "from a marketplace. Add the install line".
   The advice is no finding, and the command exits 0.
