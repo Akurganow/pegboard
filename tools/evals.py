@@ -32,6 +32,7 @@ import contextlib
 import hashlib
 import http.client
 import json
+import math
 import os
 import re
 import statistics
@@ -64,6 +65,19 @@ METRICS = ("trigger_hit", "false_fire", "compliance", "improvement")
 # session without loading the skill. Its load then says nothing about the package,
 # and compliance would grade only the few answers that loaded it anyway.
 NOT_APPLICABLE_ALWAYS_ON = ("trigger_hit", "compliance")
+# The repeats of one release move together on the scored metrics, so their
+# spread understates the change between releases. A scored metric regresses
+# when its change over the sessions of all repeats, with a 95% interval
+# clustered by prompt, lies wholly below zero and is at least MIN_DROP.
+# trigger_hit and false_fire keep the range rule in `regressed`.
+SCORED_METRICS = ("compliance", "improvement")
+MIN_DROP = 0.05
+# The 0.975 quantile of Student's t for 1 to 30 degrees of freedom, which makes
+# the interval two-sided 95%. Above 30 the normal quantile stands in.
+T_975 = (12.706, 4.303, 3.182, 2.776, 2.571, 2.447, 2.365, 2.306, 2.262, 2.228,
+         2.201, 2.179, 2.160, 2.145, 2.131, 2.120, 2.110, 2.101, 2.093, 2.086,
+         2.080, 2.074, 2.069, 2.064, 2.060, 2.056, 2.052, 2.048, 2.045, 2.042)
+Z_975 = 1.960
 
 JEV_URL = "https://api.typesafe.ai/v1/systemone"
 # Pinned because the `jev-latest` alias moves with each Jev release.
@@ -654,6 +668,35 @@ def regressed(metric: str, old: list[float], new: list[float]) -> bool:
     return max(new) < min(old)
 
 
+def pooled_change(metric: str, old_runs: list[dict], new_runs: list[dict]) -> dict | None:
+    """A scored metric's change, new minus old, over the sessions of all repeats,
+    with its 95% interval. The standard error is cluster-robust (CR1) with the
+    prompt as the cluster, and both releases' sessions of a prompt share one
+    cluster. None when a side has no graded answer or fewer than two prompts
+    give a figure."""
+    by_case: dict[str, float] = {}
+    change = 0.0
+    for runs, sign in ((new_runs, 1), (old_runs, -1)):
+        done = [s for r in runs for s in r["sessions"] if s["kind"] == "positive" and not s["error"] and s["nouls"]]
+        groups = [([s for s in done if s["arm"] == "with" and (s["fired"] or metric == "improvement")], sign)]
+        if metric == "improvement":
+            groups.append(([s for s in done if s["arm"] == "without"], -sign))
+        for group, weight in groups:
+            if not group:
+                return None
+            scores = [statistics.fmean(s["nouls"].values()) for s in group]
+            mean = statistics.fmean(scores)
+            change += weight * mean
+            for s, score in zip(group, scores):
+                by_case[s["case"]] = by_case.get(s["case"], 0.0) + weight * (score - mean) / len(group)
+    prompts = len(by_case)
+    if prompts < 2:
+        return None
+    error = math.sqrt(prompts / (prompts - 1) * sum(u * u for u in by_case.values()))
+    half = error * (T_975[prompts - 2] if prompts - 1 <= len(T_975) else Z_975)
+    return {"change": change, "interval": (change - half, change + half)}
+
+
 def compare(old_runs: list[dict], new_runs: list[dict]) -> dict:
     for field, label in (("cases_sha256", "cases"), ("rubric_sha256", "rubric")):
         if {r[field] for r in old_runs} != {r[field] for r in new_runs}:
@@ -665,9 +708,15 @@ def compare(old_runs: list[dict], new_runs: list[dict]) -> dict:
     for metric in METRICS:
         old = [v for r in old_runs if (v := metrics(r["sessions"], r.get("always_on", False))[metric]) is not None]
         new = [v for r in new_runs if (v := metrics(r["sessions"], r.get("always_on", False))[metric]) is not None]
-        # A range needs every repeat on both sides.
-        if len(old) == REPEATS and len(new) == REPEATS and regressed(metric, old, new):
-            found[metric] = (old, new)
+        # A comparison needs every repeat on both sides.
+        if len(old) != REPEATS or len(new) != REPEATS:
+            continue
+        if metric in SCORED_METRICS:
+            change = pooled_change(metric, old_runs, new_runs)
+            if change and change["interval"][1] < 0 and round(-change["change"], 2) >= MIN_DROP:
+                found[metric] = {"old": old, "new": new, **change}
+        elif regressed(metric, old, new):
+            found[metric] = {"old": old, "new": new}
     return {"comparable": True, "regressed": found}
 
 
@@ -1063,15 +1112,21 @@ def versions(runs: list[dict]) -> str:
 
 
 def issue_body(package, skill, client, old_tag, new_tag, found, old_runs, new_runs, run_url, repo) -> str:
-    rows = "\n".join(f"| `{m}` | {span(old)} ({covers(old)}) | {span(new)} ({covers(new)}) |"
-                     for m, (old, new) in found.items())
+    def shift(f):
+        return (f"{f['change']:+.2f} ({f['interval'][0]:+.2f} to {f['interval'][1]:+.2f})"
+                if "change" in f else "–")
+
+    rows = "\n".join(f"| `{m}` | {span(f['old'])} ({covers(f['old'])}) | {span(f['new'])} ({covers(f['new'])}) "
+                     f"| {shift(f)} |" for m, f in found.items())
     old_head = f"`{old_tag}` (`{old_runs[0].get('run', 'old')}`)" if old_tag == new_tag else f"`{old_tag}`"
     new_head = f"`{new_tag}` (`{new_runs[0].get('run', 'new')}`)" if old_tag == new_tag else f"`{new_tag}`"
     return (
         f"{fingerprint(package, skill, client)}\n\n"
         f"`{package}/{skill}` on {client} regressed between {old_head} and {new_head}. "
-        "Each range spans the repeats of one release, and the two ranges do not overlap.\n\n"
-        f"| Metric | {old_head} | {new_head} |\n| :-- | :-- | :-- |\n{rows}\n\n"
+        "Each range spans the repeats of one release. A rate regresses when the two ranges do not overlap. "
+        "A score regresses when its change over the sessions of all repeats, with a 95% interval clustered by "
+        f"prompt, lies wholly below zero and is at least {MIN_DROP:.2f}.\n\n"
+        f"| Metric | {old_head} | {new_head} | Change (95% interval) |\n| :-- | :-- | :-- | :-- |\n{rows}\n\n"
         f"Client version: {versions(old_runs)} → {versions(new_runs)}. "
         f"Model: {old_runs[0]['model']} → {new_runs[0]['model']}.\n\n"
         f"Run: {run_url}. Results: https://github.com/{repo}/pkgs/container/{GHCR_PACKAGE}.\n"
@@ -1423,6 +1478,24 @@ def _selftest_core() -> None:
     hit, miss = [_session("p", "positive", "with", True)], [_session("p", "positive", "with", False)]
     assert list(compare(runs(hit), runs(miss))["regressed"]) == ["trigger_hit"]
     assert compare(runs(hit), runs(miss, 2))["regressed"] == {}
+
+    # A score compares the sessions of all repeats, clustered by prompt.
+    def scored(per_prompt, without=0.5):
+        return [{"cases_sha256": "a", "rubric_sha256": "r", "sessions": [
+            s for case, values in per_prompt.items() for s in (
+                _session(case, "positive", "with", True, {"q": values[repeat]}),
+                _session(case, "positive", "without", False, {"q": without}))]} for repeat in range(REPEATS)]
+
+    base = {f"p{i}": [0.6 + 0.01 * i, 0.603 + 0.01 * i, 0.606 + 0.01 * i] for i in range(6)}
+    lower = {case: [v - 0.10 for v in values] for case, values in base.items()}
+    assert set(compare(scored(base), scored(lower))["regressed"]) == {"compliance", "improvement"}
+    slight = {case: [v - 0.03 for v in values] for case, values in base.items()}
+    assert compare(scored(base), scored(slight))["regressed"] == {}
+    # Every repeat falls below every old one, but on one prompt only.
+    one = dict(base, p0=[v - 0.30 for v in base["p0"]])
+    assert compare(scored(base), scored(one))["regressed"] == {}
+    found = compare(scored(base), scored(lower))["regressed"]["compliance"]
+    assert round(found["change"], 2) == -0.10 and found["interval"][1] < 0, found
 
     os.environ.update({"TYPESAFE_API_KEY": "selftest-secret-value", "ANTHROPIC_API_KEY": "a-key",
                        "OPENROUTER_API_KEY": "o-key"})
@@ -1910,10 +1983,14 @@ def _selftest_registry() -> None:
     old_runs = [make_run("alpha--v0.2.10", r, "20261010T000000Za1", "1.0", True) for r in (1, 2, 3)]
     new_runs = [make_run("alpha--v0.2.10", r, "20261020T000000Za1", "1.1", False) for r in (1, 2, 3)]
     same_tag_body = issue_body("alpha", "s", "claude", "alpha--v0.2.10", "alpha--v0.2.10",
-                               {"trigger_hit": ([1.0] * 3, [0.0] * 3)}, old_runs, new_runs, "RUN_URL", "o/r")
+                               {"trigger_hit": {"old": [1.0] * 3, "new": [0.0] * 3},
+                                "compliance": {"old": [0.8] * 3, "new": [0.7] * 3, "change": -0.1,
+                                               "interval": (-0.15, -0.05)}},
+                               old_runs, new_runs, "RUN_URL", "o/r")
     assert "`alpha--v0.2.10` (`20261010T000000Za1`)" in same_tag_body, same_tag_body
     assert "`alpha--v0.2.10` (`20261020T000000Za1`)" in same_tag_body, same_tag_body
     assert "| Metric | `alpha--v0.2.10` (`20261010T000000Za1`) | `alpha--v0.2.10` (`20261020T000000Za1`) |" in same_tag_body
+    assert "| -0.10 (-0.15 to -0.05) |" in same_tag_body and "| `trigger_hit` |" in same_tag_body, same_tag_body
     assert "https://github.com/o/r/pkgs/container/pegboard-evals" in same_tag_body, same_tag_body
 
 
