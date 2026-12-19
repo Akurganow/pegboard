@@ -126,8 +126,8 @@ jobs:
       # --prefix for Claude Code and Codex, bun's global and bin directories for
       # Oh-My-Pi, and for Hermes the Python that uv installs for its venv. Hermes
       # keeps its code, venv and node_modules in $HERMES_HOME/hermes-agent and
-      # its uv in $HERMES_HOME/bin. Its venv and launchers hold absolute paths,
-      # so its key carries HERMES_HOME. jq -e fails the step on a missing field.
+      # its uv in $HERMES_HOME/bin. Its venv holds absolute paths, so its key
+      # carries HERMES_HOME. jq -e fails the step on a missing field.
       - &pin
         id: pin
         name: Read the client's pin
