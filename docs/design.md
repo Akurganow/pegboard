@@ -430,10 +430,10 @@ A question that lists `cases` is asked only of the answers to those positive pro
 
 Four of the rubric rules in [CONTRIBUTING.md](../CONTRIBUTING.md#write-a-skills-evals-cases) have these reasons.
 A prompt asks for its result in the reply, because a client asked for a file writes the file and replies with a summary of it, or is refused the write.
-A question every answer passes is dropped, because it measures nothing.
+A question every labelled answer passes is tried on a constructed failure, because a question that cannot fail measures nothing.
 No question asks about sentence structure, because Jev's scores there do not separate the answers labelled yes from those labelled no.
 Criteria stay only where they lower Jev's error on both halves of a labelled sample.
-`evals/<package>/<skill>/calibration.json` holds each labelled answer with its evidence, its half of the split, and Jev's score with and without the criteria.
+`evals/<package>/<skill>/calibration.json` holds each labelled answer with its evidence, its half of the split where criteria were compared, any constructed failure, and Jev's scores.
 
 The without arm removes a different set in each client.
 Claude Code disables this package alone, with `claude plugin disable` and the package name.
