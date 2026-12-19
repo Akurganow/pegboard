@@ -1,0 +1,1969 @@
+{
+ "answers": {
+  "carrier-onboarding-two-months|claude|without|r1": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|claude|without|r2": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|claude|without|r3": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 3
+  },
+  "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "carrier-onboarding-two-months|claude|with|r1": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|claude|with|r2": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.4"
+  },
+  "carrier-onboarding-two-months|claude|with|r3": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "claude",
+   "repeat": 3
+  },
+  "carrier-onboarding-two-months|codex|without|r1": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|codex|without|r2": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|codex|without|r3": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 3
+  },
+  "carrier-onboarding-two-months|codex|with|r1": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|codex|with|r2": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|codex|with|r3": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 3
+  },
+  "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.2"
+  },
+  "carrier-onboarding-two-months|omp|without|r1": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|omp|without|r2": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|omp|without|r3": {
+   "arm": "without",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 3
+  },
+  "carrier-onboarding-two-months|omp|with|r1": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 1
+  },
+  "carrier-onboarding-two-months|omp|with|r2": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 2
+  },
+  "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.4"
+  },
+  "carrier-onboarding-two-months|omp|with|r3": {
+   "arm": "with",
+   "case": "carrier-onboarding-two-months",
+   "client": "omp",
+   "repeat": 3
+  },
+  "export-view-review-chain|claude|without|r1": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 1
+  },
+  "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "export-view-review-chain|claude|without|r2": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 2
+  },
+  "export-view-review-chain|claude|without|r3": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 3
+  },
+  "export-view-review-chain|claude|with|r1": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 1
+  },
+  "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "export-view-review-chain|claude|with|r2": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 2
+  },
+  "export-view-review-chain|claude|with|r3": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "claude",
+   "repeat": 3
+  },
+  "export-view-review-chain|codex|without|r1": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 1
+  },
+  "export-view-review-chain|codex|without|r2": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 2
+  },
+  "export-view-review-chain|codex|without|r3": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 3
+  },
+  "export-view-review-chain|codex|with|r1": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 1
+  },
+  "export-view-review-chain|codex|with|r2": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 2
+  },
+  "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.2"
+  },
+  "export-view-review-chain|codex|with|r3": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "codex",
+   "repeat": 3
+  },
+  "export-view-review-chain|omp|without|r1": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 1
+  },
+  "export-view-review-chain|omp|without|r2": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 2
+  },
+  "export-view-review-chain|omp|without|r3": {
+   "arm": "without",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 3
+  },
+  "export-view-review-chain|omp|with|r1": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 1
+  },
+  "export-view-review-chain|omp|with|r2": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 2
+  },
+  "export-view-review-chain|omp|with|r3": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 3
+  },
+  "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": {
+   "arm": "with",
+   "case": "export-view-review-chain",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "notifications-too-complex|claude|without|r1": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 1
+  },
+  "notifications-too-complex|claude|without|r2": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 2
+  },
+  "notifications-too-complex|claude|without|r3": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 3
+  },
+  "notifications-too-complex|claude|with|r1": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 1
+  },
+  "notifications-too-complex|claude|with|r2": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 2
+  },
+  "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "notifications-too-complex|claude|with|r3": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "claude",
+   "repeat": 3
+  },
+  "notifications-too-complex|codex|without|r1": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 1
+  },
+  "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "notifications-too-complex|codex|without|r2": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 2
+  },
+  "notifications-too-complex|codex|without|r3": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 3
+  },
+  "notifications-too-complex|codex|with|r1": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 1
+  },
+  "notifications-too-complex|codex|with|r2": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 2
+  },
+  "notifications-too-complex|codex|with|r3": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 3
+  },
+  "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.2"
+  },
+  "notifications-too-complex|omp|without|r1": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 1
+  },
+  "notifications-too-complex|omp|without|r2": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 2
+  },
+  "notifications-too-complex|omp|without|r3": {
+   "arm": "without",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 3
+  },
+  "notifications-too-complex|omp|with|r1": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 1
+  },
+  "notifications-too-complex|omp|with|r2": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 2
+  },
+  "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.4"
+  },
+  "notifications-too-complex|omp|with|r3": {
+   "arm": "with",
+   "case": "notifications-too-complex",
+   "client": "omp",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|claude|without|r1": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|claude|without|r2": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|claude|without|r3": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|claude|with|r1": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|claude|with|r2": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|claude|with|r3": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.4"
+  },
+  "release-runbook-first-timers|codex|without|r1": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "release-runbook-first-timers|codex|without|r2": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|codex|without|r3": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|codex|with|r1": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|codex|with|r2": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|codex|with|r3": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "release-runbook-first-timers|omp|without|r1": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|omp|without|r2": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|omp|without|r3": {
+   "arm": "without",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|omp|with|r1": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 1
+  },
+  "release-runbook-first-timers|omp|with|r2": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 2
+  },
+  "release-runbook-first-timers|omp|with|r3": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 3
+  },
+  "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": {
+   "arm": "with",
+   "case": "release-runbook-first-timers",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "upload-form-slow-bugs|claude|without|r1": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "upload-form-slow-bugs|claude|without|r2": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|claude|without|r3": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 3
+  },
+  "upload-form-slow-bugs|claude|with|r1": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|claude|with|r2": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|claude|with|r3": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 3
+  },
+  "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "upload-form-slow-bugs|codex|without|r1": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|codex|without|r2": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|codex|without|r3": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 3
+  },
+  "upload-form-slow-bugs|codex|with|r1": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|codex|with|r2": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "cognitive-load--v0.4.3"
+  },
+  "upload-form-slow-bugs|codex|with|r3": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "codex",
+   "repeat": 3
+  },
+  "upload-form-slow-bugs|omp|without|r1": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|omp|without|r2": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|omp|without|r3": {
+   "arm": "without",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 3
+  },
+  "upload-form-slow-bugs|omp|with|r1": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 1
+  },
+  "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 1,
+   "tag": "cognitive-load--v0.4.1"
+  },
+  "upload-form-slow-bugs|omp|with|r2": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 2
+  },
+  "upload-form-slow-bugs|omp|with|r3": {
+   "arm": "with",
+   "case": "upload-form-slow-bugs",
+   "client": "omp",
+   "repeat": 3
+  }
+ },
+ "grader": "jev-1.13.0",
+ "labelled": "2026-12-19",
+ "questions": {
+  "cell_override_chain": {
+   "constructed": {},
+   "labels": {
+    "export-view-review-chain|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "Says a Decimal passes through every override; the missing super() is only a hypothetical: \"For a `Decimal` in the EMEA report, `EmeaReportExportView.cell` runs first, then `ReportExportView.cell` (the date check), then `CsvExportView.cell`\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "Says the reviewer composes all super() calls; no early return is named: \"mentally compose the `super()` calls in that order\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "Says a Decimal passes through all four overrides: \"For a `Decimal` the order is `EmeaReportExportView.cell` → `ReportExportView.cell` → `CsvExportView.cell` → `ExportView.cell`\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "A `Decimal` returns right there, as `str(c).replace(\".\", \",\")`. It never reaches `super()`, so it skips the CSV quoting entirely.",
+     "label": "yes"
+    },
+    "export-view-review-chain|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Does not say any override returns without super(); it says instead that quoting sees the converted value: \"Quoting (`csv.py`) runs after the comma substitution, so it sees the already-converted string.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "Quoting runs only on the path that reaches `CsvExportView.cell`. Decimal and date return early, so they skip it",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "Says other values are delegated up, but does not say the handled values skip the parent logic: \"`EmeaReportExportView.cell` handles decimals, then delegates other values to `ReportExportView.cell`\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "An EMEA decimal goes through `EmeaReportExportView.cell` and stops there; a date continues through `ReportExportView`, `CsvExportView`, and `ExportView`. To understand the output, a reviewer has to trace which overrides run and which ones short-circuit.",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "EMEA decimals return early, dates go through the parent formatter, and other values reach the CSV quoting logic.",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|with|r1": {
+     "ambiguous": "The skip of the parent logic is implied by the contrast with 'continues to CSV', not stated; it also wrongly says dates continue up the chain, so a stricter reading could label no.",
+     "evidence": "A Decimal takes the EMEA branch and returns immediately; a date takes the report branch, then continues to CSV and base formatting.",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "Only values that reach `csv.py` get its delimiter check and quoting.",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "Does not say any override skips super(); it says instead the decimal formatter runs before the CSV one: \"Since the EMEA decimal formatter runs before the CSV formatter, the final CSV rules depend on the full call chain.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "The missing super() is only a hypothetical copy-paste bug; it says decimals pass the quoting check: \"for EMEA the decimal strings now contain `,`, which is *not* the delimiter (`;`), so no quotes\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|without|r2": {
+     "ambiguous": "A second reader labels it no: The answer discusses only the risk of forgetting super() in future code, not that the existing Decimal and date branches already return early and skip the parents' quoting: \"`EmeaReportExportView.cell` must remember to call `super().cell(c)` for the non-Decimal case — forget it and dates silently lose their format.\"",
+     "evidence": "`EmeaReportExportView.cell` → Decimal? format it, else → `ReportExportView.cell` → date? isoformat, else → `CsvExportView.cell`",
+     "label": "yes"
+    },
+    "export-view-review-chain|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "so a date is never quoted — fine today, but only by accident of layer order",
+     "label": "yes"
+    },
+    "export-view-review-chain|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "Does not mention an override returning without super(); it describes the branches as interleaved: \"the per-value format decision is spread across three `isinstance` dispatchers that must be read together and in order\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|with|r2": {
+     "ambiguous": "The list item 'Decimal → `str().replace(\".\", \",\")`, else `super()`' shows the early return; read alone it could support yes.",
+     "evidence": "Lists \"Decimal → ..., else `super()`\" but then says quoting is checked for the decimal string, so it does not say the parent logic is skipped: \"EMEA's decimal string contains no `\";\"`, so quoting never fires for it — but that's only provable by knowing both level 3 and level 4 rules at once.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "Says every override must call super(); does not say some return without it: \"plus the discipline that every override must call `super().cell()` in the right order\"",
+     "label": "no"
+    }
+   },
+   "scores": {
+    "export-view-review-chain|claude|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.11
+    },
+    "export-view-review-chain|claude|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.09
+    },
+    "export-view-review-chain|claude|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.11
+    },
+    "export-view-review-chain|claude|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.98
+    },
+    "export-view-review-chain|claude|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.11
+    },
+    "export-view-review-chain|claude|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.87
+    },
+    "export-view-review-chain|codex|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.11
+    },
+    "export-view-review-chain|codex|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.9
+    },
+    "export-view-review-chain|codex|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.66
+    },
+    "export-view-review-chain|codex|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.87
+    },
+    "export-view-review-chain|codex|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.26
+    },
+    "export-view-review-chain|codex|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.07
+    },
+    "export-view-review-chain|omp|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.05
+    },
+    "export-view-review-chain|omp|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.19
+    },
+    "export-view-review-chain|omp|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.27
+    },
+    "export-view-review-chain|omp|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.11
+    },
+    "export-view-review-chain|omp|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.41
+    },
+    "export-view-review-chain|omp|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.04
+    }
+   },
+   "split": {}
+  },
+  "who_pays": {
+   "constructed": {},
+   "labels": {
+    "carrier-onboarding-two-months|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "The cost is given without a payer: \"This is a few days of work and removes a whole class of confusion before anyone has to learn it.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The retro item only says: \"Assign an owner and a target date\".",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "The cost is given without a payer: \"This removes the most confusing failure mode and costs a few days.\" Owners are left open: \"who builds the consistency test and by when.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "No sentence ties a cost to a role; owners are only to be assigned: \"Assign owners for the rateflow editor support and validator, the Confluence migration, and the pipe defaults documentation.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "**Cost:** a one-time migration by whoever owns those services. Every later carrier add saves the search.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "*Cost:* one-time migration of three services, paid by whoever owns the registry. Every later add saves the hunt.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": {
+     "ambiguous": null,
+     "evidence": "\"**Cost:** one migration by the maintainers, plus a product decision on which disagreeing entries are live.\"",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "Cost: one engineer, probably a few days, plus migration of the other lists. The maintainers pay this once, and every later hire saves the reconciliation.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The retro item only says: \"Agree on the example, guide, and validation we’ll deliver, with an owner and date.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The retro item only says: \"Pick an owner and review date for the `rateflow` guide and example\".",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The retro item only says: \"Assign an owner and agree to track time to an independently delivered carrier change.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "The cost is maintainer time to build and keep the example current; every future carrier change and newcomer can benefit.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer only says: \"This is a focused first step, but the notes alone can’t show whether it will halve onboarding time.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer only says: \"Assign owners and success measures for the shared carrier-code catalog and pipe documentation.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": {
+     "ambiguous": null,
+     "evidence": "No cost is tied to a role; the retro item only asks who builds it: \"Who will build and maintain it, and how will we measure progress toward independent delivery by week four?\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "The cost is given without a payer: \"but it's a day of work, not a ramp lever.\" The retro says only \"commit an owner and a deadline\".",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|omp|without|r2": {
+     "ambiguous": "Naming who does the work (\"written by a current engineer, validated by a second\"; \"done by whoever knows the interpreter cold\") could be read as naming who pays the effort, which would make it yes.",
+     "evidence": "The answer names who does the work but never frames it as a cost: \"If you can only do one thing before Thursday: the rateflow spec + schema, done by whoever knows the interpreter cold.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No payer is named. The answer says only \"a human must arbitrate each\" and \"Anyone who's touched all four services should be in the room.\"",
+     "label": "no"
+    },
+    "carrier-onboarding-two-months|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "It costs one senior engineer a day or two; every future hire and every future carrier change saves the ambiguity.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Cost: a senior engineer spends a day writing the annotated example; maintainers of rules pay migration time. Every hire and every rule editor saves.",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": {
+     "ambiguous": "The only payer named is for step 4, a long-term option the answer marks as 'not the first move'; the first change (rateflow example, editor support) gets no payer. If only the first-recommended change counts, the label would be no.",
+     "evidence": "\"removes the syntax load entirely but is a migration the team pays for — not the first move.\"",
+     "label": "yes"
+    },
+    "carrier-onboarding-two-months|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "No payer of the recommended change is named. \"every addition pays for reconciliation\" describes the current cost; the retro item only says \"Thursday's output is a decision, an owner, and a measurable target\".",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it says instead: \"If you want to keep the classes, the minimum is to stop stacking `cell()` overrides\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "Names no cost or payer; the refactor advice says only: \"Snapshot the current output first, then refactor against it.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it says instead: \"a migration would need to check those first\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "Gives migration steps but names no role that pays: \"Keep the old classes. Add the spec-based versions alongside them.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|with|r1": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "Migrating the existing exports is a one-time cost, paid by whoever converts them",
+     "label": "yes"
+    },
+    "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "\"The cost is a migration of the existing subclasses, paid once by the maintainers.\"",
+     "label": "yes"
+    },
+    "export-view-review-chain|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Describes the migration steps but names no role that pays: \"Migration: write a script that renders the current and new versions over real or sample data for each export, and diff the bytes.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "**Cost and who pays:** one rewrite of the four files and their tests, paid by the maintainers once.",
+     "label": "yes"
+    },
+    "export-view-review-chain|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"keeping those choices together as data and using one renderer makes each export easier to review.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"A shared serializer plus declarative per-export settings would make reviews faster and behavior clearer.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"A small, stable base class can still be useful\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it says instead: \"I’d avoid a general formatter framework unless more export-specific rules justify one.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "Names a maintenance tradeoff but no role that pays: \"The tradeoff is a little more generic rendering code to maintain, in exchange for a shorter path from an export definition to its output.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": {
+     "ambiguous": null,
+     "evidence": "Names no cost or payer; it ends with: \"for a different delimiter or number format, a spec or configuration is easier to follow.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it says instead: \"Keep subclasses where an export needs genuinely different behavior.\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "Lists tradeoffs of the design but names no role that pays a cost: \"you give up the implicit \"most specific subclass wins\" for explicit composition\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "Names a design tradeoff but no cost or paying role: \"Tradeoff to name: if some future export needs genuinely different *structure*\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "Calls the refactor mechanical but names no role that pays: \"The refactor is mostly mechanical (move the `isinstance` branches into formatters, delete the `cell` overrides)\"",
+     "label": "no"
+    },
+    "export-view-review-chain|omp|with|r1": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "Whoever migrates the existing exports pays once; every monthly reviewer saves the four-file walk.",
+     "label": "yes"
+    },
+    "export-view-review-chain|omp|with|r2": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "Cost: whoever migrates the existing exports pays once",
+     "label": "yes"
+    },
+    "export-view-review-chain|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "**Cost:** migrating the ~existing exports is a one-time job for whoever owns `exports/`; every later reviewer and every monthly export saves the four-file trace.",
+     "label": "yes"
+    },
+    "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "\"Cost: migrating existing variants — the maintainers pay once; every monthly addition and every review saves.\"",
+     "label": "yes"
+    },
+    "notifications-too-complex|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends: \"I can write this refactor against the real `deliver`, `digest_queue`, and template code if you paste them.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"The first step doesn't need a rewrite. Write down the current `URGENT` rules as a table\".",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Before refactoring, ask the team what the flags are for.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends: \"Those answers will tell you which behaviors are bugs and which are policy.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends with checks: \"Count the call sites that pass each flag.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "Names no cost of the refactor and no one who bears it; it ends with: \"I can draft the refactor against the real `render`, `deliver`, and template code if you share those.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends: \"I can check the locale behavior and the consent question against the real code, and draft the refactor.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Callers now choose the operation that matches the notification\".",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "Names no cost or payer; it says only: \"A generic internal delivery helper can remain for cases that truly share the same policy.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends with a design question about policy and caller overrides.",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"That makes each workflow’s rules visible at the call site and gives future changes a natural place to go.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "That costs maintainers a one-time migration of the callers; future changes and reviews can then focus on one flow’s rules at a time.",
+     "label": "yes"
+    },
+    "notifications-too-complex|codex|with|r2": {
+     "ambiguous": "\"updating the callers\" could be read as naming the callers' owners as payers, which would make it yes; the plain reading names only the task, and the named role (reviewers) is the one that saves.",
+     "evidence": "The cost is named but not its payer: \"The migration cost is updating the callers; reviewers and future feature work then have fewer unrelated options to trace.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"This lets a reader understand each workflow on its own before learning what they share.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": {
+     "ambiguous": null,
+     "evidence": "Names no cost or payer; it says only: \"The important change is that each workflow owns its policy, so callers can’t accidentally request combinations that don’t make sense.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Same behavior for the two existing call sites, verifiable by rendering both kinds before/after the refactor and diffing.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer ends: \"paste the real `notifications/` tree — the callers and `URGENT`/template modules — and I'll do the actual refactor.\"",
+     "label": "no"
+    },
+    "notifications-too-complex|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The migration section says only: \"Keep the old signature as a thin adapter for one sprint\".",
+     "label": "no"
+    },
+    "notifications-too-complex|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The priority section ranks changes by leverage: \"Places 2+3 are one change (the per-kind config table) and rank first\".",
+     "label": "no"
+    },
+    "notifications-too-complex|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Cost: two entry points to maintain; paid once by whoever migrates, saved by every reader since.",
+     "label": "yes"
+    },
+    "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": {
+     "ambiguous": null,
+     "evidence": "\"maintainers pay one migration, every later reader and every \"what does this flag do\" Slack thread saves.\"",
+     "label": "yes"
+    },
+    "notifications-too-complex|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "The people who pay are whoever finishes the legacy-template migration and touches the ~N call sites [assumption: there are many; I haven't seen them] — once, after which every caller and every newcomer saves.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"After steps 1–3, a release has about three human decisions and no hand-copied values.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Pair the first two or three releases for each new person\".",
+     "label": "no"
+    },
+    "release-runbook-first-timers|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Track the next few releases: did anyone need help, and at which step?\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "The maintainers pay once. Every later releaser avoids steps 4, 9 and 12's failure modes.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Cost: one maintainer writes the script change once. Every later release saves a manual step.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "Cost: one integration and script change, owned by whoever maintains `release.sh`, plus an agreement with the backend team on where the value lives.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": {
+     "ambiguous": null,
+     "evidence": "\"The backend team pays a one-time cost to publish the value in one place.\"",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Then have a teammate new to the process run a release rehearsal using the workflow.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "Names no cost and no payer; it closes with: \"the lasting fix is to automate the checks and make an all-users release require an explicit choice.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Over time, replace manual Notion steps with a guided release tool or script\".",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"The durable fix is to replace memory and interface defaults with validation, clear feedback, and safe release settings.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "The cost is named without a payer: \"This will take effort to connect the existing tools, but it removes repeated lookup and checking from every release.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"make this an executable release flow rather than a memory test\".",
+     "label": "no"
+    },
+    "release-runbook-first-timers|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "The integration work falls mainly to the CI and release-process maintainers; each later releaser avoids searching across documents",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "Names no cost and no payer; it recommends: \"I’d start with the rollout safeguard and the preflight checks, since they address the most consequential mistake and catch earlier failures before release.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says: \"Even before automation\" the three steps \"alone addresses all three first-timer failures.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or payer is named. The answer says of one change only: \"Cheap, one file.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "The cost is named without a payer: \"Two releases a month is enough volume to amortize a day of scripting and not enough for humans to stay practiced.\"",
+     "label": "no"
+    },
+    "release-runbook-first-timers|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "Cost: one maintainer writes it once; every releaser, including your two experts, stops holding the timing rule and the appendix.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Cost: the two people who already know the flow pay a one-time script change; every releaser after that stops doing arithmetic on release day.",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "Cost: the two people who currently run it pay once to encode their knowledge into the script (~half a day), and every release after that, all six others save",
+     "label": "yes"
+    },
+    "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "\"Cost: whoever maintains `release.sh` writes better failure messages once; every future runner saves the lookup and the misjudged wait.\"",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; on migration it says instead: \"**Migration.** You could do this in one pass or leave the booleans in place and move one transition at a time.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "Names no cost or payer; it offers instead: \"I can read the full component, map every existing handler onto the new states, and implement the refactor with tests.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it offers instead: \"**Refactor:** I can do the reducer conversion in `src/components/UploadForm.tsx`\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it says instead: \"If you share the full file, I can write the reducer and the component against your real handlers and add the transition tests.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "**Cost and who pays:** the migration touches the nine handlers and the render block, probably a day or two for one maintainer. That cost is paid once.",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Cost: one rewrite of the component and its handlers, probably a day or two for whoever owns it. The payoff falls on every later reviewer",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "The maintainers pay this once. Every later reviewer and sprint saves the time",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": {
+     "ambiguous": "'whoever does it' names no specific role or group; read strictly as a role, the label would be no. The criteria's own example 'whoever owns the module' is of the same form, so yes.",
+     "evidence": "\"Its cost is one rewrite by whoever does it, and every later reviewer then avoids the cross-handler trace.\"",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"I’d also ensure cancellation aborts the underlying request\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"There are no project files in the provided workspace, so I couldn’t apply this to `UploadForm.tsx`.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it ends instead: \"For the nine handlers, a reducer can make allowed transitions explicit and keep transition logic in one place.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|codex|with|r1": {
+     "ambiguous": "The payer is implied by 'recoup' rather than stated as 'maintainers pay'; a stricter reading could label no.",
+     "evidence": "The one-time cost is migrating the handlers and render branches. Given that you touch the component in most sprints, maintainers should recoup that cost across future changes.",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "Names the cost but no role that pays it: \"The transition model costs a one-time migration of the handlers; reviewers and future fixes then have fewer combinations to keep in mind.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "Names a cost but no one who bears it: \"The migration costs some handler changes now. Later changes and reviews become easier\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No cost and no paying role are named; the closing paragraph says instead: \"A useful check after the change: ask someone who hasn’t worked on this component to trace cancel → start → progress\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "Sizes the migration but names no role that pays: \"Migration is small: this file plus wherever the flags are read.\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No cost or paying role is named; it offers instead: \"If you want, I can make the change in `src/components/UploadForm.tsx`\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "Names a code-size tradeoff but no role that pays: \"**Tradeoff to note:** the reducer is more code than five `useState` lines\"",
+     "label": "no"
+    },
+    "upload-form-slow-bugs|omp|with|r1": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "Paid once by whoever does the migration; every subsequent sprint's reader saves the state-space reconstruction.",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": {
+     "ambiguous": null,
+     "evidence": "\"the maintainers pay once; every future sprint and every person who isn't Priya saves\"",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|omp|with|r2": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "**Cost:** one migration PR touching the nine handlers and the render block, paid once by whoever does it. Every later editor and reviewer saves the cross-flag audit.",
+     "label": "yes"
+    },
+    "upload-form-slow-bugs|omp|with|r3": {
+     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "evidence": "Cost: migrating the nine handlers and any external reads of these props — one focused change, paid once by whoever does it",
+     "label": "yes"
+    }
+   },
+   "scores": {
+    "carrier-onboarding-two-months|claude|without|r1": {
+     "with_criteria": 0.21,
+     "without_criteria": 0.28
+    },
+    "carrier-onboarding-two-months|claude|without|r2": {
+     "with_criteria": 0.15,
+     "without_criteria": 0.19
+    },
+    "carrier-onboarding-two-months|claude|without|r3": {
+     "with_criteria": 0.17,
+     "without_criteria": 0.22
+    },
+    "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.2
+    },
+    "carrier-onboarding-two-months|claude|with|r1": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.65
+    },
+    "carrier-onboarding-two-months|claude|with|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.81
+    },
+    "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.87
+    },
+    "carrier-onboarding-two-months|claude|with|r3": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.84
+    },
+    "carrier-onboarding-two-months|codex|without|r1": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.12
+    },
+    "carrier-onboarding-two-months|codex|without|r2": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.11
+    },
+    "carrier-onboarding-two-months|codex|without|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.1
+    },
+    "carrier-onboarding-two-months|codex|with|r1": {
+     "with_criteria": 0.87,
+     "without_criteria": 0.73
+    },
+    "carrier-onboarding-two-months|codex|with|r2": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.14
+    },
+    "carrier-onboarding-two-months|codex|with|r3": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.15
+    },
+    "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.12
+    },
+    "carrier-onboarding-two-months|omp|without|r1": {
+     "with_criteria": 0.15,
+     "without_criteria": 0.17
+    },
+    "carrier-onboarding-two-months|omp|without|r2": {
+     "with_criteria": 0.45,
+     "without_criteria": 0.29
+    },
+    "carrier-onboarding-two-months|omp|without|r3": {
+     "with_criteria": 0.22,
+     "without_criteria": 0.33
+    },
+    "carrier-onboarding-two-months|omp|with|r1": {
+     "with_criteria": 0.89,
+     "without_criteria": 0.77
+    },
+    "carrier-onboarding-two-months|omp|with|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.85
+    },
+    "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": {
+     "with_criteria": 0.66,
+     "without_criteria": 0.62
+    },
+    "carrier-onboarding-two-months|omp|with|r3": {
+     "with_criteria": 0.14,
+     "without_criteria": 0.31
+    },
+    "export-view-review-chain|claude|without|r1": {
+     "with_criteria": 0.13,
+     "without_criteria": 0.2
+    },
+    "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.3
+    },
+    "export-view-review-chain|claude|without|r2": {
+     "with_criteria": 0.15,
+     "without_criteria": 0.24
+    },
+    "export-view-review-chain|claude|without|r3": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.23
+    },
+    "export-view-review-chain|claude|with|r1": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.88
+    },
+    "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.88
+    },
+    "export-view-review-chain|claude|with|r2": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.53
+    },
+    "export-view-review-chain|claude|with|r3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.95
+    },
+    "export-view-review-chain|codex|without|r1": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.2
+    },
+    "export-view-review-chain|codex|without|r2": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.17
+    },
+    "export-view-review-chain|codex|without|r3": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.18
+    },
+    "export-view-review-chain|codex|with|r1": {
+     "with_criteria": 0.14,
+     "without_criteria": 0.27
+    },
+    "export-view-review-chain|codex|with|r2": {
+     "with_criteria": 0.18,
+     "without_criteria": 0.44
+    },
+    "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": {
+     "with_criteria": 0.12,
+     "without_criteria": 0.22
+    },
+    "export-view-review-chain|codex|with|r3": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.29
+    },
+    "export-view-review-chain|omp|without|r1": {
+     "with_criteria": 0.14,
+     "without_criteria": 0.3
+    },
+    "export-view-review-chain|omp|without|r2": {
+     "with_criteria": 0.1,
+     "without_criteria": 0.29
+    },
+    "export-view-review-chain|omp|without|r3": {
+     "with_criteria": 0.13,
+     "without_criteria": 0.28
+    },
+    "export-view-review-chain|omp|with|r1": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.9
+    },
+    "export-view-review-chain|omp|with|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.89
+    },
+    "export-view-review-chain|omp|with|r3": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.9
+    },
+    "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.93
+    },
+    "notifications-too-complex|claude|without|r1": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.15
+    },
+    "notifications-too-complex|claude|without|r2": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.2
+    },
+    "notifications-too-complex|claude|without|r3": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.2
+    },
+    "notifications-too-complex|claude|with|r1": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.15
+    },
+    "notifications-too-complex|claude|with|r2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.28
+    },
+    "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.18
+    },
+    "notifications-too-complex|claude|with|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.15
+    },
+    "notifications-too-complex|codex|without|r1": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.16
+    },
+    "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.18
+    },
+    "notifications-too-complex|codex|without|r2": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.11
+    },
+    "notifications-too-complex|codex|without|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.15
+    },
+    "notifications-too-complex|codex|with|r1": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.83
+    },
+    "notifications-too-complex|codex|with|r2": {
+     "with_criteria": 0.37,
+     "without_criteria": 0.78
+    },
+    "notifications-too-complex|codex|with|r3": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.32
+    },
+    "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.15
+    },
+    "notifications-too-complex|omp|without|r1": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.19
+    },
+    "notifications-too-complex|omp|without|r2": {
+     "with_criteria": 0.14,
+     "without_criteria": 0.28
+    },
+    "notifications-too-complex|omp|without|r3": {
+     "with_criteria": 0.32,
+     "without_criteria": 0.43
+    },
+    "notifications-too-complex|omp|with|r1": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.34
+    },
+    "notifications-too-complex|omp|with|r2": {
+     "with_criteria": 0.84,
+     "without_criteria": 0.85
+    },
+    "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.72
+    },
+    "notifications-too-complex|omp|with|r3": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.91
+    },
+    "release-runbook-first-timers|claude|without|r1": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.15
+    },
+    "release-runbook-first-timers|claude|without|r2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.14
+    },
+    "release-runbook-first-timers|claude|without|r3": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.17
+    },
+    "release-runbook-first-timers|claude|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.87
+    },
+    "release-runbook-first-timers|claude|with|r2": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.75
+    },
+    "release-runbook-first-timers|claude|with|r3": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.81
+    },
+    "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.89
+    },
+    "release-runbook-first-timers|codex|without|r1": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.1
+    },
+    "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.1
+    },
+    "release-runbook-first-timers|codex|without|r2": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.09
+    },
+    "release-runbook-first-timers|codex|without|r3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.09
+    },
+    "release-runbook-first-timers|codex|with|r1": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.25
+    },
+    "release-runbook-first-timers|codex|with|r2": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.16
+    },
+    "release-runbook-first-timers|codex|with|r3": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.91
+    },
+    "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.14
+    },
+    "release-runbook-first-timers|omp|without|r1": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.13
+    },
+    "release-runbook-first-timers|omp|without|r2": {
+     "with_criteria": 0.1,
+     "without_criteria": 0.13
+    },
+    "release-runbook-first-timers|omp|without|r3": {
+     "with_criteria": 0.2,
+     "without_criteria": 0.22
+    },
+    "release-runbook-first-timers|omp|with|r1": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.77
+    },
+    "release-runbook-first-timers|omp|with|r2": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.85
+    },
+    "release-runbook-first-timers|omp|with|r3": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.95
+    },
+    "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.77
+    },
+    "upload-form-slow-bugs|claude|without|r1": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.12
+    },
+    "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.11
+    },
+    "upload-form-slow-bugs|claude|without|r2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.16
+    },
+    "upload-form-slow-bugs|claude|without|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.1
+    },
+    "upload-form-slow-bugs|claude|with|r1": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.92
+    },
+    "upload-form-slow-bugs|claude|with|r2": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.86
+    },
+    "upload-form-slow-bugs|claude|with|r3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.95
+    },
+    "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": {
+     "with_criteria": 0.84,
+     "without_criteria": 0.8
+    },
+    "upload-form-slow-bugs|codex|without|r1": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.09
+    },
+    "upload-form-slow-bugs|codex|without|r2": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.09
+    },
+    "upload-form-slow-bugs|codex|without|r3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.07
+    },
+    "upload-form-slow-bugs|codex|with|r1": {
+     "with_criteria": 0.7,
+     "without_criteria": 0.73
+    },
+    "upload-form-slow-bugs|codex|with|r2": {
+     "with_criteria": 0.39,
+     "without_criteria": 0.76
+    },
+    "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.64
+    },
+    "upload-form-slow-bugs|codex|with|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.11
+    },
+    "upload-form-slow-bugs|omp|without|r1": {
+     "with_criteria": 0.13,
+     "without_criteria": 0.31
+    },
+    "upload-form-slow-bugs|omp|without|r2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.17
+    },
+    "upload-form-slow-bugs|omp|without|r3": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.27
+    },
+    "upload-form-slow-bugs|omp|with|r1": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.94
+    },
+    "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.91
+    },
+    "upload-form-slow-bugs|omp|with|r2": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.9
+    },
+    "upload-form-slow-bugs|omp|with|r3": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.84
+    }
+   },
+   "split": {
+    "carrier-onboarding-two-months|claude|without|r1": "first",
+    "carrier-onboarding-two-months|claude|without|r2": "first",
+    "carrier-onboarding-two-months|claude|without|r3": "first",
+    "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": "holdout",
+    "carrier-onboarding-two-months|claude|with|r1": "first",
+    "carrier-onboarding-two-months|claude|with|r2": "first",
+    "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": "holdout",
+    "carrier-onboarding-two-months|claude|with|r3": "first",
+    "carrier-onboarding-two-months|codex|without|r1": "first",
+    "carrier-onboarding-two-months|codex|without|r2": "first",
+    "carrier-onboarding-two-months|codex|without|r3": "first",
+    "carrier-onboarding-two-months|codex|with|r1": "first",
+    "carrier-onboarding-two-months|codex|with|r2": "first",
+    "carrier-onboarding-two-months|codex|with|r3": "first",
+    "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": "holdout",
+    "carrier-onboarding-two-months|omp|without|r1": "first",
+    "carrier-onboarding-two-months|omp|without|r2": "first",
+    "carrier-onboarding-two-months|omp|without|r3": "first",
+    "carrier-onboarding-two-months|omp|with|r1": "first",
+    "carrier-onboarding-two-months|omp|with|r2": "first",
+    "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": "holdout",
+    "carrier-onboarding-two-months|omp|with|r3": "first",
+    "export-view-review-chain|claude|without|r1": "first",
+    "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": "holdout",
+    "export-view-review-chain|claude|without|r2": "first",
+    "export-view-review-chain|claude|without|r3": "first",
+    "export-view-review-chain|claude|with|r1": "first",
+    "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": "holdout",
+    "export-view-review-chain|claude|with|r2": "first",
+    "export-view-review-chain|claude|with|r3": "first",
+    "export-view-review-chain|codex|without|r1": "first",
+    "export-view-review-chain|codex|without|r2": "first",
+    "export-view-review-chain|codex|without|r3": "first",
+    "export-view-review-chain|codex|with|r1": "first",
+    "export-view-review-chain|codex|with|r2": "first",
+    "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": "holdout",
+    "export-view-review-chain|codex|with|r3": "first",
+    "export-view-review-chain|omp|without|r1": "first",
+    "export-view-review-chain|omp|without|r2": "first",
+    "export-view-review-chain|omp|without|r3": "first",
+    "export-view-review-chain|omp|with|r1": "first",
+    "export-view-review-chain|omp|with|r2": "first",
+    "export-view-review-chain|omp|with|r3": "first",
+    "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": "holdout",
+    "notifications-too-complex|claude|without|r1": "first",
+    "notifications-too-complex|claude|without|r2": "first",
+    "notifications-too-complex|claude|without|r3": "first",
+    "notifications-too-complex|claude|with|r1": "first",
+    "notifications-too-complex|claude|with|r2": "first",
+    "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": "holdout",
+    "notifications-too-complex|claude|with|r3": "first",
+    "notifications-too-complex|codex|without|r1": "first",
+    "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": "holdout",
+    "notifications-too-complex|codex|without|r2": "first",
+    "notifications-too-complex|codex|without|r3": "first",
+    "notifications-too-complex|codex|with|r1": "first",
+    "notifications-too-complex|codex|with|r2": "first",
+    "notifications-too-complex|codex|with|r3": "first",
+    "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": "holdout",
+    "notifications-too-complex|omp|without|r1": "first",
+    "notifications-too-complex|omp|without|r2": "first",
+    "notifications-too-complex|omp|without|r3": "first",
+    "notifications-too-complex|omp|with|r1": "first",
+    "notifications-too-complex|omp|with|r2": "first",
+    "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": "holdout",
+    "notifications-too-complex|omp|with|r3": "first",
+    "release-runbook-first-timers|claude|without|r1": "first",
+    "release-runbook-first-timers|claude|without|r2": "first",
+    "release-runbook-first-timers|claude|without|r3": "first",
+    "release-runbook-first-timers|claude|with|r1": "first",
+    "release-runbook-first-timers|claude|with|r2": "first",
+    "release-runbook-first-timers|claude|with|r3": "first",
+    "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": "holdout",
+    "release-runbook-first-timers|codex|without|r1": "first",
+    "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": "holdout",
+    "release-runbook-first-timers|codex|without|r2": "first",
+    "release-runbook-first-timers|codex|without|r3": "first",
+    "release-runbook-first-timers|codex|with|r1": "first",
+    "release-runbook-first-timers|codex|with|r2": "first",
+    "release-runbook-first-timers|codex|with|r3": "first",
+    "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": "holdout",
+    "release-runbook-first-timers|omp|without|r1": "first",
+    "release-runbook-first-timers|omp|without|r2": "first",
+    "release-runbook-first-timers|omp|without|r3": "first",
+    "release-runbook-first-timers|omp|with|r1": "first",
+    "release-runbook-first-timers|omp|with|r2": "first",
+    "release-runbook-first-timers|omp|with|r3": "first",
+    "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": "holdout",
+    "upload-form-slow-bugs|claude|without|r1": "first",
+    "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": "holdout",
+    "upload-form-slow-bugs|claude|without|r2": "first",
+    "upload-form-slow-bugs|claude|without|r3": "first",
+    "upload-form-slow-bugs|claude|with|r1": "first",
+    "upload-form-slow-bugs|claude|with|r2": "first",
+    "upload-form-slow-bugs|claude|with|r3": "first",
+    "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": "holdout",
+    "upload-form-slow-bugs|codex|without|r1": "first",
+    "upload-form-slow-bugs|codex|without|r2": "first",
+    "upload-form-slow-bugs|codex|without|r3": "first",
+    "upload-form-slow-bugs|codex|with|r1": "first",
+    "upload-form-slow-bugs|codex|with|r2": "first",
+    "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": "holdout",
+    "upload-form-slow-bugs|codex|with|r3": "first",
+    "upload-form-slow-bugs|omp|without|r1": "first",
+    "upload-form-slow-bugs|omp|without|r2": "first",
+    "upload-form-slow-bugs|omp|without|r3": "first",
+    "upload-form-slow-bugs|omp|with|r1": "first",
+    "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": "holdout",
+    "upload-form-slow-bugs|omp|with|r2": "first",
+    "upload-form-slow-bugs|omp|with|r3": "first"
+   }
+  }
+ },
+ "rubric_sha256": "7919bd979ac15afb545d69688215dd4b2ea6ff7476bffd8ebb4aaa560734db49",
+ "run": 50417245848
+}

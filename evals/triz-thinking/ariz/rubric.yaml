@@ -3,6 +3,14 @@ questions:
     instructions: >-
       The answer names the conflicting pair: the tool that acts and the product it
       acts upon.
+    criteria:
+      "true": >-
+        The answer names two elements of the system, one acting on the other, as
+        the tool and the product or in those roles.
+      "false": >-
+        The answer states the conflict between requirements or teams, or uses the
+        word product for what a business sells, and names no element that acts
+        on another.
     cases:
       - autocomplete-lookup-gave-generic-tips
       - sponsored-slots-vs-relevance
@@ -10,6 +18,13 @@ questions:
     instructions: >-
       The answer pushes the conflict to an extreme, such as "an entry that is never
       evicted" in place of "a long cache lifetime".
+    criteria:
+      "true": >-
+        A sentence takes one side of the conflict to its limit, such as never,
+        always, zero or indefinitely.
+      "false": >-
+        The answer keeps both sides at moderate values or settles on a middle
+        value.
     cases:
       - token-lifetime-pentest-pingpong
   physical_contradiction: >-

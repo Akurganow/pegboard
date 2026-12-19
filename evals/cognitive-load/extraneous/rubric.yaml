@@ -74,6 +74,13 @@ questions:
     instructions: >-
       The answer says which role or group pays the cost of the change it
       recommends.
+    criteria:
+      "true": >-
+        A sentence ties the cost of the recommended change to a role or group,
+        such as "the maintainers pay once" or "whoever owns the module".
+      "false": >-
+        The answer names a cost, such as a few days of migration work, or names
+        who gains from the change, but names no one who bears the cost.
     cases:
       - carrier-onboarding-two-months
       - notifications-too-complex

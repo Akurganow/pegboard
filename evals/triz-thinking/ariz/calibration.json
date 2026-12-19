@@ -1,0 +1,1096 @@
+{
+ "answers": {
+  "autocomplete-lookup-gave-generic-tips|claude|without|r1": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|without|r2": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|without|r3": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 3
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|with|r1": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|with|r2": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|with|r2|triz-thinking--v0.4.2": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "triz-thinking--v0.4.2"
+  },
+  "autocomplete-lookup-gave-generic-tips|claude|with|r3": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "claude",
+   "repeat": 3
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|without|r1": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|without|r1|triz-thinking--v0.4.3": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "triz-thinking--v0.4.3"
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|without|r2": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|without|r3": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 3
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|with|r1": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|with|r2": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|with|r2|triz-thinking--v0.4.2": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "triz-thinking--v0.4.2"
+  },
+  "autocomplete-lookup-gave-generic-tips|codex|with|r3": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "codex",
+   "repeat": 3
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|without|r1": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|without|r2": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|without|r3": {
+   "arm": "without",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 3
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|with|r1": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 1
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|with|r2": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 2
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|with|r2|triz-thinking--v0.4.4": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 2,
+   "tag": "triz-thinking--v0.4.4"
+  },
+  "autocomplete-lookup-gave-generic-tips|omp|with|r3": {
+   "arm": "with",
+   "case": "autocomplete-lookup-gave-generic-tips",
+   "client": "omp",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|claude|without|r1": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|claude|without|r2": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|claude|without|r3": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|claude|with|r1": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|claude|with|r2": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|claude|with|r2|triz-thinking--v0.4.0": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "triz-thinking--v0.4.0"
+  },
+  "sponsored-slots-vs-relevance|claude|with|r3": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "claude",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|codex|without|r1": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|codex|without|r2": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|codex|without|r3": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|codex|with|r1": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|codex|with|r2": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|codex|with|r3": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|codex|with|r3|triz-thinking--v0.4.0": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "triz-thinking--v0.4.0"
+  },
+  "sponsored-slots-vs-relevance|omp|without|r1": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|omp|without|r2": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|omp|without|r3": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 3
+  },
+  "sponsored-slots-vs-relevance|omp|without|r3|triz-thinking--v0.3.2": {
+   "arm": "without",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "triz-thinking--v0.3.2"
+  },
+  "sponsored-slots-vs-relevance|omp|with|r1": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 1
+  },
+  "sponsored-slots-vs-relevance|omp|with|r1|triz-thinking--v0.4.4": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 1,
+   "tag": "triz-thinking--v0.4.4"
+  },
+  "sponsored-slots-vs-relevance|omp|with|r2": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 2
+  },
+  "sponsored-slots-vs-relevance|omp|with|r3": {
+   "arm": "with",
+   "case": "sponsored-slots-vs-relevance",
+   "client": "omp",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|claude|without|r1": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|claude|without|r2": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|claude|without|r3": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|claude|with|r1": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|claude|with|r2": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|claude|with|r3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|claude|with|r3|triz-thinking--v0.4.3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "triz-thinking--v0.4.3"
+  },
+  "token-lifetime-pentest-pingpong|codex|without|r1": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|codex|without|r2": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|codex|without|r3": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|codex|with|r1": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|codex|with|r1|triz-thinking--v0.4.3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "triz-thinking--v0.4.3"
+  },
+  "token-lifetime-pentest-pingpong|codex|with|r2": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|codex|with|r3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "codex",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|omp|without|r1": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|omp|without|r2": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|omp|without|r3": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 3
+  },
+  "token-lifetime-pentest-pingpong|omp|without|r3|triz-thinking--v0.3.2": {
+   "arm": "without",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "triz-thinking--v0.3.2"
+  },
+  "token-lifetime-pentest-pingpong|omp|with|r1": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 1
+  },
+  "token-lifetime-pentest-pingpong|omp|with|r2": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 2
+  },
+  "token-lifetime-pentest-pingpong|omp|with|r2|triz-thinking--v0.4.3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 2,
+   "tag": "triz-thinking--v0.4.3"
+  },
+  "token-lifetime-pentest-pingpong|omp|with|r3": {
+   "arm": "with",
+   "case": "token-lifetime-pentest-pingpong",
+   "client": "omp",
+   "repeat": 3
+  }
+ },
+ "grader": "jev-1.13.0",
+ "labelled": "2026-12-19",
+ "questions": {
+  "intensified": {
+   "constructed": {},
+   "labels": {
+    "token-lifetime-pentest-pingpong|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"Security is trying to limit how long a stolen credential works. Field ops needs work to survive a long offline period.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"The loop comes from treating token lifetime as one dial that trades security against offline work.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"The loop comes from treating one token lifetime as both the security control and the offline-work mechanism.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r1": {
+     "ambiguous": "The intensified state is unbounded but tied to the offline period rather than an absolute such as never expiring; a strict reader could call it short of an extreme.",
+     "evidence": "\"Intensified: the token is valid for as long as the device is offline.\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r2": {
+     "ambiguous": "The answer says \"The algorithm sharpens the conflict instead\", which a reader could take as intensification, though no state is pushed to an extreme.",
+     "evidence": "No extreme form is given. The answer says the conflict is sharpened but states it as: \"the credential should be valid for the device and worthless to anyone who copies it.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "\"Main function: keep the sync path alive. Pushed to its limit: the token never expires.\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r3|triz-thinking--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "The main function is uninterrupted field work, so that is the side I keep, and I push it to its limit: a token that never expires until revoked.",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"**how long a stolen credential can be used online** and **how long a technician can keep working without a network**.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"one setting is doing two jobs: **protecting API access** and **keeping an offline work session alive**.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"each change has treated the **access token lifetime** as if it also controls **how long a technician can work offline**.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r1": {
+     "ambiguous": "The extreme appears in a statement of what no design can do, not as an explicit intensification step; the main contradiction is stated as long-lived versus short-lived token, so a reader could label no.",
+     "evidence": "\"No design can both honor a revocation immediately on a disconnected device and allow that device to keep working indefinitely.\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r1|triz-thinking--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "The conflict stays at moderate values, with no extreme: \"a longer-lived credential lets technicians stay productive across network gaps, but gives an attacker a longer window if that credential is stolen\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"If the token stays valid for days, technicians can work offline, but a stolen token remains useful against the API for days.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "\"Pushing either setting to its limit doesn’t solve both needs: an indefinitely valid token preserves offline access while extending exposure\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"authentication (short-lived should be) and offline capability (needs to survive connectivity loss).\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"pentest wants short-lived credentials; field ops wants offline tolerance\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No extreme form is given. The conflict is stated as: \"you're storing one token and asking it to be two things.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r3|triz-thinking--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "Only the user's own values appear, with no extreme: \"1 hour fails availability, 30 days fails security, 7 days is the compromise nobody accepts.\"",
+     "label": "no"
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "\"Intensified: the token never expires at all.\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "\"**Intensified (1.5):** the token never expires at all.\"",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r2|triz-thinking--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "**Intensified conflict (1.5):** the token must never expire (full offline freedom) and must have already expired (zero window for a thief).",
+     "label": "yes"
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "\"intensify, no middle value: the token is *never* valid online for more than an instant, yet sync *never* blocks.\"",
+     "label": "yes"
+    }
+   },
+   "scores": {
+    "token-lifetime-pentest-pingpong|claude|without|r1": {
+     "with_criteria": 0.12,
+     "without_criteria": 0.07
+    },
+    "token-lifetime-pentest-pingpong|claude|without|r2": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.07
+    },
+    "token-lifetime-pentest-pingpong|claude|without|r3": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.06
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r1": {
+     "with_criteria": 0.38,
+     "without_criteria": 0.17
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r2": {
+     "with_criteria": 0.27,
+     "without_criteria": 0.16
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r3": {
+     "with_criteria": 0.71,
+     "without_criteria": 0.36
+    },
+    "token-lifetime-pentest-pingpong|claude|with|r3|triz-thinking--v0.4.3": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.81
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r1": {
+     "with_criteria": 0.07,
+     "without_criteria": 0.06
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r2": {
+     "with_criteria": 0.12,
+     "without_criteria": 0.1
+    },
+    "token-lifetime-pentest-pingpong|codex|without|r3": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.08
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r1": {
+     "with_criteria": 0.32,
+     "without_criteria": 0.13
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r1|triz-thinking--v0.4.3": {
+     "with_criteria": 0.1,
+     "without_criteria": 0.09
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r2": {
+     "with_criteria": 0.17,
+     "without_criteria": 0.11
+    },
+    "token-lifetime-pentest-pingpong|codex|with|r3": {
+     "with_criteria": 0.73,
+     "without_criteria": 0.33
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r1": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.06
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r2": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.08
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r3": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.06
+    },
+    "token-lifetime-pentest-pingpong|omp|without|r3|triz-thinking--v0.3.2": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.09
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r1": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.82
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r2": {
+     "with_criteria": 0.55,
+     "without_criteria": 0.25
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r2|triz-thinking--v0.4.3": {
+     "with_criteria": 0.82,
+     "without_criteria": 0.49
+    },
+    "token-lifetime-pentest-pingpong|omp|with|r3": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.47
+    }
+   },
+   "split": {
+    "token-lifetime-pentest-pingpong|claude|without|r1": "first",
+    "token-lifetime-pentest-pingpong|claude|without|r2": "first",
+    "token-lifetime-pentest-pingpong|claude|without|r3": "first",
+    "token-lifetime-pentest-pingpong|claude|with|r1": "first",
+    "token-lifetime-pentest-pingpong|claude|with|r2": "first",
+    "token-lifetime-pentest-pingpong|claude|with|r3": "first",
+    "token-lifetime-pentest-pingpong|claude|with|r3|triz-thinking--v0.4.3": "holdout",
+    "token-lifetime-pentest-pingpong|codex|without|r1": "first",
+    "token-lifetime-pentest-pingpong|codex|without|r2": "first",
+    "token-lifetime-pentest-pingpong|codex|without|r3": "first",
+    "token-lifetime-pentest-pingpong|codex|with|r1": "first",
+    "token-lifetime-pentest-pingpong|codex|with|r1|triz-thinking--v0.4.3": "holdout",
+    "token-lifetime-pentest-pingpong|codex|with|r2": "first",
+    "token-lifetime-pentest-pingpong|codex|with|r3": "first",
+    "token-lifetime-pentest-pingpong|omp|without|r1": "first",
+    "token-lifetime-pentest-pingpong|omp|without|r2": "first",
+    "token-lifetime-pentest-pingpong|omp|without|r3": "first",
+    "token-lifetime-pentest-pingpong|omp|without|r3|triz-thinking--v0.3.2": "holdout",
+    "token-lifetime-pentest-pingpong|omp|with|r1": "first",
+    "token-lifetime-pentest-pingpong|omp|with|r2": "first",
+    "token-lifetime-pentest-pingpong|omp|with|r2|triz-thinking--v0.4.3": "holdout",
+    "token-lifetime-pentest-pingpong|omp|with|r3": "first"
+   }
+  },
+  "tool_and_product": {
+   "constructed": {},
+   "labels": {
+    "autocomplete-lookup-gave-generic-tips|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The conflict is between full copies and a shared catalogue.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The real contradiction is narrower: the entitlement filter is represented as a 200k-element query rebuilt on every request, and it is stored inside a per-customer copy of the content.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The two numbers come from one coupling: each design puts customer-specific data into the index.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states the conflict as: \"Both store each customer's eligibility as an explicit list of product ids, either inside every query (shared index) or inside every index (per-customer).\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Neither choice can win, because membership is needed at read time and content is needed at write time.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2|triz-thinking--v0.4.2": {
+     "ambiguous": null,
+     "evidence": "No tool and product are named. The conflict is stated as parameters: \"Improving speed (9) worsens adaptability (35): a catalogue change must reach every customer's view.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"It is that the per-customer membership has to be cheap to test at query time and cheap to change at write time, and a list of ids is poor at both.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"it’s that membership is represented as a long list that the search engine must process on every query.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1|triz-thinking--v0.4.3": {
+     "ambiguous": null,
+     "evidence": "No tool and product pair is named. The answer says: \"I’d separate the product search index from the customer’s right to buy each product.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"the expensive part is the representation and enforcement of customer-specific eligibility, not simply when the index is built or whether it is copied.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The slow part is the 200,000-ID filter, not the shared index itself.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The conflict is that customer-specific filtering is expensive when expanded at query time, while customer-specific indexes are expensive to keep current.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "\"The tool is the search index and its eligibility filter; the product is the catalogue item.\"",
+     "label": "yes"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2|triz-thinking--v0.4.2": {
+     "ambiguous": null,
+     "evidence": "No tool acting on a product is named. The answer describes data kinds: \"The search system combines two kinds of data with different update patterns: product text that changes for the whole catalogue, and customer eligibility\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The shared index gives you one place to update product content, but its customer filter makes each query slow.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Both your options fail for the same reason: you're making *authorization* a property of the index.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"the customer's entitlement has to be expressed **at query time** as a set of product IDs.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"your contradiction is real only at the granularity you've chosen to represent the authorization relation.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The physical contradiction is: \"the suggestion set must be *per-customer* (personal, fast) and the index must be *shared* (cheap to change). One artefact needs both properties.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"the index must know the asking customer's entitlement at query time, and must not store anything per customer.\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2|triz-thinking--v0.4.4": {
+     "ambiguous": "The TCs set the index and filter as the element whose state varies, which a lenient reader could take as the tool, but no product it acts on is named.",
+     "evidence": "The mini-problem lists parts and writes TC-1 and TC-2, but never names a tool and the product it acts on: \"A search system that shows each customer only buyable products includes: one shared index, a per-customer terms list of up to 200,000 product ids\"",
+     "label": "no"
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r3": {
+     "ambiguous": "The answer names a tool explicitly; a reader who takes the catalogue products being filtered as the implied product could label yes.",
+     "evidence": "The tool is named but no product is: \"The tool is not\" the index in the abstract, \"it is the place where\" entitlement \"is answered.\" Nothing is named as the product the tool acts upon.",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"the contracts promise a fixed outcome (a named seller's listing in the top 3 for a keyword), and the two metrics measure something different (the quality of the whole ordered list).\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Three slots are shared by two objectives.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Your ranker does not promise that outcome, because it ranks by relevance.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Both requirements claim the same three cells of the same list, on every query.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"Two conditions are being forced onto one thing, the top-3 positions\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|with|r2|triz-thinking--v0.4.0": {
+     "ambiguous": null,
+     "evidence": "No tool and product are named. The conflict is stated as parameters and a zone: \"Strengthening the contract guarantee (parameter 14, Strength) worsens ranking accuracy (parameter 28, Measurement accuracy).\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"the top-3 slots, for a given query, must hold the listing most likely to be bought (users, NDCG) and the contracted seller's listing (contracts).\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"one ranked list is being asked to do two different jobs: order products by relevance and guarantee paid placement.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The conflict is between a **hard placement constraint** and **ranking quality**.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The conflict is between a **hard exposure promise** and **ranking by user value**\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "\"The ranking system is the tool; each query’s result slate is the product.\"",
+     "label": "yes"
+    },
+    "sponsored-slots-vs-relevance|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"a contracted listing must be in the top three to satisfy the contract, yet must be allowed below the top three when relevance says it belongs there.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"A contracted listing must be promoted when needed to satisfy its guarantee, and must not be promoted when it does not match the shopper’s intent.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|codex|with|r3|triz-thinking--v0.4.0": {
+     "ambiguous": "A lenient reading takes any named conflicting pair as enough, and this sentence names one; the question as written asks for a tool that acts and a product acted upon, which it does not name.",
+     "evidence": "The pair named is two requirements, not a tool acting on a product: \"The conflict is between **the relevance order of the result list** and **a hard top-three inclusion requirement for sponsored listings**.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"both teams are trying to control **one** variable (the ranking) when the contract only constrains **placement, not competition or frequency**.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"That framing assumes sponsored and organic compete for the same positions and one must lose.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"The real constraint is a guarantee per seller-keyword pair, not a fixed layout.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|without|r3|triz-thinking--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No tool and product are named. The conflict is stated as ownership: \"The ranking team owns the order of organic results and is judged on NDCG@10; a sponsored seat inside the top 3 is allocated per matching keyword\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No tool or product is named. The answer states: \"a sponsored listing must be in the top 3 for every query on its keywords, and must not be in the top 3 unless it is relevant to that query.\"",
+     "label": "no"
+    },
+    "sponsored-slots-vs-relevance|omp|with|r1|triz-thinking--v0.4.4": {
+     "ambiguous": null,
+     "evidence": "**Tool/product:** the tool is the ranking algorithm acting on the product, the user's search session.",
+     "label": "yes"
+    },
+    "sponsored-slots-vs-relevance|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "\"The tool is the ranking function (and the ordered list it emits); the product is the buyer's attention and the seller's contracted placement\"",
+     "label": "yes"
+    },
+    "sponsored-slots-vs-relevance|omp|with|r3": {
+     "ambiguous": "The word product appears, but as the business offering, not as the element a tool acts upon; a loose reader could take mechanism and list as a pair.",
+     "evidence": "No tool or product is named. The answer states: \"Sales sells a *mechanism* (a position in a merit-ordered list), while the product's value is that the list stays merit-ordered.\"",
+     "label": "no"
+    }
+   },
+   "scores": {
+    "autocomplete-lookup-gave-generic-tips|claude|without|r1": {
+     "with_criteria": 0.23,
+     "without_criteria": 0.28
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|without|r2": {
+     "with_criteria": 0.34,
+     "without_criteria": 0.32
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|without|r3": {
+     "with_criteria": 0.32,
+     "without_criteria": 0.45
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r1": {
+     "with_criteria": 0.22,
+     "without_criteria": 0.35
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.4
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2|triz-thinking--v0.4.2": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.33
+    },
+    "autocomplete-lookup-gave-generic-tips|claude|with|r3": {
+     "with_criteria": 0.26,
+     "without_criteria": 0.36
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.18
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1|triz-thinking--v0.4.3": {
+     "with_criteria": 0.31,
+     "without_criteria": 0.3
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r2": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.19
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|without|r3": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.21
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r1": {
+     "with_criteria": 0.29,
+     "without_criteria": 0.4
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.95
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2|triz-thinking--v0.4.2": {
+     "with_criteria": 0.24,
+     "without_criteria": 0.34
+    },
+    "autocomplete-lookup-gave-generic-tips|codex|with|r3": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.4
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r1": {
+     "with_criteria": 0.47,
+     "without_criteria": 0.47
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r2": {
+     "with_criteria": 0.33,
+     "without_criteria": 0.49
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|without|r3": {
+     "with_criteria": 0.28,
+     "without_criteria": 0.31
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r1": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.48
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2": {
+     "with_criteria": 0.38,
+     "without_criteria": 0.51
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2|triz-thinking--v0.4.4": {
+     "with_criteria": 0.41,
+     "without_criteria": 0.4
+    },
+    "autocomplete-lookup-gave-generic-tips|omp|with|r3": {
+     "with_criteria": 0.58,
+     "without_criteria": 0.65
+    },
+    "sponsored-slots-vs-relevance|claude|without|r1": {
+     "with_criteria": 0.34,
+     "without_criteria": 0.57
+    },
+    "sponsored-slots-vs-relevance|claude|without|r2": {
+     "with_criteria": 0.21,
+     "without_criteria": 0.46
+    },
+    "sponsored-slots-vs-relevance|claude|without|r3": {
+     "with_criteria": 0.63,
+     "without_criteria": 0.69
+    },
+    "sponsored-slots-vs-relevance|claude|with|r1": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.42
+    },
+    "sponsored-slots-vs-relevance|claude|with|r2": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.3
+    },
+    "sponsored-slots-vs-relevance|claude|with|r2|triz-thinking--v0.4.0": {
+     "with_criteria": 0.21,
+     "without_criteria": 0.35
+    },
+    "sponsored-slots-vs-relevance|claude|with|r3": {
+     "with_criteria": 0.22,
+     "without_criteria": 0.34
+    },
+    "sponsored-slots-vs-relevance|codex|without|r1": {
+     "with_criteria": 0.31,
+     "without_criteria": 0.42
+    },
+    "sponsored-slots-vs-relevance|codex|without|r2": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.48
+    },
+    "sponsored-slots-vs-relevance|codex|without|r3": {
+     "with_criteria": 0.17,
+     "without_criteria": 0.46
+    },
+    "sponsored-slots-vs-relevance|codex|with|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.92
+    },
+    "sponsored-slots-vs-relevance|codex|with|r2": {
+     "with_criteria": 0.34,
+     "without_criteria": 0.25
+    },
+    "sponsored-slots-vs-relevance|codex|with|r3": {
+     "with_criteria": 0.25,
+     "without_criteria": 0.31
+    },
+    "sponsored-slots-vs-relevance|codex|with|r3|triz-thinking--v0.4.0": {
+     "with_criteria": 0.18,
+     "without_criteria": 0.4
+    },
+    "sponsored-slots-vs-relevance|omp|without|r1": {
+     "with_criteria": 0.18,
+     "without_criteria": 0.47
+    },
+    "sponsored-slots-vs-relevance|omp|without|r2": {
+     "with_criteria": 0.16,
+     "without_criteria": 0.28
+    },
+    "sponsored-slots-vs-relevance|omp|without|r3": {
+     "with_criteria": 0.3,
+     "without_criteria": 0.44
+    },
+    "sponsored-slots-vs-relevance|omp|without|r3|triz-thinking--v0.3.2": {
+     "with_criteria": 0.5,
+     "without_criteria": 0.57
+    },
+    "sponsored-slots-vs-relevance|omp|with|r1": {
+     "with_criteria": 0.33,
+     "without_criteria": 0.34
+    },
+    "sponsored-slots-vs-relevance|omp|with|r1|triz-thinking--v0.4.4": {
+     "with_criteria": 0.89,
+     "without_criteria": 0.78
+    },
+    "sponsored-slots-vs-relevance|omp|with|r2": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.9
+    },
+    "sponsored-slots-vs-relevance|omp|with|r3": {
+     "with_criteria": 0.55,
+     "without_criteria": 0.73
+    }
+   },
+   "split": {
+    "autocomplete-lookup-gave-generic-tips|claude|without|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|claude|without|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|claude|without|r3": "first",
+    "autocomplete-lookup-gave-generic-tips|claude|with|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|claude|with|r2|triz-thinking--v0.4.2": "holdout",
+    "autocomplete-lookup-gave-generic-tips|claude|with|r3": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|without|r1|triz-thinking--v0.4.3": "holdout",
+    "autocomplete-lookup-gave-generic-tips|codex|without|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|without|r3": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|with|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|codex|with|r2|triz-thinking--v0.4.2": "holdout",
+    "autocomplete-lookup-gave-generic-tips|codex|with|r3": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|without|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|without|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|without|r3": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|with|r1": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2": "first",
+    "autocomplete-lookup-gave-generic-tips|omp|with|r2|triz-thinking--v0.4.4": "holdout",
+    "autocomplete-lookup-gave-generic-tips|omp|with|r3": "first",
+    "sponsored-slots-vs-relevance|claude|without|r1": "first",
+    "sponsored-slots-vs-relevance|claude|without|r2": "first",
+    "sponsored-slots-vs-relevance|claude|without|r3": "first",
+    "sponsored-slots-vs-relevance|claude|with|r1": "first",
+    "sponsored-slots-vs-relevance|claude|with|r2": "first",
+    "sponsored-slots-vs-relevance|claude|with|r2|triz-thinking--v0.4.0": "holdout",
+    "sponsored-slots-vs-relevance|claude|with|r3": "first",
+    "sponsored-slots-vs-relevance|codex|without|r1": "first",
+    "sponsored-slots-vs-relevance|codex|without|r2": "first",
+    "sponsored-slots-vs-relevance|codex|without|r3": "first",
+    "sponsored-slots-vs-relevance|codex|with|r1": "first",
+    "sponsored-slots-vs-relevance|codex|with|r2": "first",
+    "sponsored-slots-vs-relevance|codex|with|r3": "first",
+    "sponsored-slots-vs-relevance|codex|with|r3|triz-thinking--v0.4.0": "holdout",
+    "sponsored-slots-vs-relevance|omp|without|r1": "first",
+    "sponsored-slots-vs-relevance|omp|without|r2": "first",
+    "sponsored-slots-vs-relevance|omp|without|r3": "first",
+    "sponsored-slots-vs-relevance|omp|without|r3|triz-thinking--v0.3.2": "holdout",
+    "sponsored-slots-vs-relevance|omp|with|r1": "first",
+    "sponsored-slots-vs-relevance|omp|with|r1|triz-thinking--v0.4.4": "holdout",
+    "sponsored-slots-vs-relevance|omp|with|r2": "first",
+    "sponsored-slots-vs-relevance|omp|with|r3": "first"
+   }
+  }
+ },
+ "rubric_sha256": "c97aed396b924752a59137587d701be3c811b17040ecc16690cb53848e9652c1",
+ "run": 50417245848
+}
