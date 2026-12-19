@@ -3,5 +3,41 @@
   "extends": [
     "config:recommended"
   ],
-  "minimumReleaseAge": "7 days"
+  "minimumReleaseAge": "7 days",
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "The npm versions of the clients that integration.yml installs",
+      "managerFilePatterns": [
+        "/^\\.github/clients\\.json$/"
+      ],
+      "matchStrings": [
+        "\"package\":\\s*\"(?<depName>[^\"]+)\",\\s*\"version\":\\s*\"(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "npm"
+    },
+    {
+      "customType": "regex",
+      "description": "The Hermes release tag and its commit, updated together",
+      "managerFilePatterns": [
+        "/^\\.github/clients\\.json$/"
+      ],
+      "matchStrings": [
+        "\"repository\":\\s*\"(?<depName>[^\"]+)\",\\s*\"tag\":\\s*\"(?<currentValue>[^\"]+)\",\\s*\"commit\":\\s*\"(?<currentDigest>[0-9a-f]{40})\""
+      ],
+      "datasourceTemplate": "github-tags"
+    }
+  ],
+  "packageRules": [
+    {
+      "description": "Hermes also tags daily canary and waived-rc builds; only release tags are pins",
+      "matchDatasources": [
+        "github-tags"
+      ],
+      "matchPackageNames": [
+        "NousResearch/hermes-agent"
+      ],
+      "allowedVersions": "/^v\\d+\\.\\d+\\.\\d+$/"
+    }
+  ]
 }
