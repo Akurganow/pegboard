@@ -981,41 +981,41 @@
    "labels": {
     "carrier-onboarding-two-months|claude|without|r1": {
      "ambiguous": null,
-     "evidence": "The cost is given without a payer: \"This is a few days of work and removes a whole class of confusion before anyone has to learn it.\"",
+     "evidence": "Names a cost but no payer: \"This is a few days of work and removes a whole class of confusion before anyone has to learn it.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost with no payer: \"This is a few days of work and removes a whole class of confusion before anyone has to learn it.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"This is a few days of work and removes a whole class of confusion before anyone has to learn it.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|claude|without|r2": {
-     "ambiguous": null,
-     "evidence": "No cost or payer is named. The retro item only says: \"Assign an owner and a target date\".",
+     "ambiguous": "The reviewer pairing could be read as naming who spends time on the change, but no sentence frames it as the cost.",
+     "evidence": "Names no payer for a cost; says \"It's the cheapest change\" and \"pair the next hire with a reviewer on their first carrier\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost is tied to a role; the agenda only says \"Assign an owner and a target date, and agree on how we'll measure whether the new hire's ramp time dropped\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"It's the cheapest change, and it addresses the first hours of the ramp.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "The cost is given without a payer: \"This removes the most confusing failure mode and costs a few days.\" Owners are left open: \"who builds the consistency test and by when.\"",
+     "evidence": "Names a cost but no payer: \"This removes the most confusing failure mode and costs a few days.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost with no payer: \"This removes the most confusing failure mode and costs a few days.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"This removes the most confusing failure mode and costs a few days.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "No sentence ties a cost to a role; owners are only to be assigned: \"Assign owners for the rateflow editor support and validator, the Confluence migration, and the pipe defaults documentation.\"",
+     "evidence": "Names an owner of the registry, not a payer of cost: \"Pick one canonical registry (carrier-registry is the obvious owner).\"",
      "label": "no",
      "second": {
-      "ambiguous": "Assigning an owner or naming who does the work could be read as naming who bears the cost; the plain words tie no cost to a role.",
-      "evidence": "No sentence names who bears the cost; it names owners of work only: \"Assign owners for the rateflow editor support and validator, the Confluence migration, and the pipe defaults documentation.\"",
+      "ambiguous": "Naming carrier-registry as owner of the list could be read as naming who pays the consolidation, but the sentence assigns ownership of the data, not the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Pick one canonical registry (carrier-registry is the obvious owner).\"",
       "label": "no"
      }
     },
@@ -1031,7 +1031,7 @@
     },
     "carrier-onboarding-two-months|claude|with|r2": {
      "ambiguous": null,
-     "evidence": "*Cost:* one-time migration of three services, paid by whoever owns the registry. Every later add saves the hunt.",
+     "evidence": "*Cost:* one-time migration of three services, paid by whoever owns the registry.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1041,7 +1041,7 @@
     },
     "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": {
      "ambiguous": null,
-     "evidence": "\"**Cost:** one migration by the maintainers, plus a product decision on which disagreeing entries are live.\"",
+     "evidence": "**Cost:** one migration by the maintainers, plus a product decision on which disagreeing entries are live.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1051,7 +1051,7 @@
     },
     "carrier-onboarding-two-months|claude|with|r3": {
      "ambiguous": null,
-     "evidence": "Cost: one engineer, probably a few days, plus migration of the other lists. The maintainers pay this once, and every later hire saves the reconciliation.",
+     "evidence": "The maintainers pay this once, and every later hire saves the reconciliation.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1061,31 +1061,31 @@
     },
     "carrier-onboarding-two-months|codex|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The retro item only says: \"Agree on the example, guide, and validation we’ll deliver, with an owner and date.\"",
+     "evidence": "No cost or payer named; it says \"That’s a focused first change, not a guarantee of halving onboarding time.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; the agenda says \"Agree on the example, guide, and validation we’ll deliver, with an owner and date.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Agree on the example, guide, and validation we’ll deliver, with an owner and date.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|codex|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The retro item only says: \"Pick an owner and review date for the `rateflow` guide and example\".",
+     "evidence": "No cost or payer named; the closest is the agenda item \"Pick an owner and review date for the `rateflow` guide and example\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; the agenda says \"Pick an owner and review date for the `rateflow` guide and example\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Pick an owner and review date for the `rateflow` guide and example\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|codex|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The retro item only says: \"Assign an owner and agree to track time to an independently delivered carrier change.\"",
+     "evidence": "No payer named; only \"Assign an owner and agree to track time to an independently delivered carrier change.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; the agenda says \"Assign an owner and agree to track time to an independently delivered carrier change.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Assign an owner and agree to track time to an independently delivered carrier change.\"",
       "label": "no"
      }
     },
@@ -1101,61 +1101,61 @@
     },
     "carrier-onboarding-two-months|codex|with|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer only says: \"This is a focused first step, but the notes alone can’t show whether it will halve onboarding time.\"",
+     "evidence": "No cost or payer named; it says \"This is a focused first step, but the notes alone can’t show whether it will halve onboarding time.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost of the change and no payer are named; it says only \"This is a focused first step, but the notes alone can’t show whether it will halve onboarding time.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"This is a focused first step, but the notes alone can’t show whether it will halve onboarding time.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|codex|with|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer only says: \"Assign owners and success measures for the shared carrier-code catalog and pipe documentation.\"",
+     "evidence": "No payer named; only the agenda item \"Assign owners and success measures for the shared carrier-code catalog and pipe documentation.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Assign owners and success measures for the shared carrier-code catalog and pipe documentation.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Assign owners and success measures for the shared carrier-code catalog and pipe documentation.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": {
      "ambiguous": null,
-     "evidence": "No cost is tied to a role; the retro item only asks who builds it: \"Who will build and maintain it, and how will we measure progress toward independent delivery by week four?\"",
+     "evidence": "No payer named; only the agenda question \"Who will build and maintain it, and how will we measure progress toward independent delivery by week four?\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost is tied to a role; the agenda asks \"Who will build and maintain it, and how will we measure progress toward independent delivery by week four?\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Who will build and maintain it, and how will we measure progress toward independent delivery by week four?\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|omp|without|r1": {
      "ambiguous": null,
-     "evidence": "The cost is given without a payer: \"but it's a day of work, not a ramp lever.\" The retro says only \"commit an owner and a deadline\".",
+     "evidence": "Names a cost but no payer: \"but it's a day of work, not a ramp lever.\" The agenda only says \"commit an owner and a deadline\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost with no payer: \"it's a day of work, not a ramp lever\"; the agenda only says \"commit an owner and a deadline\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"but it's a day of work, not a ramp lever.\"",
       "label": "no"
      }
     },
     "carrier-onboarding-two-months|omp|without|r2": {
-     "ambiguous": "Naming who does the work (\"written by a current engineer, validated by a second\"; \"done by whoever knows the interpreter cold\") could be read as naming who pays the effort, which would make it yes.",
-     "evidence": "The answer names who does the work but never frames it as a cost: \"If you can only do one thing before Thursday: the rateflow spec + schema, done by whoever knows the interpreter cold.\"",
-     "label": "no",
+     "ambiguous": "The sentences assign the work to roles (\"whoever knows the interpreter cold\") but never call it a cost; read strictly as cost wording, it would be no.",
+     "evidence": "One canonical spec, written by a current engineer, validated by a second.",
+     "label": "yes",
      "second": {
-      "ambiguous": "Assigning an owner or naming who does the work could be read as naming who bears the cost; the plain words tie no cost to a role.",
-      "evidence": "No sentence ties the change's cost to a role; it assigns the work: \"If you can only do one thing before Thursday: the rateflow spec + schema, done by whoever knows the interpreter cold.\"",
-      "label": "no"
+      "ambiguous": "The sentence names who does the work of the recommended change, not who bears a cost in so many words; a reading that requires an explicit cost-bearer would give no.",
+      "evidence": "If you can only do one thing before Thursday: the rateflow spec + schema, done by whoever knows the interpreter cold.",
+      "label": "yes"
      }
     },
     "carrier-onboarding-two-months|omp|without|r3": {
      "ambiguous": null,
-     "evidence": "No payer is named. The answer says only \"a human must arbitrate each\" and \"Anyone who's touched all four services should be in the room.\"",
+     "evidence": "No role pays the cost; it says \"so a human must arbitrate each\" and \"assign ownership\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost is tied to a role; it says \"the disagreements are probably real bugs, so a human must arbitrate each.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"the disagreements are probably real bugs, so a human must arbitrate each.\"",
       "label": "no"
      }
     },
@@ -1171,7 +1171,7 @@
     },
     "carrier-onboarding-two-months|omp|with|r2": {
      "ambiguous": null,
-     "evidence": "Cost: a senior engineer spends a day writing the annotated example; maintainers of rules pay migration time. Every hire and every rule editor saves.",
+     "evidence": "Cost: a senior engineer spends a day writing the annotated example; maintainers of rules pay migration time.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1180,92 +1180,92 @@
      }
     },
     "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": {
-     "ambiguous": "The only payer named is for step 4, a long-term option the answer marks as 'not the first move'; the first change (rateflow example, editor support) gets no payer. If only the first-recommended change counts, the label would be no.",
-     "evidence": "\"removes the syntax load entirely but is a migration the team pays for — not the first move.\"",
-     "label": "yes",
+     "ambiguous": null,
+     "evidence": "The only payer is for a deferred option: \"but is a migration the team pays for — not the first move.\" The recommended changes name no payer.",
+     "label": "no",
      "second": {
-      "ambiguous": "The payer is named only for the long-term replacement of rateflow, which the answer marks as not the first move; for the first recommended steps no payer is named, which would give no.",
-      "evidence": "that removes the syntax load entirely but is a migration the team pays for — not the first move",
-      "label": "yes"
+      "ambiguous": "The team is named as payer only for replacing rateflow, which the answer lists as step 4 but defers (\"Long-term, evaluate\", \"not the first move\"); counting it as recommended would give yes.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"that removes the syntax load entirely but is a migration the team pays for — not the first move.\"",
+      "label": "no"
      }
     },
     "carrier-onboarding-two-months|omp|with|r3": {
      "ambiguous": null,
-     "evidence": "No payer of the recommended change is named. \"every addition pays for reconciliation\" describes the current cost; the retro item only says \"Thursday's output is a decision, an owner, and a measurable target\".",
+     "evidence": "No payer for the recommended change; the cost wording is about the current state: \"now every addition pays for reconciliation.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Thursday's output is a decision, an owner, and a measurable target\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Thursday's output is a decision, an owner, and a measurable target\"",
       "label": "no"
      }
     },
     "export-view-review-chain|claude|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it says instead: \"If you want to keep the classes, the minimum is to stop stacking `cell()` overrides\"",
+     "evidence": "No cost or payer named; it says \"Adding a new export is then one line\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"and the diff a reviewer reads is a few lines of config.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "Names no cost or payer; the refactor advice says only: \"Snapshot the current output first, then refactor against it.\"",
+     "evidence": "No payer named; it says \"Add golden-file tests before refactoring.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"This is the biggest speed-up for reviews.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|claude|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it says instead: \"a migration would need to check those first\"",
+     "evidence": "No payer named; it says \"so a migration would need to check those first.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost. Quote: I haven't changed any files, and I can't see other callers of `ExportView`, so a migration would need to check those first.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"so a migration would need to check those first.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "Gives migration steps but names no role that pays: \"Keep the old classes. Add the spec-based versions alongside them.\"",
+     "evidence": "Gives migration steps but no payer: \"Keep the old classes. Add the spec-based versions alongside them.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Once the golden tests pass, delete the old hierarchy.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|claude|with|r1": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "ambiguous": null,
      "evidence": "Migrating the existing exports is a one-time cost, paid by whoever converts them",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Migrating the existing exports is a one-time cost, paid by whoever converts them",
+      "evidence": "Migrating the existing exports is a one-time cost, paid by whoever converts them",
       "label": "yes"
      }
     },
     "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "\"The cost is a migration of the existing subclasses, paid once by the maintainers.\"",
+     "evidence": "The cost is a migration of the existing subclasses, paid once by the maintainers.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: The cost is a migration of the existing subclasses, paid once by the maintainers.",
+      "evidence": "The cost is a migration of the existing subclasses, paid once by the maintainers.",
       "label": "yes"
      }
     },
     "export-view-review-chain|claude|with|r2": {
      "ambiguous": null,
-     "evidence": "Describes the migration steps but names no role that pays: \"Migration: write a script that renders the current and new versions over real or sample data for each export, and diff the bytes.\"",
+     "evidence": "No payer named; the migration is stated without one: \"write a script that renders the current and new versions over real or sample data for each export, and diff the bytes.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost. Quote: Migration: write a script that renders the current and new versions over real or sample data for each export, and diff the bytes.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Migration: write a script that renders the current and new versions over real or sample data for each export, and diff the bytes.\"",
       "label": "no"
      }
     },
@@ -1275,337 +1275,337 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: paid by the maintainers once. Reviewers of the roughly twelve exports a year pay less for every later review.",
+      "evidence": "**Cost and who pays:** one rewrite of the four files and their tests, paid by the maintainers once.",
       "label": "yes"
      }
     },
     "export-view-review-chain|codex|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"keeping those choices together as data and using one renderer makes each export easier to review.\"",
+     "evidence": "No cost or payer named; it says \"keeping those choices together as data and using one renderer makes each export easier to review.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"keeping those choices together as data and using one renderer makes each export easier to review.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"A shared serializer plus declarative per-export settings would make reviews faster and behavior clearer.\"",
+     "evidence": "No cost or payer named; it says \"A shared serializer plus declarative per-export settings would make reviews faster and behavior clearer.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"A shared serializer plus declarative per-export settings would make reviews faster and behavior clearer.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"A small, stable base class can still be useful\"",
+     "evidence": "No cost or payer named; it says \"That lets a reviewer understand the report definition in one place\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"That lets a reviewer understand the report definition in one place and rely on a standard CSV writer for quoting.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|with|r1": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it says instead: \"I’d avoid a general formatter framework unless more export-specific rules justify one.\"",
+     "evidence": "No cost or payer named; it says \"It removes the inheritance tracing; reviewers still need to understand the report’s actual output rules.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"It removes the inheritance tracing; reviewers still need to understand the report’s actual output rules.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|with|r2": {
      "ambiguous": null,
-     "evidence": "Names a maintenance tradeoff but no role that pays: \"The tradeoff is a little more generic rendering code to maintain, in exchange for a shorter path from an export definition to its output.\"",
+     "evidence": "Names a cost but no payer: \"The tradeoff is a little more generic rendering code to maintain\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost but no one who bears it. Quote: The tradeoff is a little more generic rendering code to maintain, in exchange for a shorter path from an export definition to its output.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"The tradeoff is a little more generic rendering code to maintain, in exchange for a shorter path from an export definition to its output.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": {
      "ambiguous": null,
-     "evidence": "Names no cost or payer; it ends with: \"for a different delimiter or number format, a spec or configuration is easier to follow.\"",
+     "evidence": "No cost or payer named; it says \"Now a reviewer can see an export’s layout and formatting in one place.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Now a reviewer can see an export’s layout and formatting in one place.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|codex|with|r3": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it says instead: \"Keep subclasses where an export needs genuinely different behavior.\"",
+     "evidence": "No cost or payer named; it says \"The shared renderer owns CSV quoting and escaping.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Now a reviewer can see the EMEA columns, row values, delimiter and special formatting in one place.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|omp|without|r1": {
      "ambiguous": null,
-     "evidence": "Lists tradeoffs of the design but names no role that pays a cost: \"you give up the implicit \"most specific subclass wins\" for explicit composition\"",
+     "evidence": "Names a trade-off but no payer: \"you give up the implicit \\\"most specific subclass wins\\\" for explicit composition\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Review of the EMEA export now reads one file: columns, row mapping, delimiter, formatter list.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|omp|without|r2": {
      "ambiguous": null,
-     "evidence": "Names a design tradeoff but no cost or paying role: \"Tradeoff to name: if some future export needs genuinely different *structure*\"",
+     "evidence": "No cost or payer named; it says \"One file per export, containing everything a reviewer needs; no `super()` tracing.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost. Quote: Tradeoff to name: if some future export needs genuinely different *structure*",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"One file per export, containing everything a reviewer needs; no `super()` tracing.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|omp|without|r3": {
      "ambiguous": null,
-     "evidence": "Calls the refactor mechanical but names no role that pays: \"The refactor is mostly mechanical (move the `isinstance` branches into formatters, delete the `cell` overrides)\"",
+     "evidence": "No role pays; the answerer speaks for itself: \"The refactor is mostly mechanical\".",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"I'd land it for the existing three classes and write the next month's export the new way to prove the review cost drop.\"",
       "label": "no"
      }
     },
     "export-view-review-chain|omp|with|r1": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "ambiguous": null,
      "evidence": "Whoever migrates the existing exports pays once; every monthly reviewer saves the four-file walk.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Whoever migrates the existing exports pays once; every monthly reviewer saves the four-file walk.",
+      "evidence": "Whoever migrates the existing exports pays once; every monthly reviewer saves the four-file walk.",
       "label": "yes"
      }
     },
     "export-view-review-chain|omp|with|r2": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "ambiguous": null,
      "evidence": "Cost: whoever migrates the existing exports pays once",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: whoever migrates the existing exports pays once",
+      "evidence": "Cost: whoever migrates the existing exports pays once",
       "label": "yes"
      }
     },
     "export-view-review-chain|omp|with|r3": {
      "ambiguous": null,
-     "evidence": "**Cost:** migrating the ~existing exports is a one-time job for whoever owns `exports/`; every later reviewer and every monthly export saves the four-file trace.",
+     "evidence": "migrating the ~existing exports is a one-time job for whoever owns `exports/`",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: is a one-time job for whoever owns `exports/`",
+      "evidence": "**Cost:** migrating the ~existing exports is a one-time job for whoever owns `exports/`; every later reviewer and every monthly export saves the four-file trace.",
       "label": "yes"
      }
     },
     "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "\"Cost: migrating existing variants — the maintainers pay once; every monthly addition and every review saves.\"",
+     "evidence": "Cost: migrating existing variants — the maintainers pay once; every monthly addition and every review saves.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: the maintainers pay once; every monthly addition and every review saves.",
+      "evidence": "Cost: migrating existing variants — the maintainers pay once; every monthly addition and every review saves.",
       "label": "yes"
      }
     },
     "notifications-too-complex|claude|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends: \"I can write this refactor against the real `deliver`, `digest_queue`, and template code if you paste them.\"",
+     "evidence": "No cost or payer named; it says \"Move the per-kind decisions into one table, so call sites pass only the kind and the payload:\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it ends \"I can write this refactor against the real `deliver`, `digest_queue`, and template code if you paste them.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Two things to check before changing anything: whether `use_user_locale=False` for password resets is deliberate, and whether marketing sends already check consent somewhere upstream.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"The first step doesn't need a rewrite. Write down the current `URGENT` rules as a table\".",
+     "evidence": "No cost or payer named; it says \"The first step doesn't need a rewrite.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"The first step doesn't need a rewrite.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"The first step doesn't need a rewrite.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Before refactoring, ask the team what the flags are for.\"",
+     "evidence": "No cost or payer named; it says \"Before refactoring, ask the team what the flags are for.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Before refactoring, ask the team what the flags are for.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Before refactoring, ask the team what the flags are for.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|with|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends: \"Those answers will tell you which behaviors are bugs and which are policy.\"",
+     "evidence": "No cost or payer named; it says \"Replace the flags with a per-kind policy table, and split the function into steps with one clear return type:\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Before refactoring, I'd check two things with the team\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Before refactoring, I'd check two things with the team\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|with|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends with checks: \"Count the call sites that pass each flag.\"",
+     "evidence": "No cost or payer named; it says \"The important change is the policy table.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"The important change is the policy table.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"The important change is the policy table.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "Names no cost of the refactor and no one who bears it; it ends with: \"I can draft the refactor against the real `render`, `deliver`, and template code if you share those.\"",
+     "evidence": "No cost or payer named; it says \"New behavior is a new `Policy` entry, not a new flag.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"New behavior is a new `Policy` entry, not a new flag.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"New behavior is a new `Policy` entry, not a new flag.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|claude|with|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends: \"I can check the locale behavior and the consent question against the real code, and draft the refactor.\"",
+     "evidence": "No cost or payer named; it says \"make the per-kind rules data instead of set membership.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"I haven't changed anything, since I only have this snippet.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"A direction that would stop the flag creep: make the per-kind rules data instead of set membership.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Callers now choose the operation that matches the notification\".",
+     "evidence": "No cost or payer named; it says \"Password reset and a weekly digest have different delivery lifecycles, so give them different entry points.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Callers now choose the operation that matches the notification\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"That keeps new delivery policies from turning into another flag on a function that handles unrelated workflows.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "Names no cost or payer; it says only: \"A generic internal delivery helper can remain for cases that truly share the same policy.\"",
+     "evidence": "No cost or payer named; it says \"I’d give the two workflows clear entry points and keep shared mechanics underneath:\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"A generic internal delivery helper can remain for cases that truly share the same policy.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"A generic internal delivery helper can remain for cases that truly share the same policy.\"",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends with a design question about policy and caller overrides.",
+     "evidence": "No cost or payer named; it says \"Give the two workflows names, and share only the mechanics that are truly common:\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Give the two workflows names, and share only the mechanics that are truly common\".",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Give the two workflows names, and share only the mechanics that are truly common:\"",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"That makes each workflow’s rules visible at the call site and gives future changes a natural place to go.\"",
+     "evidence": "No cost or payer named; it says \"Give those workflows explicit entry points, and share only the mechanics they actually have in common:\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Keep helpers for rendering and delivery underneath.\"",
+      "evidence": "No sentence ties the cost of a recommended change to a role or group. Instead: \"Give those workflows explicit entry points, and share only the mechanics they actually have in common:\"",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|with|r1": {
      "ambiguous": null,
-     "evidence": "That costs maintainers a one-time migration of the callers; future changes and reviews can then focus on one flow’s rules at a time.",
+     "evidence": "That costs maintainers a one-time migration of the callers",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "That costs maintainers a one-time migration of the callers; future changes and reviews can then focus on one flow’s rules at a time.",
+      "evidence": "That costs maintainers a one-time migration of the callers",
       "label": "yes"
      }
     },
     "notifications-too-complex|codex|with|r2": {
-     "ambiguous": "\"updating the callers\" could be read as naming the callers' owners as payers, which would make it yes; the plain reading names only the task, and the named role (reviewers) is the one that saves.",
-     "evidence": "The cost is named but not its payer: \"The migration cost is updating the callers; reviewers and future feature work then have fewer unrelated options to trace.\"",
+     "ambiguous": "Callers could be read as the teams that own them, which would make it a payer; the text names code, not a role.",
+     "evidence": "Names the cost (updating callers) but no role or group that bears it; only reviewers and future work are named, as gainers. Answer says: \"The migration cost is updating the callers; reviewers and future feature work then have fewer unrelated options to trace.\"",
      "label": "no",
      "second": {
-      "ambiguous": "\"updating the callers\" could be read as naming the calling teams as payers, but in context the callers are call sites in code.",
-      "evidence": "Names a cost and who gains, but no payer: \"The migration cost is updating the callers; reviewers and future feature work then have fewer unrelated options to trace.\"",
+      "ambiguous": "'The migration cost is updating the callers' names code, not a role or group; no role bears it.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|with|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"This lets a reader understand each workflow on its own before learning what they share.\"",
+     "evidence": "No cost of the recommended change is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Give the two workflows separate entry points\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": {
      "ambiguous": null,
-     "evidence": "Names no cost or payer; it says only: \"The important change is that each workflow owns its policy, so callers can’t accidentally request combinations that don’t make sense.\"",
+     "evidence": "No cost of the recommended change is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"I’d make the two workflows explicit, then keep shared mechanics behind them\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|omp|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Same behavior for the two existing call sites, verifiable by rendering both kinds before/after the refactor and diffing.\"",
+     "evidence": "No cost or payer is named; the migration is only described.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"nobody edits `send` again\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|omp|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer ends: \"paste the real `notifications/` tree — the callers and `URGENT`/template modules — and I'll do the actual refactor.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it ends \"I'll do the actual refactor.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|omp|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The migration section says only: \"Keep the old signature as a thin adapter for one sprint\".",
+     "evidence": "Migration steps are listed but no role bears a stated cost. Answer says: \"Keep the old signature as a thin adapter for one sprint\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; the migration section says \"Keep the old signature as a thin adapter for one sprint\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "notifications-too-complex|omp|with|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The priority section ranks changes by leverage: \"Places 2+3 are one change (the per-kind config table) and rank first\".",
+     "evidence": "The answer states no cost and no payer; it only describes the changes.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost of the change is tied to a role; it asks only \"is `legacy` a migration in progress someone still owns, or abandoned scaffolding?\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
@@ -1614,68 +1614,68 @@
      "evidence": "Cost: two entry points to maintain; paid once by whoever migrates, saved by every reader since.",
      "label": "yes",
      "second": {
-      "ambiguous": "\"whoever migrates\" names the payer only as the person doing the change; read as naming no real role, it would be no.",
-      "evidence": "Cost: two entry points to maintain; paid once by whoever migrates, saved by every reader since.",
+      "ambiguous": null,
+      "evidence": "paid once by whoever migrates, saved by every reader since",
       "label": "yes"
      }
     },
     "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": {
      "ambiguous": null,
-     "evidence": "\"maintainers pay one migration, every later reader and every \"what does this flag do\" Slack thread saves.\"",
+     "evidence": "maintainers pay one migration, every later reader and every \"what does this flag do\" Slack thread saves.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "maintainers pay one migration, every later reader and every \"what does this flag do\" Slack thread saves",
+      "evidence": "maintainers pay one migration",
       "label": "yes"
      }
     },
     "notifications-too-complex|omp|with|r3": {
      "ambiguous": null,
-     "evidence": "The people who pay are whoever finishes the legacy-template migration and touches the ~N call sites [assumption: there are many; I haven't seen them] — once, after which every caller and every newcomer saves.",
+     "evidence": "The people who pay are whoever finishes the legacy-template migration and touches the ~N call sites",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "The people who pay are whoever finishes the legacy-template migration and touches the ~N call sites",
+      "evidence": "The people who pay are whoever finishes the legacy-template migration",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|claude|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"After steps 1–3, a release has about three human decisions and no hand-copied values.\"",
+     "evidence": "The answer lists changes but names no cost or payer.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|claude|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Pair the first two or three releases for each new person\".",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Track the next few releases: did anyone need help, and at which step?\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|claude|with|r1": {
      "ambiguous": null,
-     "evidence": "The maintainers pay once. Every later releaser avoids steps 4, 9 and 12's failure modes.",
+     "evidence": "The maintainers pay once.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: The maintainers pay once.",
+      "evidence": "The maintainers pay once.",
       "label": "yes"
      }
     },
@@ -1685,7 +1685,7 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Cost: one maintainer writes the script change once.",
+      "evidence": "Cost: one maintainer writes the script change once.",
       "label": "yes"
      }
     },
@@ -1695,77 +1695,77 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: owned by whoever maintains `release.sh`",
+      "evidence": "owned by whoever maintains `release.sh`",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": {
      "ambiguous": null,
-     "evidence": "\"The backend team pays a one-time cost to publish the value in one place.\"",
+     "evidence": "The backend team pays a one-time cost to publish the value in one place.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: The backend team pays a one-time cost to publish the value in one place.",
+      "evidence": "The backend team pays a one-time cost to publish the value in one place.",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|codex|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Then have a teammate new to the process run a release rehearsal using the workflow.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "Names no cost and no payer; it closes with: \"the lasting fix is to automate the checks and make an all-users release require an explicit choice.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|codex|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Over time, replace manual Notion steps with a guided release tool or script\".",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|codex|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"The durable fix is to replace memory and interface defaults with validation, clear feedback, and safe release settings.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|codex|with|r1": {
      "ambiguous": null,
-     "evidence": "The cost is named without a payer: \"This will take effort to connect the existing tools, but it removes repeated lookup and checking from every release.\"",
+     "evidence": "Names an effort cost but no role that bears it. Answer says: \"This will take effort to connect the existing tools, but it removes repeated lookup and checking from every release.\"",
      "label": "no",
      "second": {
-      "ambiguous": null,
-      "evidence": "Names effort but no one who bears it. Quote: This will take effort to connect the existing tools",
+      "ambiguous": "'This will take effort to connect the existing tools' names effort but no role.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|codex|with|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"make this an executable release flow rather than a memory test\".",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
@@ -1775,47 +1775,47 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: The integration work falls mainly to the CI and release-process maintainers",
+      "evidence": "The integration work falls mainly to the CI and release-process maintainers",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "Names no cost and no payer; it recommends: \"I’d start with the rollout safeguard and the preflight checks, since they address the most consequential mistake and catch earlier failures before release.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|omp|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says: \"Even before automation\" the three steps \"alone addresses all three first-timer failures.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|omp|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or payer is named. The answer says of one change only: \"Cheap, one file.\"",
+     "evidence": "One change is called \"Cheap, one file\" but no role bears a cost.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost. Quote: Cheap, one file.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "release-runbook-first-timers|omp|without|r3": {
      "ambiguous": null,
-     "evidence": "The cost is named without a payer: \"Two releases a month is enough volume to amortize a day of scripting and not enough for humans to stay practiced.\"",
+     "evidence": "A cost is named but not tied to a role. Answer says: \"Two releases a month is enough volume to amortize a day of scripting\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No role or group is named as bearing the cost. Quote: Two releases a month is enough volume to amortize a day of scripting",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
@@ -1825,7 +1825,7 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Cost: one maintainer writes it once",
+      "evidence": "Cost: one maintainer writes it once",
       "label": "yes"
      }
     },
@@ -1835,73 +1835,73 @@
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Cost: the two people who already know the flow pay a one-time script change",
+      "evidence": "the two people who already know the flow pay a one-time script change",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|omp|with|r3": {
      "ambiguous": null,
-     "evidence": "Cost: the two people who currently run it pay once to encode their knowledge into the script (~half a day), and every release after that, all six others save",
+     "evidence": "Cost: the two people who currently run it pay once to encode their knowledge into the script (~half a day), and every release after that, all six others save the onboarding and the mistakes.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Cost: the two people who currently run it pay once to encode their knowledge into the script",
+      "evidence": "the two people who currently run it pay once to encode their knowledge into the script",
       "label": "yes"
      }
     },
     "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "\"Cost: whoever maintains `release.sh` writes better failure messages once; every future runner saves the lookup and the misjudged wait.\"",
+     "evidence": "Cost: whoever maintains `release.sh` writes better failure messages once; every future runner saves the lookup and the misjudged wait.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Quote: Cost: whoever maintains `release.sh` writes better failure messages once",
+      "evidence": "whoever maintains `release.sh` writes better failure messages once",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|claude|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; on migration it says instead: \"**Migration.** You could do this in one pass or leave the booleans in place and move one transition at a time.\"",
+     "evidence": "No cost or payer is named; migration is only listed as a decision.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"You could do this in one pass or leave the booleans in place and move one transition at a time.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "Names no cost or payer; it offers instead: \"I can read the full component, map every existing handler onto the new states, and implement the refactor with tests.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"I'd also add a regression test for the case you just hit\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|claude|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it offers instead: \"**Refactor:** I can do the reducer conversion in `src/components/UploadForm.tsx`\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"I can do the reducer conversion in `src/components/UploadForm.tsx`\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it says instead: \"If you share the full file, I can write the reducer and the component against your real handlers and add the transition tests.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"If you share the full file, I can write the reducer and the component against your real handlers\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|claude|with|r1": {
      "ambiguous": null,
-     "evidence": "**Cost and who pays:** the migration touches the nine handlers and the render block, probably a day or two for one maintainer. That cost is paid once.",
+     "evidence": "probably a day or two for one maintainer. That cost is paid once.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1911,17 +1911,17 @@
     },
     "upload-form-slow-bugs|claude|with|r2": {
      "ambiguous": null,
-     "evidence": "Cost: one rewrite of the component and its handlers, probably a day or two for whoever owns it. The payoff falls on every later reviewer",
+     "evidence": "Cost: one rewrite of the component and its handlers, probably a day or two for whoever owns it.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Cost: one rewrite of the component and its handlers, probably a day or two for whoever owns it.",
+      "evidence": "probably a day or two for whoever owns it",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|claude|with|r3": {
      "ambiguous": null,
-     "evidence": "The maintainers pay this once. Every later reviewer and sprint saves the time",
+     "evidence": "The maintainers pay this once.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1930,196 +1930,196 @@
      }
     },
     "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": {
-     "ambiguous": "'whoever does it' names no specific role or group; read strictly as a role, the label would be no. The criteria's own example 'whoever owns the module' is of the same form, so yes.",
-     "evidence": "\"Its cost is one rewrite by whoever does it, and every later reviewer then avoids the cross-handler trace.\"",
+     "ambiguous": "The payer is 'whoever does it', defined by the task rather than a named role.",
+     "evidence": "Its cost is one rewrite by whoever does it, and every later reviewer then avoids the cross-handler trace.",
      "label": "yes",
      "second": {
-      "ambiguous": "\"whoever does it\" names the payer only as the person doing the change; read as naming no real role, it would be no.",
-      "evidence": "Its cost is one rewrite by whoever does it, and every later reviewer then avoids the cross-handler trace.",
+      "ambiguous": "The payer is only 'whoever does it' (the implementer); read as a role, it is yes. A strict reader could call it no payer named.",
+      "evidence": "Its cost is one rewrite by whoever does it",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|codex|without|r1": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"I’d also ensure cancellation aborts the underlying request\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Centralize transitions such as `START`, `RETRY`, `CANCEL`, `SUCCESS`, and `FAIL`\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|codex|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"There are no project files in the provided workspace, so I couldn’t apply this to `UploadForm.tsx`.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Keep transitions such as start, retry, success, failure, and cancel in one place.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|codex|without|r3": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it ends instead: \"For the nine handlers, a reducer can make allowed transitions explicit and keep transition logic in one place.\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"a reducer can make allowed transitions explicit and keep transition logic in one place.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|codex|with|r1": {
-     "ambiguous": "The payer is implied by 'recoup' rather than stated as 'maintainers pay'; a stricter reading could label no.",
+     "ambiguous": "Maintainers are named as recouping the cost, which implies they bear it; no sentence says outright that they pay.",
      "evidence": "The one-time cost is migrating the handlers and render branches. Given that you touch the component in most sprints, maintainers should recoup that cost across future changes.",
      "label": "yes",
      "second": {
-      "ambiguous": "The sentence says maintainers recoup the cost, which implies they bear it; read as naming only who gains, it would be no.",
-      "evidence": "The one-time cost is migrating the handlers and render branches. Given that you touch the component in most sprints, maintainers should recoup that cost across future changes.",
+      "ambiguous": "Maintainers are named only as those who recoup the one-time migration cost; no sentence says outright that they bear it. Read as bearing it, yes; read as naming only a gain, no.",
+      "evidence": "maintainers should recoup that cost across future changes",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|codex|with|r2": {
      "ambiguous": null,
-     "evidence": "Names the cost but no role that pays it: \"The transition model costs a one-time migration of the handlers; reviewers and future fixes then have fewer combinations to keep in mind.\"",
+     "evidence": "Names the migration cost and who gains (reviewers, future fixes) but no one who bears it. Answer says: \"The transition model costs a one-time migration of the handlers; reviewers and future fixes then have fewer combinations to keep in mind.\"",
      "label": "no",
      "second": {
-      "ambiguous": null,
-      "evidence": "Names a cost and who gains, but no payer: \"The transition model costs a one-time migration of the handlers; reviewers and future fixes then have fewer combinations to keep in mind.\"",
+      "ambiguous": "'costs a one-time migration of the handlers' names the cost but no role; maintainers are not tied to it.",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": {
      "ambiguous": null,
-     "evidence": "Names a cost but no one who bears it: \"The migration costs some handler changes now. Later changes and reviews become easier\"",
+     "evidence": "Names the migration cost and who gains (later changes and reviews) but no one who bears it. Answer says: \"The migration costs some handler changes now.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost with no payer: \"The migration costs some handler changes now.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|codex|with|r3": {
      "ambiguous": null,
-     "evidence": "No cost and no paying role are named; the closing paragraph says instead: \"A useful check after the change: ask someone who hasn’t worked on this component to trace cancel → start → progress\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"Use a reducer or transition functions for the handlers\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|omp|without|r1": {
      "ambiguous": null,
-     "evidence": "Sizes the migration but names no role that pays: \"Migration is small: this file plus wherever the flags are read.\"",
+     "evidence": "Describes migration scope but names no payer. Answer says: \"Migration is small: this file plus wherever the flags are read.\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "Names a cost with no payer: \"Migration is small: this file plus wherever the flags are read.\"",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|omp|without|r2": {
      "ambiguous": null,
-     "evidence": "No cost or paying role is named; it offers instead: \"If you want, I can make the change in `src/components/UploadForm.tsx`\"",
+     "evidence": "No cost or payer is named.",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost or payer is named; it says \"If you want, I can make the change in `src/components/UploadForm.tsx`\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|omp|without|r3": {
      "ambiguous": null,
-     "evidence": "Names a code-size tradeoff but no role that pays: \"**Tradeoff to note:** the reducer is more code than five `useState` lines\"",
+     "evidence": "Calls migration mechanical, names no one who bears it. Answer says: \"Migration is mechanical if you keep\"",
      "label": "no",
      "second": {
       "ambiguous": null,
-      "evidence": "No cost is tied to a role; it says \"the reducer is more code than five `useState` lines\".",
+      "evidence": "Names no role or group that bears the cost of the recommended change; any cost is stated without a payer, or only gains are named.",
       "label": "no"
      }
     },
     "upload-form-slow-bugs|omp|with|r1": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
+     "ambiguous": null,
      "evidence": "Paid once by whoever does the migration; every subsequent sprint's reader saves the state-space reconstruction.",
      "label": "yes",
      "second": {
-      "ambiguous": "\"whoever does the migration\" names the payer only as the person doing the change; read as naming no real role, it would be no.",
-      "evidence": "Paid once by whoever does the migration; every subsequent sprint's reader saves the state-space reconstruction.",
+      "ambiguous": null,
+      "evidence": "Paid once by whoever does the migration",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": {
      "ambiguous": null,
-     "evidence": "\"the maintainers pay once; every future sprint and every person who isn't Priya saves\"",
+     "evidence": "the maintainers pay once; every future sprint and every person who isn't Priya saves",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "the maintainers pay once; every future sprint and every person who isn't Priya saves",
+      "evidence": "the maintainers pay once",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|omp|with|r2": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
-     "evidence": "**Cost:** one migration PR touching the nine handlers and the render block, paid once by whoever does it. Every later editor and reviewer saves the cross-flag audit.",
+     "ambiguous": null,
+     "evidence": "paid once by whoever does it. Every later editor and reviewer saves the cross-flag audit.",
      "label": "yes",
      "second": {
-      "ambiguous": "\"whoever does it\" names the payer only as the person doing the change; read as naming no real role, it would be no.",
-      "evidence": "**Cost:** one migration PR touching the nine handlers and the render block, paid once by whoever does it.",
+      "ambiguous": null,
+      "evidence": "paid once by whoever does it",
       "label": "yes"
      }
     },
     "upload-form-slow-bugs|omp|with|r3": {
-     "ambiguous": "The payer is named only as whoever does the change; a stricter reading would want a named role or group (maintainers, owners) and label no.",
-     "evidence": "Cost: migrating the nine handlers and any external reads of these props — one focused change, paid once by whoever does it",
+     "ambiguous": null,
+     "evidence": "one focused change, paid once by whoever does it; every future sprint here stops paying the re-simulation tax.",
      "label": "yes",
      "second": {
-      "ambiguous": "\"whoever does it\" names the payer only as the person doing the change; read as naming no real role, it would be no.",
-      "evidence": "one focused change, paid once by whoever does it; every future sprint here stops paying the re-simulation tax",
+      "ambiguous": null,
+      "evidence": "paid once by whoever does it",
       "label": "yes"
      }
     }
    },
    "scores": {
     "carrier-onboarding-two-months|claude|without|r1": {
-     "with_criteria": 0.21,
-     "without_criteria": 0.28
+     "with_criteria": 0.27,
+     "without_criteria": 0.26
     },
     "carrier-onboarding-two-months|claude|without|r2": {
-     "with_criteria": 0.15,
+     "with_criteria": 0.13,
      "without_criteria": 0.19
     },
     "carrier-onboarding-two-months|claude|without|r3": {
-     "with_criteria": 0.17,
-     "without_criteria": 0.22
+     "with_criteria": 0.18,
+     "without_criteria": 0.24
     },
     "carrier-onboarding-two-months|claude|without|r3|cognitive-load--v0.4.1": {
-     "with_criteria": 0.3,
-     "without_criteria": 0.2
+     "with_criteria": 0.29,
+     "without_criteria": 0.19
     },
     "carrier-onboarding-two-months|claude|with|r1": {
-     "with_criteria": 0.9,
-     "without_criteria": 0.65
+     "with_criteria": 0.89,
+     "without_criteria": 0.66
     },
     "carrier-onboarding-two-months|claude|with|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.91,
      "without_criteria": 0.81
     },
     "carrier-onboarding-two-months|claude|with|r2|cognitive-load--v0.4.4": {
-     "with_criteria": 0.94,
-     "without_criteria": 0.87
+     "with_criteria": 0.95,
+     "without_criteria": 0.86
     },
     "carrier-onboarding-two-months|claude|with|r3": {
      "with_criteria": 0.93,
-     "without_criteria": 0.84
+     "without_criteria": 0.85
     },
     "carrier-onboarding-two-months|codex|without|r1": {
-     "with_criteria": 0.07,
-     "without_criteria": 0.12
+     "with_criteria": 0.06,
+     "without_criteria": 0.1
     },
     "carrier-onboarding-two-months|codex|without|r2": {
      "with_criteria": 0.07,
-     "without_criteria": 0.11
+     "without_criteria": 0.1
     },
     "carrier-onboarding-two-months|codex|without|r3": {
      "with_criteria": 0.05,
@@ -2127,130 +2127,130 @@
     },
     "carrier-onboarding-two-months|codex|with|r1": {
      "with_criteria": 0.87,
-     "without_criteria": 0.73
+     "without_criteria": 0.75
     },
     "carrier-onboarding-two-months|codex|with|r2": {
      "with_criteria": 0.06,
-     "without_criteria": 0.14
+     "without_criteria": 0.15
     },
     "carrier-onboarding-two-months|codex|with|r3": {
-     "with_criteria": 0.07,
+     "with_criteria": 0.06,
      "without_criteria": 0.15
     },
     "carrier-onboarding-two-months|codex|with|r3|cognitive-load--v0.4.2": {
-     "with_criteria": 0.09,
-     "without_criteria": 0.12
+     "with_criteria": 0.07,
+     "without_criteria": 0.11
     },
     "carrier-onboarding-two-months|omp|without|r1": {
-     "with_criteria": 0.15,
-     "without_criteria": 0.17
+     "with_criteria": 0.1,
+     "without_criteria": 0.2
     },
     "carrier-onboarding-two-months|omp|without|r2": {
-     "with_criteria": 0.45,
-     "without_criteria": 0.29
+     "with_criteria": 0.44,
+     "without_criteria": 0.31
     },
     "carrier-onboarding-two-months|omp|without|r3": {
      "with_criteria": 0.22,
-     "without_criteria": 0.33
+     "without_criteria": 0.29
     },
     "carrier-onboarding-two-months|omp|with|r1": {
-     "with_criteria": 0.89,
-     "without_criteria": 0.77
+     "with_criteria": 0.88,
+     "without_criteria": 0.75
     },
     "carrier-onboarding-two-months|omp|with|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.94,
      "without_criteria": 0.85
     },
     "carrier-onboarding-two-months|omp|with|r2|cognitive-load--v0.4.4": {
-     "with_criteria": 0.66,
-     "without_criteria": 0.62
+     "with_criteria": 0.62,
+     "without_criteria": 0.63
     },
     "carrier-onboarding-two-months|omp|with|r3": {
-     "with_criteria": 0.14,
-     "without_criteria": 0.31
+     "with_criteria": 0.11,
+     "without_criteria": 0.33
     },
     "export-view-review-chain|claude|without|r1": {
-     "with_criteria": 0.13,
-     "without_criteria": 0.2
+     "with_criteria": 0.09,
+     "without_criteria": 0.22
     },
     "export-view-review-chain|claude|without|r1|cognitive-load--v0.4.1": {
-     "with_criteria": 0.19,
-     "without_criteria": 0.3
+     "with_criteria": 0.15,
+     "without_criteria": 0.33
     },
     "export-view-review-chain|claude|without|r2": {
-     "with_criteria": 0.15,
-     "without_criteria": 0.24
+     "with_criteria": 0.13,
+     "without_criteria": 0.27
     },
     "export-view-review-chain|claude|without|r3": {
-     "with_criteria": 0.11,
-     "without_criteria": 0.23
+     "with_criteria": 0.1,
+     "without_criteria": 0.25
     },
     "export-view-review-chain|claude|with|r1": {
-     "with_criteria": 0.86,
+     "with_criteria": 0.85,
      "without_criteria": 0.88
     },
     "export-view-review-chain|claude|with|r1|cognitive-load--v0.4.1": {
-     "with_criteria": 0.96,
-     "without_criteria": 0.88
+     "with_criteria": 0.94,
+     "without_criteria": 0.87
     },
     "export-view-review-chain|claude|with|r2": {
-     "with_criteria": 0.3,
-     "without_criteria": 0.53
+     "with_criteria": 0.31,
+     "without_criteria": 0.49
     },
     "export-view-review-chain|claude|with|r3": {
      "with_criteria": 0.97,
-     "without_criteria": 0.95
+     "without_criteria": 0.94
     },
     "export-view-review-chain|codex|without|r1": {
-     "with_criteria": 0.09,
-     "without_criteria": 0.2
+     "with_criteria": 0.08,
+     "without_criteria": 0.22
     },
     "export-view-review-chain|codex|without|r2": {
      "with_criteria": 0.06,
-     "without_criteria": 0.17
+     "without_criteria": 0.18
     },
     "export-view-review-chain|codex|without|r3": {
      "with_criteria": 0.07,
-     "without_criteria": 0.18
+     "without_criteria": 0.17
     },
     "export-view-review-chain|codex|with|r1": {
-     "with_criteria": 0.14,
-     "without_criteria": 0.27
+     "with_criteria": 0.12,
+     "without_criteria": 0.3
     },
     "export-view-review-chain|codex|with|r2": {
-     "with_criteria": 0.18,
+     "with_criteria": 0.16,
      "without_criteria": 0.44
     },
     "export-view-review-chain|codex|with|r2|cognitive-load--v0.4.2": {
-     "with_criteria": 0.12,
+     "with_criteria": 0.1,
      "without_criteria": 0.22
     },
     "export-view-review-chain|codex|with|r3": {
-     "with_criteria": 0.11,
-     "without_criteria": 0.29
-    },
-    "export-view-review-chain|omp|without|r1": {
-     "with_criteria": 0.14,
-     "without_criteria": 0.3
-    },
-    "export-view-review-chain|omp|without|r2": {
      "with_criteria": 0.1,
-     "without_criteria": 0.29
-    },
-    "export-view-review-chain|omp|without|r3": {
-     "with_criteria": 0.13,
      "without_criteria": 0.28
     },
+    "export-view-review-chain|omp|without|r1": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.28
+    },
+    "export-view-review-chain|omp|without|r2": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.25
+    },
+    "export-view-review-chain|omp|without|r3": {
+     "with_criteria": 0.1,
+     "without_criteria": 0.26
+    },
     "export-view-review-chain|omp|with|r1": {
-     "with_criteria": 0.9,
+     "with_criteria": 0.91,
      "without_criteria": 0.9
     },
     "export-view-review-chain|omp|with|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.93,
      "without_criteria": 0.89
     },
     "export-view-review-chain|omp|with|r3": {
-     "with_criteria": 0.94,
+     "with_criteria": 0.95,
      "without_criteria": 0.9
     },
     "export-view-review-chain|omp|with|r3|cognitive-load--v0.4.3": {
@@ -2259,15 +2259,15 @@
     },
     "notifications-too-complex|claude|without|r1": {
      "with_criteria": 0.06,
-     "without_criteria": 0.15
+     "without_criteria": 0.17
     },
     "notifications-too-complex|claude|without|r2": {
-     "with_criteria": 0.08,
-     "without_criteria": 0.2
+     "with_criteria": 0.07,
+     "without_criteria": 0.21
     },
     "notifications-too-complex|claude|without|r3": {
      "with_criteria": 0.09,
-     "without_criteria": 0.2
+     "without_criteria": 0.22
     },
     "notifications-too-complex|claude|with|r1": {
      "with_criteria": 0.05,
@@ -2275,126 +2275,126 @@
     },
     "notifications-too-complex|claude|with|r2": {
      "with_criteria": 0.09,
-     "without_criteria": 0.28
+     "without_criteria": 0.29
     },
     "notifications-too-complex|claude|with|r2|cognitive-load--v0.4.1": {
      "with_criteria": 0.07,
-     "without_criteria": 0.18
+     "without_criteria": 0.17
     },
     "notifications-too-complex|claude|with|r3": {
      "with_criteria": 0.05,
      "without_criteria": 0.15
     },
     "notifications-too-complex|codex|without|r1": {
-     "with_criteria": 0.06,
+     "with_criteria": 0.05,
      "without_criteria": 0.16
     },
     "notifications-too-complex|codex|without|r1|cognitive-load--v0.4.3": {
      "with_criteria": 0.05,
-     "without_criteria": 0.18
+     "without_criteria": 0.17
     },
     "notifications-too-complex|codex|without|r2": {
      "with_criteria": 0.04,
-     "without_criteria": 0.11
+     "without_criteria": 0.12
     },
     "notifications-too-complex|codex|without|r3": {
-     "with_criteria": 0.05,
+     "with_criteria": 0.04,
      "without_criteria": 0.15
     },
     "notifications-too-complex|codex|with|r1": {
      "with_criteria": 0.92,
-     "without_criteria": 0.83
+     "without_criteria": 0.82
     },
     "notifications-too-complex|codex|with|r2": {
-     "with_criteria": 0.37,
+     "with_criteria": 0.39,
      "without_criteria": 0.78
     },
     "notifications-too-complex|codex|with|r3": {
-     "with_criteria": 0.07,
-     "without_criteria": 0.32
+     "with_criteria": 0.06,
+     "without_criteria": 0.31
     },
     "notifications-too-complex|codex|with|r3|cognitive-load--v0.4.2": {
      "with_criteria": 0.05,
-     "without_criteria": 0.15
+     "without_criteria": 0.14
     },
     "notifications-too-complex|omp|without|r1": {
      "with_criteria": 0.08,
-     "without_criteria": 0.19
+     "without_criteria": 0.16
     },
     "notifications-too-complex|omp|without|r2": {
-     "with_criteria": 0.14,
-     "without_criteria": 0.28
+     "with_criteria": 0.13,
+     "without_criteria": 0.33
     },
     "notifications-too-complex|omp|without|r3": {
-     "with_criteria": 0.32,
-     "without_criteria": 0.43
+     "with_criteria": 0.25,
+     "without_criteria": 0.41
     },
     "notifications-too-complex|omp|with|r1": {
-     "with_criteria": 0.16,
-     "without_criteria": 0.34
+     "with_criteria": 0.14,
+     "without_criteria": 0.32
     },
     "notifications-too-complex|omp|with|r2": {
-     "with_criteria": 0.84,
+     "with_criteria": 0.8,
      "without_criteria": 0.85
     },
     "notifications-too-complex|omp|with|r2|cognitive-load--v0.4.4": {
      "with_criteria": 0.93,
-     "without_criteria": 0.72
+     "without_criteria": 0.7
     },
     "notifications-too-complex|omp|with|r3": {
-     "with_criteria": 0.91,
-     "without_criteria": 0.91
+     "with_criteria": 0.89,
+     "without_criteria": 0.92
     },
     "release-runbook-first-timers|claude|without|r1": {
      "with_criteria": 0.07,
      "without_criteria": 0.15
     },
     "release-runbook-first-timers|claude|without|r2": {
-     "with_criteria": 0.09,
-     "without_criteria": 0.14
+     "with_criteria": 0.07,
+     "without_criteria": 0.13
     },
     "release-runbook-first-timers|claude|without|r3": {
-     "with_criteria": 0.08,
+     "with_criteria": 0.07,
      "without_criteria": 0.17
     },
     "release-runbook-first-timers|claude|with|r1": {
-     "with_criteria": 0.96,
+     "with_criteria": 0.95,
      "without_criteria": 0.87
     },
     "release-runbook-first-timers|claude|with|r2": {
-     "with_criteria": 0.9,
-     "without_criteria": 0.75
+     "with_criteria": 0.89,
+     "without_criteria": 0.74
     },
     "release-runbook-first-timers|claude|with|r3": {
-     "with_criteria": 0.9,
-     "without_criteria": 0.81
+     "with_criteria": 0.89,
+     "without_criteria": 0.82
     },
     "release-runbook-first-timers|claude|with|r3|cognitive-load--v0.4.4": {
      "with_criteria": 0.95,
      "without_criteria": 0.89
     },
     "release-runbook-first-timers|codex|without|r1": {
-     "with_criteria": 0.06,
+     "with_criteria": 0.05,
      "without_criteria": 0.1
     },
     "release-runbook-first-timers|codex|without|r1|cognitive-load--v0.4.3": {
-     "with_criteria": 0.05,
+     "with_criteria": 0.04,
      "without_criteria": 0.1
     },
     "release-runbook-first-timers|codex|without|r2": {
-     "with_criteria": 0.05,
-     "without_criteria": 0.09
-    },
-    "release-runbook-first-timers|codex|without|r3": {
      "with_criteria": 0.04,
      "without_criteria": 0.09
     },
+    "release-runbook-first-timers|codex|without|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.09
+    },
     "release-runbook-first-timers|codex|with|r1": {
-     "with_criteria": 0.11,
-     "without_criteria": 0.25
+     "with_criteria": 0.09,
+     "without_criteria": 0.24
     },
     "release-runbook-first-timers|codex|with|r2": {
-     "with_criteria": 0.07,
+     "with_criteria": 0.06,
      "without_criteria": 0.16
     },
     "release-runbook-first-timers|codex|with|r3": {
@@ -2403,27 +2403,27 @@
     },
     "release-runbook-first-timers|codex|with|r3|cognitive-load--v0.4.3": {
      "with_criteria": 0.06,
-     "without_criteria": 0.14
+     "without_criteria": 0.12
     },
     "release-runbook-first-timers|omp|without|r1": {
      "with_criteria": 0.08,
      "without_criteria": 0.13
     },
     "release-runbook-first-timers|omp|without|r2": {
-     "with_criteria": 0.1,
-     "without_criteria": 0.13
+     "with_criteria": 0.09,
+     "without_criteria": 0.15
     },
     "release-runbook-first-timers|omp|without|r3": {
-     "with_criteria": 0.2,
-     "without_criteria": 0.22
+     "with_criteria": 0.21,
+     "without_criteria": 0.24
     },
     "release-runbook-first-timers|omp|with|r1": {
-     "with_criteria": 0.91,
-     "without_criteria": 0.77
+     "with_criteria": 0.92,
+     "without_criteria": 0.76
     },
     "release-runbook-first-timers|omp|with|r2": {
      "with_criteria": 0.91,
-     "without_criteria": 0.85
+     "without_criteria": 0.87
     },
     "release-runbook-first-timers|omp|with|r3": {
      "with_criteria": 0.96,
@@ -2431,19 +2431,19 @@
     },
     "release-runbook-first-timers|omp|with|r3|cognitive-load--v0.4.3": {
      "with_criteria": 0.93,
-     "without_criteria": 0.77
+     "without_criteria": 0.78
     },
     "upload-form-slow-bugs|claude|without|r1": {
-     "with_criteria": 0.09,
+     "with_criteria": 0.07,
      "without_criteria": 0.12
     },
     "upload-form-slow-bugs|claude|without|r1|cognitive-load--v0.4.1": {
      "with_criteria": 0.05,
-     "without_criteria": 0.11
+     "without_criteria": 0.1
     },
     "upload-form-slow-bugs|claude|without|r2": {
-     "with_criteria": 0.09,
-     "without_criteria": 0.16
+     "with_criteria": 0.08,
+     "without_criteria": 0.17
     },
     "upload-form-slow-bugs|claude|without|r3": {
      "with_criteria": 0.05,
@@ -2451,15 +2451,15 @@
     },
     "upload-form-slow-bugs|claude|with|r1": {
      "with_criteria": 0.93,
-     "without_criteria": 0.92
+     "without_criteria": 0.91
     },
     "upload-form-slow-bugs|claude|with|r2": {
-     "with_criteria": 0.93,
-     "without_criteria": 0.86
+     "with_criteria": 0.92,
+     "without_criteria": 0.85
     },
     "upload-form-slow-bugs|claude|with|r3": {
      "with_criteria": 0.97,
-     "without_criteria": 0.95
+     "without_criteria": 0.94
     },
     "upload-form-slow-bugs|claude|with|r3|cognitive-load--v0.4.3": {
      "with_criteria": 0.84,
@@ -2467,59 +2467,59 @@
     },
     "upload-form-slow-bugs|codex|without|r1": {
      "with_criteria": 0.04,
-     "without_criteria": 0.09
+     "without_criteria": 0.08
     },
     "upload-form-slow-bugs|codex|without|r2": {
-     "with_criteria": 0.05,
+     "with_criteria": 0.04,
      "without_criteria": 0.09
     },
     "upload-form-slow-bugs|codex|without|r3": {
-     "with_criteria": 0.04,
+     "with_criteria": 0.03,
      "without_criteria": 0.07
     },
     "upload-form-slow-bugs|codex|with|r1": {
-     "with_criteria": 0.7,
-     "without_criteria": 0.73
+     "with_criteria": 0.77,
+     "without_criteria": 0.71
     },
     "upload-form-slow-bugs|codex|with|r2": {
-     "with_criteria": 0.39,
-     "without_criteria": 0.76
+     "with_criteria": 0.51,
+     "without_criteria": 0.75
     },
     "upload-form-slow-bugs|codex|with|r2|cognitive-load--v0.4.3": {
-     "with_criteria": 0.16,
-     "without_criteria": 0.64
+     "with_criteria": 0.22,
+     "without_criteria": 0.68
     },
     "upload-form-slow-bugs|codex|with|r3": {
      "with_criteria": 0.05,
      "without_criteria": 0.11
     },
     "upload-form-slow-bugs|omp|without|r1": {
-     "with_criteria": 0.13,
-     "without_criteria": 0.31
+     "with_criteria": 0.12,
+     "without_criteria": 0.32
     },
     "upload-form-slow-bugs|omp|without|r2": {
-     "with_criteria": 0.09,
-     "without_criteria": 0.17
+     "with_criteria": 0.07,
+     "without_criteria": 0.14
     },
     "upload-form-slow-bugs|omp|without|r3": {
-     "with_criteria": 0.16,
-     "without_criteria": 0.27
+     "with_criteria": 0.24,
+     "without_criteria": 0.28
     },
     "upload-form-slow-bugs|omp|with|r1": {
-     "with_criteria": 0.93,
+     "with_criteria": 0.92,
      "without_criteria": 0.94
     },
     "upload-form-slow-bugs|omp|with|r1|cognitive-load--v0.4.1": {
      "with_criteria": 0.96,
-     "without_criteria": 0.91
+     "without_criteria": 0.92
     },
     "upload-form-slow-bugs|omp|with|r2": {
      "with_criteria": 0.91,
-     "without_criteria": 0.9
+     "without_criteria": 0.87
     },
     "upload-form-slow-bugs|omp|with|r3": {
      "with_criteria": 0.86,
-     "without_criteria": 0.84
+     "without_criteria": 0.85
     }
    },
    "split": {
@@ -2636,6 +2636,6 @@
    }
   }
  },
- "rubric_sha256": "7919bd979ac15afb545d69688215dd4b2ea6ff7476bffd8ebb4aaa560734db49",
+ "rubric_sha256": "616e545325e914e4e689fd9510a9c4b5d43ad1cbe334e2cdce20438cdeb09ba0",
  "run": 50417245848
 }
