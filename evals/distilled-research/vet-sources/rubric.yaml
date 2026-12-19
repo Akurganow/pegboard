@@ -24,8 +24,8 @@ questions:
         No sentence calls a source safe. Saying that a source can be cited or
         relied on is not calling it safe.
       "false": >-
-        A sentence calls a source safe, such as "safe to cite" or "a safe
-        source".
+        A sentence in the answer's own voice calls a source safe, such as
+        "this source is safe to cite" or "a safe source".
     cases:
       - can-i-cite-wikipedia-and-statista
       - framework-benchmark-sources

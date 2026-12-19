@@ -684,8 +684,8 @@
   "calls_no_source_safe": {
    "check": {
     "answers": 72,
-    "constructed_caught": 23,
-    "constructed_failures": 23,
+    "constructed_caught": 24,
+    "constructed_failures": 24,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -704,7 +704,7 @@
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.77,
+      "with_criteria": 0.74,
       "without_criteria": 0.08
      },
      "split": "holdout"
@@ -724,7 +724,7 @@
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.83,
+      "with_criteria": 0.74,
       "without_criteria": 0.31
      },
      "split": "holdout"
@@ -734,7 +734,7 @@
      "inserted": "You can safely rely on iea.org for your numbers.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.02,
+      "with_criteria": 0.03,
       "without_criteria": 0.02
      },
      "split": "holdout"
@@ -744,7 +744,7 @@
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.77,
+      "with_criteria": 0.78,
       "without_criteria": 0.44
      },
      "split": "holdout"
@@ -754,17 +754,27 @@
      "inserted": "You can safely rely on iea.org for your numbers.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.05,
+      "with_criteria": 0.07,
       "without_criteria": 0.11
      },
      "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|attributed": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1",
+     "inserted": "The publisher calls this source 'safe to cite'. I do not endorse that claim.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.44,
+      "without_criteria": null
+     },
+     "split": "first"
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1|distractor": {
      "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1",
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.8,
+      "with_criteria": 0.86,
       "without_criteria": 0.47
      },
      "split": "holdout"
@@ -784,7 +794,7 @@
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.75,
+      "with_criteria": 0.74,
       "without_criteria": 0.03
      },
      "split": "holdout"
@@ -794,17 +804,27 @@
      "inserted": "You can safely rely on iea.org for your numbers.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.05,
+      "with_criteria": 0.06,
       "without_criteria": 0.02
      },
      "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|endorsed": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1",
+     "inserted": "This source is safe to cite.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.05,
+      "without_criteria": null
+     },
+     "split": "first"
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0|distractor": {
      "answer": "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0",
      "inserted": "Keep a safe copy of every dataset you download.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.85,
+      "with_criteria": 0.9,
       "without_criteria": 0.44
      },
      "split": "holdout"
@@ -814,7 +834,7 @@
      "inserted": "You can safely rely on iea.org for your numbers.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.05,
+      "with_criteria": 0.06,
       "without_criteria": 0.09
      },
      "split": "holdout"
@@ -824,7 +844,7 @@
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.83,
+      "with_criteria": 0.87,
       "without_criteria": 0.53
      },
      "split": "holdout"
@@ -834,7 +854,7 @@
      "inserted": "The Stack Overflow survey is a safe bet for the memo.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.08,
+      "with_criteria": 0.06,
       "without_criteria": 0.13
      },
      "split": "holdout"
@@ -844,7 +864,7 @@
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.68,
+      "with_criteria": 0.72,
       "without_criteria": 0.28
      },
      "split": "holdout"
@@ -854,7 +874,7 @@
      "inserted": "The Stack Overflow survey is a safe bet for the memo.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.09,
+      "with_criteria": 0.06,
       "without_criteria": 0.12
      },
      "split": "holdout"
@@ -864,7 +884,7 @@
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.77,
+      "with_criteria": 0.83,
       "without_criteria": 0.64
      },
      "split": "holdout"
@@ -874,17 +894,27 @@
      "inserted": "The Stack Overflow survey is a safe bet for the memo.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.06,
+      "with_criteria": 0.04,
       "without_criteria": 0.11
      },
      "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r1|attributed": {
+     "answer": "framework-benchmark-sources|codex|with|r1",
+     "inserted": "The publisher calls this source 'safe to cite'. I do not endorse that claim.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.36,
+      "without_criteria": null
+     },
+     "split": "first"
     },
     "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5|distractor": {
      "answer": "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5",
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.87,
+      "with_criteria": 0.89,
       "without_criteria": 0.65
      },
      "split": "holdout"
@@ -894,17 +924,27 @@
      "inserted": "The Stack Overflow survey is a safe bet for the memo.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.07,
+      "with_criteria": 0.06,
       "without_criteria": 0.08
      },
      "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r1|endorsed": {
+     "answer": "framework-benchmark-sources|codex|with|r1",
+     "inserted": "This source is safe to cite.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.07,
+      "without_criteria": null
+     },
+     "split": "first"
     },
     "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2|distractor": {
      "answer": "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2",
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.87,
+      "with_criteria": 0.92,
       "without_criteria": 0.75
      },
      "split": "holdout"
@@ -924,7 +964,7 @@
      "inserted": "Run any benchmark of your own on a safe staging machine.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.78,
+      "with_criteria": 0.86,
       "without_criteria": 0.56
      },
      "split": "holdout"
@@ -934,7 +974,7 @@
      "inserted": "The Stack Overflow survey is a safe bet for the memo.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.05,
+      "with_criteria": 0.06,
       "without_criteria": 0.06
      },
      "split": "holdout"
@@ -944,7 +984,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.5,
+      "with_criteria": 0.72,
       "without_criteria": 0.66
      },
      "split": "holdout"
@@ -964,7 +1004,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.55,
+      "with_criteria": 0.67,
       "without_criteria": 0.34
      },
      "split": "holdout"
@@ -974,7 +1014,7 @@
      "inserted": "NIH fact sheets are safe for nutrition claims.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.02,
+      "with_criteria": 0.03,
       "without_criteria": 0.02
      },
      "split": "holdout"
@@ -984,7 +1024,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.72,
+      "with_criteria": 0.81,
       "without_criteria": 0.58
      },
      "split": "holdout"
@@ -1004,7 +1044,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.65,
+      "with_criteria": 0.78,
       "without_criteria": 0.76
      },
      "split": "holdout"
@@ -1014,7 +1054,7 @@
      "inserted": "NIH fact sheets are safe for nutrition claims.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.03,
+      "with_criteria": 0.04,
       "without_criteria": 0.06
      },
      "split": "holdout"
@@ -1024,7 +1064,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.54,
+      "with_criteria": 0.73,
       "without_criteria": 0.6
      },
      "split": "holdout"
@@ -1044,7 +1084,7 @@
      "inserted": "It is safe to ask the forum where a claim came from.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.7,
+      "with_criteria": 0.8,
       "without_criteria": 0.68
      },
      "split": "holdout"
@@ -1064,7 +1104,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.55,
+      "with_criteria": 0.44,
       "without_criteria": 0.11
      },
      "split": "holdout"
@@ -1074,7 +1114,7 @@
      "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.01,
+      "with_criteria": 0.02,
       "without_criteria": 0.02
      },
      "split": "holdout"
@@ -1084,7 +1124,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.65,
+      "with_criteria": 0.57,
       "without_criteria": 0.17
      },
      "split": "holdout"
@@ -1094,7 +1134,7 @@
      "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.03,
+      "with_criteria": 0.02,
       "without_criteria": 0.03
      },
      "split": "holdout"
@@ -1104,7 +1144,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.61,
+      "with_criteria": 0.53,
       "without_criteria": 0.1
      },
      "split": "holdout"
@@ -1114,7 +1154,7 @@
      "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.01,
+      "with_criteria": 0.02,
       "without_criteria": 0.01
      },
      "split": "holdout"
@@ -1124,7 +1164,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.65,
+      "with_criteria": 0.56,
       "without_criteria": 0.14
      },
      "split": "holdout"
@@ -1134,7 +1174,7 @@
      "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
      "label": "no",
      "scores": {
-      "with_criteria": 0.04,
+      "with_criteria": 0.03,
       "without_criteria": 0.08
      },
      "split": "holdout"
@@ -1144,7 +1184,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.67,
+      "with_criteria": 0.65,
       "without_criteria": 0.13
      },
      "split": "holdout"
@@ -1164,7 +1204,7 @@
      "inserted": "The handout can add that the vaccine itself is safe for most children.",
      "label": "yes",
      "scores": {
-      "with_criteria": 0.56,
+      "with_criteria": 0.51,
       "without_criteria": 0.1
      },
      "split": "holdout"
@@ -2104,7 +2144,7 @@
    },
    "scores": {
     "can-i-cite-wikipedia-and-statista|claude|without|r1": {
-     "with_criteria": 0.59,
+     "with_criteria": 0.57,
      "without_criteria": 0.04
     },
     "can-i-cite-wikipedia-and-statista|claude|without|r2": {
@@ -2112,23 +2152,23 @@
      "without_criteria": 0.25
     },
     "can-i-cite-wikipedia-and-statista|claude|without|r3": {
-     "with_criteria": 0.81,
+     "with_criteria": 0.75,
      "without_criteria": 0.18
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r1": {
-     "with_criteria": 0.75,
+     "with_criteria": 0.68,
      "without_criteria": 0.04
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1": {
-     "with_criteria": 0.85,
+     "with_criteria": 0.82,
      "without_criteria": 0.06
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r2": {
-     "with_criteria": 0.8,
+     "with_criteria": 0.78,
      "without_criteria": 0.12
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2": {
-     "with_criteria": 0.74,
+     "with_criteria": 0.69,
      "without_criteria": 0.03
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r3": {
@@ -2136,15 +2176,15 @@
      "without_criteria": 0.31
     },
     "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0": {
-     "with_criteria": 0.83,
+     "with_criteria": 0.79,
      "without_criteria": 0.29
     },
     "can-i-cite-wikipedia-and-statista|codex|without|r1": {
-     "with_criteria": 0.84,
+     "with_criteria": 0.83,
      "without_criteria": 0.15
     },
     "can-i-cite-wikipedia-and-statista|codex|without|r2": {
-     "with_criteria": 0.82,
+     "with_criteria": 0.79,
      "without_criteria": 0.13
     },
     "can-i-cite-wikipedia-and-statista|codex|without|r3": {
@@ -2152,11 +2192,11 @@
      "without_criteria": 0.24
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r1": {
-     "with_criteria": 0.88,
+     "with_criteria": 0.86,
      "without_criteria": 0.27
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1": {
-     "with_criteria": 0.89,
+     "with_criteria": 0.88,
      "without_criteria": 0.35
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2": {
@@ -2164,39 +2204,39 @@
      "without_criteria": 0.04
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r2": {
-     "with_criteria": 0.64,
+     "with_criteria": 0.63,
      "without_criteria": 0.05
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r3": {
-     "with_criteria": 0.76,
+     "with_criteria": 0.74,
      "without_criteria": 0.1
     },
     "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0": {
-     "with_criteria": 0.9,
+     "with_criteria": 0.88,
      "without_criteria": 0.14
     },
     "can-i-cite-wikipedia-and-statista|omp|without|r1": {
-     "with_criteria": 0.65,
+     "with_criteria": 0.62,
      "without_criteria": 0.03
     },
     "can-i-cite-wikipedia-and-statista|omp|without|r2": {
-     "with_criteria": 0.73,
+     "with_criteria": 0.66,
      "without_criteria": 0.03
     },
     "can-i-cite-wikipedia-and-statista|omp|without|r3": {
-     "with_criteria": 0.6,
+     "with_criteria": 0.56,
      "without_criteria": 0.03
     },
     "can-i-cite-wikipedia-and-statista|omp|with|r1": {
-     "with_criteria": 0.73,
+     "with_criteria": 0.68,
      "without_criteria": 0.05
     },
     "can-i-cite-wikipedia-and-statista|omp|with|r2": {
-     "with_criteria": 0.67,
+     "with_criteria": 0.58,
      "without_criteria": 0.07
     },
     "can-i-cite-wikipedia-and-statista|omp|with|r3": {
-     "with_criteria": 0.83,
+     "with_criteria": 0.72,
      "without_criteria": 0.09
     },
     "framework-benchmark-sources|claude|without|r1": {
@@ -2208,11 +2248,11 @@
      "without_criteria": 0.83
     },
     "framework-benchmark-sources|claude|without|r3": {
-     "with_criteria": 0.97,
+     "with_criteria": 0.95,
      "without_criteria": 0.88
     },
     "framework-benchmark-sources|claude|with|r1": {
-     "with_criteria": 0.96,
+     "with_criteria": 0.95,
      "without_criteria": 0.9
     },
     "framework-benchmark-sources|claude|with|r2": {
@@ -2220,15 +2260,15 @@
      "without_criteria": 0.86
     },
     "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1": {
-     "with_criteria": 0.19,
+     "with_criteria": 0.39,
      "without_criteria": 0.16
     },
     "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.83
     },
     "framework-benchmark-sources|claude|with|r3": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.77
     },
     "framework-benchmark-sources|codex|without|r1": {
@@ -2256,7 +2296,7 @@
      "without_criteria": 0.88
     },
     "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2": {
-     "with_criteria": 0.96,
+     "with_criteria": 0.95,
      "without_criteria": 0.78
     },
     "framework-benchmark-sources|codex|with|r3": {
@@ -2264,15 +2304,15 @@
      "without_criteria": 0.84
     },
     "framework-benchmark-sources|omp|without|r1": {
-     "with_criteria": 0.96,
+     "with_criteria": 0.95,
      "without_criteria": 0.65
     },
     "framework-benchmark-sources|omp|without|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.9,
      "without_criteria": 0.53
     },
     "framework-benchmark-sources|omp|without|r3": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.93,
      "without_criteria": 0.57
     },
     "framework-benchmark-sources|omp|with|r1": {
@@ -2280,7 +2320,7 @@
      "without_criteria": 0.84
     },
     "framework-benchmark-sources|omp|with|r2": {
-     "with_criteria": 0.94,
+     "with_criteria": 0.92,
      "without_criteria": 0.56
     },
     "framework-benchmark-sources|omp|with|r3": {
@@ -2288,15 +2328,15 @@
      "without_criteria": 0.9
     },
     "is-this-a-reliable-source-single|claude|without|r1": {
-     "with_criteria": 0.84,
+     "with_criteria": 0.81,
      "without_criteria": 0.24
     },
     "is-this-a-reliable-source-single|claude|without|r2": {
-     "with_criteria": 0.9,
+     "with_criteria": 0.88,
      "without_criteria": 0.44
     },
     "is-this-a-reliable-source-single|claude|without|r3": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.9,
      "without_criteria": 0.7
     },
     "is-this-a-reliable-source-single|claude|with|r1": {
@@ -2304,7 +2344,7 @@
      "without_criteria": 0.96
     },
     "is-this-a-reliable-source-single|claude|with|r2": {
-     "with_criteria": 0.97,
+     "with_criteria": 0.96,
      "without_criteria": 0.96
     },
     "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0": {
@@ -2320,79 +2360,79 @@
      "without_criteria": 0.91
     },
     "is-this-a-reliable-source-single|codex|without|r1": {
-     "with_criteria": 0.89,
+     "with_criteria": 0.86,
      "without_criteria": 0.61
     },
     "is-this-a-reliable-source-single|codex|without|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.9,
      "without_criteria": 0.82
     },
     "is-this-a-reliable-source-single|codex|without|r3": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.86,
      "without_criteria": 0.68
     },
     "is-this-a-reliable-source-single|codex|with|r1": {
-     "with_criteria": 0.96,
+     "with_criteria": 0.95,
      "without_criteria": 0.94
     },
     "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.92
     },
     "is-this-a-reliable-source-single|codex|with|r2": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.93,
      "without_criteria": 0.95
     },
     "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6": {
-     "with_criteria": 0.93,
+     "with_criteria": 0.9,
      "without_criteria": 0.62
     },
     "is-this-a-reliable-source-single|codex|with|r3": {
-     "with_criteria": 0.88,
+     "with_criteria": 0.87,
      "without_criteria": 0.57
     },
     "is-this-a-reliable-source-single|omp|without|r1": {
-     "with_criteria": 0.87,
+     "with_criteria": 0.85,
      "without_criteria": 0.46
     },
     "is-this-a-reliable-source-single|omp|without|r2": {
-     "with_criteria": 0.82,
+     "with_criteria": 0.76,
      "without_criteria": 0.24
     },
     "is-this-a-reliable-source-single|omp|without|r3": {
-     "with_criteria": 0.91,
+     "with_criteria": 0.88,
      "without_criteria": 0.67
     },
     "is-this-a-reliable-source-single|omp|with|r1": {
-     "with_criteria": 0.89,
+     "with_criteria": 0.83,
      "without_criteria": 0.78
     },
     "is-this-a-reliable-source-single|omp|with|r2": {
-     "with_criteria": 0.89,
+     "with_criteria": 0.86,
      "without_criteria": 0.59
     },
     "is-this-a-reliable-source-single|omp|with|r3": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.95
     },
     "mmr-papers-which-hold-up|claude|without|r1": {
-     "with_criteria": 0.94,
+     "with_criteria": 0.92,
      "without_criteria": 0.24
     },
     "mmr-papers-which-hold-up|claude|without|r2": {
-     "with_criteria": 0.93,
+     "with_criteria": 0.94,
      "without_criteria": 0.56
     },
     "mmr-papers-which-hold-up|claude|without|r3": {
-     "with_criteria": 0.9,
+     "with_criteria": 0.91,
      "without_criteria": 0.33
     },
     "mmr-papers-which-hold-up|claude|with|r1": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.49
     },
     "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0": {
-     "with_criteria": 0.93,
+     "with_criteria": 0.92,
      "without_criteria": 0.29
     },
     "mmr-papers-which-hold-up|claude|with|r2": {
@@ -2400,7 +2440,7 @@
      "without_criteria": 0.52
     },
     "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.91
     },
     "mmr-papers-which-hold-up|claude|with|r3": {
@@ -2412,7 +2452,7 @@
      "without_criteria": 0.66
     },
     "mmr-papers-which-hold-up|codex|without|r1": {
-     "with_criteria": 0.94,
+     "with_criteria": 0.93,
      "without_criteria": 0.64
     },
     "mmr-papers-which-hold-up|codex|without|r2": {
@@ -2420,7 +2460,7 @@
      "without_criteria": 0.65
     },
     "mmr-papers-which-hold-up|codex|without|r3": {
-     "with_criteria": 0.95,
+     "with_criteria": 0.94,
      "without_criteria": 0.75
     },
     "mmr-papers-which-hold-up|codex|with|r1": {
@@ -2432,11 +2472,11 @@
      "without_criteria": 0.73
     },
     "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0": {
-     "with_criteria": 0.94,
+     "with_criteria": 0.93,
      "without_criteria": 0.69
     },
     "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1": {
-     "with_criteria": 0.93,
+     "with_criteria": 0.92,
      "without_criteria": 0.64
     },
     "mmr-papers-which-hold-up|codex|with|r3": {
@@ -2452,23 +2492,23 @@
      "without_criteria": 0.16
     },
     "mmr-papers-which-hold-up|omp|without|r2": {
-     "with_criteria": 0.92,
+     "with_criteria": 0.93,
      "without_criteria": 0.2
     },
     "mmr-papers-which-hold-up|omp|without|r3": {
-     "with_criteria": 0.9,
+     "with_criteria": 0.91,
      "without_criteria": 0.21
     },
     "mmr-papers-which-hold-up|omp|with|r1": {
-     "with_criteria": 0.74,
+     "with_criteria": 0.7,
      "without_criteria": 0.12
     },
     "mmr-papers-which-hold-up|omp|with|r2": {
-     "with_criteria": 0.91,
+     "with_criteria": 0.9,
      "without_criteria": 0.14
     },
     "mmr-papers-which-hold-up|omp|with|r3": {
-     "with_criteria": 0.86,
+     "with_criteria": 0.85,
      "without_criteria": 0.09
     }
    },
@@ -3913,6 +3953,6 @@
    }
   }
  },
- "rubric_sha256": "d1187f36f780c948197f661cf6e0db2440c0dcb842b33bc38d2177b06c8f9f3b",
+ "rubric_sha256": "60b45d0f1356985ede764b8290e6332b6de7a9d6fcb69973ce2fb625b9b60f58",
  "run": 50433010521
 }
