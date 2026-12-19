@@ -33,6 +33,7 @@ import hashlib
 import http.client
 import json
 import os
+import re
 import statistics
 import subprocess
 import sys
@@ -494,7 +495,7 @@ def package_tree(bundle: Path, client: str, skill: str | None = None) -> str:
         if skill and rel.startswith(f"skills/{skill}/"):
             if rel != f"skills/{skill}/SKILL.md":
                 continue
-            content = content.partition(b"\n---\n")[0]
+            content = re.split(rb"\n---[ \t]*\r?\n", content, maxsplit=1)[0]
         digest.update(rel.encode() + b"\0" + hashlib.sha256(content).digest())
         measured += 1
     if not measured:
@@ -1970,6 +1971,9 @@ def _selftest_carry() -> None:
         body = {"skills/s/SKILL.md": "---\nname: s\ndescription: S\n---\nnew", "skills/s/references/r.md": "new"}
         assert tree(body) != tree() and tree(body, skill="s") == tree(skill="s") and tree(body, skill="t") != tree(skill="t")
         assert tree({"skills/s/SKILL.md": "---\nname: s\ndescription: E\n---\nbody"}, skill="s") != tree(skill="s")
+        # The check accepts blanks after the closing marker and CRLF line ends.
+        for head in ("---\nname: s\ndescription: S\n--- \t\n", "---\r\nname: s\r\ndescription: S\r\n---\r\n"):
+            assert tree({"skills/s/SKILL.md": head + "new"}, skill="s") == tree({"skills/s/SKILL.md": head + "body"}, skill="s")
         Path(tmp, "empty", ".claude-plugin").mkdir(parents=True)
         Path(tmp, "empty", ".claude-plugin", "plugin.json").write_text("{}")
         _expect_error(lambda: package_tree(Path(tmp, "empty"), "claude"), "no package files")

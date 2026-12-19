@@ -396,7 +396,7 @@ A session with the package adds what its client shows the model from the package
 The tree covers every skill, because the description of each competes for the prompt and a sibling's body can hand the request over.
 A near-miss or held-out session measures only whether the skill loaded, and a client picks a skill by its name and description before it reads the body.
 So the tree of such a session keeps the measured skill's front matter and leaves out its body and references.
-A release that changed only a README or a manifest's display keys therefore reruns only the sessions that failed in the last run.
+A release that changed only a README or a manifest's display keys therefore changes no session's inputs.
 An edit to a skill's body reruns the graded sessions with the package of every skill in its package, and the near-miss and held-out sessions of its siblings.
 The sessions without the package rerun when their prompt or the client command changes, or when the last run's session failed.
 When the fresh sessions ran on another model than the copied ones, the copied ones run again, so a record holds one model.
