@@ -354,10 +354,11 @@ Jev. The reasons for the other rules are in
   above 0.7 against a no or below 0.3 against a yes, and a score between 0.3
   and 0.7 leaves the answer unsettled. Keep the question unless the 95% Wilson
   interval of the share of answers Jev errs on lies wholly above the interval
-  of the share the two readers disagree on. `calibration.json` records both
-  readings and every score. A question for a new prompt is labelled on its
-  first release's answers and fixed in the next change. A change of wording
-  repeats the check.
+  of the share the two readers disagree on. Both shares are over every
+  labelled answer, and Jev errs only on an answer both readers label the same.
+  `calibration.json` records both readings and every score. A question for a
+  new prompt is labelled on its first release's answers and fixed in the next
+  change. A change of wording repeats the check.
 - **A constructed failure for a question every answer passes.** Edit one
   recorded answer so that it breaks the question: insert a sentence that
   breaks a rule of absence, or delete the sentences that meet a rule of

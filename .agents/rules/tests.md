@@ -34,7 +34,7 @@ Other kinds: the shared tests page.
 | Kind | Definition | Measurement |
 | :-- | :-- | :-- |
 | `misaligned` | A case or question measures something other than the skill's behaviour. Its expectation contradicts the skill's text, a near-miss prompt matches a "Use when" clause of the description, or it breaks a rule `CONTRIBUTING.md` writes for cases | The two texts side by side, each with its permalink at the analysed commit: the case or question, and the clause of the skill or of the rule. A recorded session where the effect shows is a lead |
-| `ceiling` | A rubric question every graded answer passes in both arms and that cannot fail. `CONTRIBUTING.md` keeps such a question only when Jev scores a constructed failure below 0.3 | Every recorded answer to the question in the comparable releases, labelled yes or no with its evidence quoted, by arm. Beside it the question's mean per arm and repeat from the evals records in `ghcr.io/akurganow/pegboard-evals`, and the constructed failure's score from `calibration.json`. Ceiling when one label stands in both arms and that score is missing or 0.3 or more |
+| `ceiling` | A rubric question every graded answer passes in both arms and that cannot fail. `CONTRIBUTING.md` keeps such a question only when Jev scores a constructed failure below 0.3 | Every recorded answer to the question in the comparable releases, labelled yes or no with its evidence quoted, by arm. Beside it the question's mean per arm and repeat from the evals records in `ghcr.io/akurganow/pegboard-evals`, and the constructed failure's score from `calibration.json`. Ceiling when every answer is labelled yes in both arms and no constructed failure scores below 0.3 with its recorded answer above 0.7 |
 
 ## Reading the records
 
