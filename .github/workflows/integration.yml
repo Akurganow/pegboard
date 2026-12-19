@@ -220,9 +220,8 @@ jobs:
             bash "$HERMES_HOME/hermes-agent/scripts/install.sh" --stage "$stage" --hermes-home "$HERMES_HOME"
           done
 
-      # `hermes --version` prints `local <short commit>` for the checkout.
-      # A here-string, not a pipe: grep -q exits on the first match, and
-      # pipefail would report the writer's broken pipe as a failure.
+      # In a depth-one clone `hermes --version` names no commit, so the Hermes
+      # check compares the checkout's HEAD with the pinned commit.
       - &client-version
         name: Check the client version
         env:
@@ -233,9 +232,9 @@ jobs:
             codex) codex --version ;;
             omp) omp --version ;;
             hermes)
-              version=$(hermes --version)
-              printf '%s\n' "$version"
-              grep -qF "local ${COMMIT:0:8}" <<<"$version" ;;
+              hermes --version
+              head=$(git -C "$HERMES_HOME/hermes-agent" rev-parse HEAD)
+              [ "$head" = "$COMMIT" ] || { echo "::error::Hermes is checked out at $head, not at the pinned $COMMIT."; exit 1; } ;;
           esac
 
       # After the version check, so a client that does not run is never saved,
