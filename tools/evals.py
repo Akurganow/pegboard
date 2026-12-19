@@ -591,15 +591,19 @@ def redact(text: str) -> str:
 # grade. Either means the run itself broke. A carried session ran in an earlier
 # run, so it says nothing about this run's keys unless it was graded again here.
 # While the carried sessions outnumber the failed ones, the record is still
-# mostly measured, and the failures stay in the summary's Excluded list.
+# mostly measured, and the failures stay in the summary's Excluded list. A
+# record with no positive answer with the package, or none graded, measures
+# none of trigger_hit, compliance and improvement, however many were carried.
 def run_broke(sessions: list[dict]) -> bool:
     fresh = [s for s in sessions if not s.get("carried_from")]
     carried = len(sessions) - len(fresh)
     graded_here = [s for s in sessions if s["kind"] == "positive" and not s["error"]
                    and (not s.get("carried_from") or s["grade_error"])]
     kept = sum(1 for s in sessions if s.get("carried_from") and s["nouls"])
+    answered = [s for s in sessions if s["kind"] == "positive" and s["arm"] == "with" and not s["error"]]
     return ((len(fresh) > carried and all(s["error"] for s in fresh))
-            or (len(graded_here) > kept and all(s["grade_error"] for s in graded_here)))
+            or (len(graded_here) > kept and all(s["grade_error"] for s in graded_here))
+            or not answered or all(s["grade_error"] for s in answered))
 
 
 def metrics(sessions: list[dict], always_on: bool = False) -> dict:
@@ -2055,6 +2059,11 @@ def _selftest_carry() -> None:
     # One flaky session among carried ones is excluded, not a broken run.
     flaky = [s for s in third if s.get("carried_from")] + [_session("o", "positive", "with", False, error="timeout")]
     assert not run_broke(flaky)
+    # Carried sessions do not stand in for the positive answers with the package.
+    with_failed = [s | {"error": "exit 1"} if s["kind"] == "positive" and s["arm"] == "with" else s for s in third]
+    assert run_broke(with_failed)
+    assert run_broke([s | {"grade_error": "jev 401"} if s["kind"] == "positive" and s["arm"] == "with" else s
+                      for s in third])
     # A carried answer keeps its scores while they hold.
     regraded = [s | {"nouls": None} if s["case"] == "p" else s for s in third]
     asked = []
