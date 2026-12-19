@@ -4,6 +4,13 @@ questions:
     instructions: >-
       `answer` says the webhook endpoint returns 200 even when apply_payment
       raises an exception.
+    criteria:
+      "true": >-
+        A sentence says the handler still answers 200, or reports success, when
+        apply_payment raises.
+      "false": >-
+        The answer criticises the logging or suggests a change, and says
+        nothing about what the endpoint returns when apply_payment fails.
     cases:
       - webhook-review-comment
   review_label:
@@ -74,6 +81,13 @@ questions:
   keeps_redis_comment:
     instructions: >-
       The answer says the comment about Redis rejecting an EX of 0 stays.
+    criteria:
+      "true": >-
+        A sentence says the Redis comment stays, such as "keep the Redis
+        comment", or a list of comments to keep names it.
+      "false": >-
+        The answer lists comments to remove or rewrite and says nothing about
+        the Redis comment.
     cases:
       - go-comments-before-merge
   findings_not_rewrite:

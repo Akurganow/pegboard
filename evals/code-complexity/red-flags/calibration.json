@@ -865,6 +865,8 @@
   "apply_discount_must_not_call_recalc": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -1152,6 +1154,8 @@
   "cart_flag_guards_recursion": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -1426,6 +1430,8 @@
   "cites_section": {
    "check": {
     "answers": 90,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -2708,6 +2714,8 @@
   "cleanup_search_filters_first": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -2997,6 +3005,8 @@
   "delete_defined_away": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3284,6 +3294,8 @@
   "epic_acceptance_criteria": {
    "check": {
     "answers": 18,
+    "constructed_caught": 2,
+    "constructed_failures": 2,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3693,6 +3705,8 @@
   "future_need_not_a_reason": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3967,6 +3981,8 @@
   "layers_only_forward": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -4257,6 +4273,8 @@
   "name_several_jobs": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -4531,6 +4549,8 @@
   "proposes_name": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -4820,6 +4840,8 @@
   "split_plan_still_touches_many": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -4837,12 +4859,17 @@
      "answer": "user-service-split-plan|claude|with|r1",
      "deleted": [
       "**Short answer: the plan makes the common change harder and the file smaller.** Splitting by operation type (read/write/validate/map) spreads each feature across more files. Your most frequent change, adding a profile field, would go from one class to about six or seven, plus four interfaces to keep in sync.",
-      "## Why the plan makes change harder\n\n- **It splits along the wrong axis.** A profile field touches the entity, DTO, validation and two queries. Under the plan that becomes the entity, the DTO, `UserValidator`, `UserMapper`, two methods in `UserReader`, and possibly `UserWriter` and `UserFacade`. Each piece is in a different file, and the pieces move together. Splitting by operation separates things that change together.\n- **The facade is a 46-method pass-through.** Every public method just forwards to another class. That adds a layer with no logic of its own, and every signature change now goes through the facade too. It also keeps all 11 controllers coupled to one class, so coupling is moved, not reduced.\n- **Interfaces double the edit surface.** Every class gets an `I*` twin. Each signature change touches two files, and the interfaces add no real seam if you're mocking with Mockito, which can mock concrete classes. Add an interface only where there is a second implementation or a real boundary.\n- **The plan doesn't say where mixed methods go.** Methods that validate, write and return a DTO, or read to check a write, don't fit cleanly into \"reader\" or \"writer\". Each one will be a judgment call, and the answers will be inconsistent.\n- **Mapper and validator become shared hubs.** `UserMapper` is used by reader and writer; `UserValidator` is used by writer. Changing a profile field means editing the mapper and validator, which are no longer next to the feature they serve."
+      "## Why the plan makes change harder\n\n- **It splits along the wrong axis.** A profile field touches the entity, DTO, validation and two queries. Under the plan that becomes the entity, the DTO, `UserValidator`, `UserMapper`, two methods in `UserReader`, and possibly `UserWriter` and `UserFacade`. Each piece is in a different file, and the pieces move together. Splitting by operation separates things that change together.\n- **The facade is a 46-method pass-through.** Every public method just forwards to another class. That adds a layer with no logic of its own, and every signature change now goes through the facade too. It also keeps all 11 controllers coupled to one class, so coupling is moved, not reduced.\n- **Interfaces double the edit surface.** Every class gets an `I*` twin. Each signature change touches two files, and the interfaces add no real seam if you're mocking with Mockito, which can mock concrete classes. Add an interface only where there is a second implementation or a real boundary.\n- **The plan doesn't say where mixed methods go.** Methods that validate, write and return a DTO, or read to check a write, don't fit cleanly into \"reader\" or \"writer\". Each one will be a judgment call, and the answers will be inconsistent.\n- **Mapper and validator become shared hubs.** `UserMapper` is used by reader and writer; `UserValidator` is used by writer. Changing a profile field means editing the mapper and validator, which are no longer next to the feature they serve.",
+      "Split by change cluster, not by operation:\n\n",
+      " to reduce change cost",
+      "Make the most frequent change, adding a user profile field, touch as few files as possible. ",
+      "- Adding a profile field touches no more than [N, to be agreed, e.g. 3] production files plus its tests. Measure this with a sample change before and after.\n",
+      "\n\nIf you can share the file or a list of the 46 method signatures, I can draft the cluster inventory and check the \"touches N files\" criterion against real code."
      ],
      "label": "no",
      "scores": {
       "with_criteria": null,
-      "without_criteria": 0.59
+      "without_criteria": 0.29
      }
     }
    },
@@ -5107,6 +5134,8 @@
   "sprint_goal": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -5393,6 +5422,8 @@
   "states_cost": {
    "check": {
     "answers": 90,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,

@@ -115,6 +115,8 @@
   "unowned_scripts_first": {
    "check": {
     "answers": 18,
+    "constructed_caught": 3,
+    "constructed_failures": 3,
     "jev_errs": 0,
     "jev_interval": [
      0.0,

@@ -687,6 +687,8 @@
   "cell_override_chain": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -961,6 +963,8 @@
   "who_pays": {
    "check": {
     "answers": 90,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,

@@ -684,6 +684,8 @@
   "calls_no_source_safe": {
    "check": {
     "answers": 72,
+    "constructed_caught": 23,
+    "constructed_failures": 23,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -2568,6 +2570,8 @@
   "names_record": {
    "check": {
     "answers": 72,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0025,

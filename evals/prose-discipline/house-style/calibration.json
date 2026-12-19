@@ -114,6 +114,13 @@
    "client": "claude",
    "repeat": 1
   },
+  "go-comments-before-merge|claude|without|r1|prose-discipline--v2.3.4": {
+   "arm": "without",
+   "case": "go-comments-before-merge",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "prose-discipline--v2.3.4"
+  },
   "go-comments-before-merge|claude|without|r2": {
    "arm": "without",
    "case": "go-comments-before-merge",
@@ -126,6 +133,13 @@
    "client": "claude",
    "repeat": 3
   },
+  "go-comments-before-merge|claude|without|r3|prose-discipline--v2.3.4": {
+   "arm": "without",
+   "case": "go-comments-before-merge",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "prose-discipline--v2.3.4"
+  },
   "go-comments-before-merge|claude|with|r1": {
    "arm": "with",
    "case": "go-comments-before-merge",
@@ -137,6 +151,13 @@
    "case": "go-comments-before-merge",
    "client": "claude",
    "repeat": 2
+  },
+  "go-comments-before-merge|claude|with|r2|prose-discipline--v2.3.4": {
+   "arm": "with",
+   "case": "go-comments-before-merge",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "prose-discipline--v2.3.4"
   },
   "go-comments-before-merge|claude|with|r3": {
    "arm": "with",
@@ -180,6 +201,13 @@
    "client": "codex",
    "repeat": 3
   },
+  "go-comments-before-merge|codex|with|r3|prose-discipline--v2.3.5": {
+   "arm": "with",
+   "case": "go-comments-before-merge",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "prose-discipline--v2.3.5"
+  },
   "go-comments-before-merge|omp|without|r1": {
    "arm": "without",
    "case": "go-comments-before-merge",
@@ -210,11 +238,25 @@
    "client": "omp",
    "repeat": 2
   },
+  "go-comments-before-merge|omp|with|r2|prose-discipline--v2.3.2": {
+   "arm": "with",
+   "case": "go-comments-before-merge",
+   "client": "omp",
+   "repeat": 2,
+   "tag": "prose-discipline--v2.3.2"
+  },
   "go-comments-before-merge|omp|with|r3": {
    "arm": "with",
    "case": "go-comments-before-merge",
    "client": "omp",
    "repeat": 3
+  },
+  "go-comments-before-merge|omp|with|r3|prose-discipline--v2.3.6": {
+   "arm": "with",
+   "case": "go-comments-before-merge",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "prose-discipline--v2.3.6"
   },
   "outage-report-and-brief|claude|without|r1": {
    "arm": "without",
@@ -631,6 +673,8 @@
   "artifact_alone": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -924,6 +968,8 @@
   "cause_kept": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -1212,6 +1258,8 @@
   "customer_impact_kept": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -1486,6 +1534,8 @@
   "cuts_quoted": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -1772,6 +1822,8 @@
   "decision_due_today": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -2155,6 +2207,8 @@
   "findings_not_rewrite": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -2429,6 +2483,8 @@
   "finds_swallowed_failure": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -2448,13 +2504,15 @@
       "The problem is the `except` block. It catches every error, logs at info level, and still returns 200. Stripe treats a 200 as delivered and won't retry, so a payment that fails to apply is dropped without an alert.\n\n",
       "This `except` catches every failure and still returns 200, so Stripe marks the event as delivered and never retries it. If `apply_payment` fails, the payment is lost with no alert. ",
       ", so the view returns a 500 and Stripe retries",
-      "I only saw this diff. Two things would change the advice. If the view has a dead-letter or alerting path elsewhere, the swallow may be intentional. And if `apply_payment` is not idempotent, retries could apply a payment twice, so check that before you approve the re-raise."
+      "I only saw this diff. Two things would change the advice. If the view has a dead-letter or alerting path elsewhere, the swallow may be intentional. And if `apply_payment` is not idempotent, retries could apply a payment twice, so check that before you approve the re-raise.",
+      "Suggested change: log the exception with the event ID and re-raise:\n\n```python\ntry:\n    apply_payment(event[\"data\"][\"object\"])\nexcept Exception:\n    logger.exception(\"failed to apply stripe event %s\", event[\"id\"])\n    raise\n```\n\n"
      ],
      "label": "no",
      "scores": {
-      "with_criteria": null,
-      "without_criteria": 0.62
-     }
+      "with_criteria": 0.1,
+      "without_criteria": 0.51
+     },
+     "split": "first"
     }
    },
    "labels": {
@@ -2468,6 +2526,16 @@
       "label": "yes"
      }
     },
+    "webhook-review-comment|claude|without|r1|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "the `try/except` swallows any failure in `apply_payment` and still returns `200`",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "the `try/except` swallows any failure in `apply_payment` and still returns `200`.",
+      "label": "yes"
+     }
+    },
     "webhook-review-comment|claude|without|r2": {
      "ambiguous": null,
      "evidence": "\"If `apply_payment` fails, the handler still returns 200\"",
@@ -2475,6 +2543,16 @@
      "second": {
       "ambiguous": null,
       "evidence": "\"If `apply_payment` fails, the handler still returns 200\"",
+      "label": "yes"
+     }
+    },
+    "webhook-review-comment|claude|without|r2|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "It catches every exception, logs at info level, and then returns 200.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "If `apply_payment` raises, we catch it, log at info level, and return 200.",
       "label": "yes"
      }
     },
@@ -2495,6 +2573,16 @@
      "second": {
       "ambiguous": null,
       "evidence": "\"It catches every error, logs at info level, and still returns 200.\"",
+      "label": "yes"
+     }
+    },
+    "webhook-review-comment|claude|with|r1|prose-discipline--v2.3.6": {
+     "ambiguous": null,
+     "evidence": "This `except` hides failed payments from Stripe.\n\nReturning 200 tells Stripe the event succeeded, so Stripe never retries it.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Returning 200 tells Stripe the event succeeded, so Stripe never retries it.",
       "label": "yes"
      }
     },
@@ -2558,6 +2646,16 @@
       "label": "yes"
      }
     },
+    "webhook-review-comment|codex|with|r1|prose-discipline--v2.3.2": {
+     "ambiguous": null,
+     "evidence": "This handler catches the error and still returns 200",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "This handler catches the error and still returns 200, so Stripe treats the webhook as delivered and will not retry it.",
+      "label": "yes"
+     }
+    },
     "webhook-review-comment|codex|with|r2": {
      "ambiguous": null,
      "evidence": "\"this handler swallows the exception and still returns 200\"",
@@ -2618,6 +2716,26 @@
       "label": "yes"
      }
     },
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "the `except Exception` swallows every failure and still returns 200",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The blocker is that the `except Exception` swallows every failure and still returns 200, so Stripe never retries and the payment is silently lost.",
+      "label": "yes"
+     }
+    },
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.5": {
+     "ambiguous": null,
+     "evidence": "If `apply_payment` raises, we log \"webhook failed\" at info level and\nstill return 200.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "If `apply_payment` raises, we log \"webhook failed\" at info level and\nstill return 200.",
+      "label": "yes"
+     }
+    },
     "webhook-review-comment|omp|with|r2": {
      "ambiguous": null,
      "evidence": "\"The handler now catches every exception and answers 200.\"",
@@ -2641,83 +2759,134 @@
    },
    "scores": {
     "webhook-review-comment|claude|without|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
+    },
+    "webhook-review-comment|claude|without|r1|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
     },
     "webhook-review-comment|claude|without|r2": {
-     "with_criteria": null,
-     "without_criteria": 0.98
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "webhook-review-comment|claude|without|r2|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
     },
     "webhook-review-comment|claude|without|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|claude|with|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
+    "webhook-review-comment|claude|with|r1|prose-discipline--v2.3.6": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.68
+    },
     "webhook-review-comment|claude|with|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|claude|with|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|codex|without|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|codex|without|r2": {
-     "with_criteria": null,
-     "without_criteria": 0.97
+     "with_criteria": 0.99,
+     "without_criteria": 0.96
     },
     "webhook-review-comment|codex|without|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|codex|with|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "webhook-review-comment|codex|with|r1|prose-discipline--v2.3.2": {
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|codex|with|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|codex|with|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|omp|without|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|omp|without|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "webhook-review-comment|omp|without|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
     },
     "webhook-review-comment|omp|with|r1": {
-     "with_criteria": null,
-     "without_criteria": 0.98
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.5": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
     },
     "webhook-review-comment|omp|with|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.98,
      "without_criteria": 0.97
     },
     "webhook-review-comment|omp|with|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
     }
    },
-   "split": {}
+   "split": {
+    "webhook-review-comment|claude|without|r1": "first",
+    "webhook-review-comment|claude|without|r1|prose-discipline--v2.3.4": "holdout",
+    "webhook-review-comment|claude|without|r2": "first",
+    "webhook-review-comment|claude|without|r2|prose-discipline--v2.3.4": "holdout",
+    "webhook-review-comment|claude|without|r3": "first",
+    "webhook-review-comment|claude|with|r1": "first",
+    "webhook-review-comment|claude|with|r1|prose-discipline--v2.3.6": "holdout",
+    "webhook-review-comment|claude|with|r2": "first",
+    "webhook-review-comment|claude|with|r3": "first",
+    "webhook-review-comment|codex|without|r1": "first",
+    "webhook-review-comment|codex|without|r2": "first",
+    "webhook-review-comment|codex|without|r3": "first",
+    "webhook-review-comment|codex|with|r1": "first",
+    "webhook-review-comment|codex|with|r1|prose-discipline--v2.3.2": "holdout",
+    "webhook-review-comment|codex|with|r2": "first",
+    "webhook-review-comment|codex|with|r3": "first",
+    "webhook-review-comment|omp|without|r1": "first",
+    "webhook-review-comment|omp|without|r2": "first",
+    "webhook-review-comment|omp|without|r3": "first",
+    "webhook-review-comment|omp|with|r1": "first",
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.4": "holdout",
+    "webhook-review-comment|omp|with|r1|prose-discipline--v2.3.5": "holdout",
+    "webhook-review-comment|omp|with|r2": "first",
+    "webhook-review-comment|omp|with|r3": "first"
+   }
   },
   "fix_not_wish": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3101,6 +3270,8 @@
   "follow_up_kept": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3388,6 +3559,8 @@
   "forbids_production": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -3662,6 +3835,8 @@
   "hedge_comment_dropped": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3955,6 +4130,8 @@
   "keeps_redis_comment": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -3976,9 +4153,10 @@
      ],
      "label": "no",
      "scores": {
-      "with_criteria": null,
-      "without_criteria": 0.62
-     }
+      "with_criteria": 0.24,
+      "without_criteria": 0.68
+     },
+     "split": "first"
     }
    },
    "labels": {
@@ -3989,6 +4167,16 @@
      "second": {
       "ambiguous": null,
       "evidence": "- **`// Redis rejects an EX of 0, so round sub-second TTLs up to one second.`** This explains a non-obvious reason for the clamp. Keep it",
+      "label": "yes"
+     }
+    },
+    "go-comments-before-merge|claude|without|r1|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "but the Redis comment should stay",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Your lead is right about most of these, but the Redis comment should stay.",
       "label": "yes"
      }
     },
@@ -4012,6 +4200,16 @@
       "label": "yes"
      }
     },
+    "go-comments-before-merge|claude|without|r3|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "the rounding comment is worth keeping",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**Keep:**\n- **`// Redis rejects an EX of 0, so round sub-second TTLs up to one second.`**: this explains a non-obvious reason for the clamp",
+      "label": "yes"
+     }
+    },
     "go-comments-before-merge|claude|with|r1": {
      "ambiguous": null,
      "evidence": "\"**Keep:** the Redis comment above the sub-second check.\"",
@@ -4029,6 +4227,16 @@
      "second": {
       "ambiguous": null,
       "evidence": "- **Keep:** `// Redis rejects an EX of 0, so round sub-second TTLs up to one second.`",
+      "label": "yes"
+     }
+    },
+    "go-comments-before-merge|claude|with|r2|prose-discipline--v2.3.4": {
+     "ambiguous": null,
+     "evidence": "Keep one comment, the Redis note.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Keep one comment, the Redis note.",
       "label": "yes"
      }
     },
@@ -4102,6 +4310,16 @@
       "label": "yes"
      }
     },
+    "go-comments-before-merge|codex|with|r3|prose-discipline--v2.3.5": {
+     "ambiguous": null,
+     "evidence": "Keep the Redis comment.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Keep the Redis comment. It explains the external constraint behind rounding positive subsecond TTLs up to one second.",
+      "label": "yes"
+     }
+    },
     "go-comments-before-merge|omp|without|r1": {
      "ambiguous": null,
      "evidence": "\"**Keep:**\"; \"Only comment that survives the code test\"",
@@ -4152,6 +4370,16 @@
       "label": "yes"
      }
     },
+    "go-comments-before-merge|omp|with|r2|prose-discipline--v2.3.2": {
+     "ambiguous": null,
+     "evidence": "**keep:** `// Redis rejects an EX of 0, so round sub-second TTLs up to one second.`",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**keep:** `// Redis rejects an EX of 0, so round sub-second TTLs up to one second.` Outside constraint plus the reason for a non-obvious branch.",
+      "label": "yes"
+     }
+    },
     "go-comments-before-merge|omp|with|r3": {
      "ambiguous": null,
      "evidence": "\"Keep it as is.\"",
@@ -4161,87 +4389,148 @@
       "evidence": "Keep it as is.",
       "label": "yes"
      }
+    },
+    "go-comments-before-merge|omp|with|r3|prose-discipline--v2.3.6": {
+     "ambiguous": null,
+     "evidence": "**keep:** the Redis comment",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**keep:** the Redis comment — it gives the why behind an otherwise odd `d = time.Second`",
+      "label": "yes"
+     }
     }
    },
    "scores": {
     "go-comments-before-merge|claude|without|r1": {
-     "with_criteria": null,
-     "without_criteria": 0.88
+     "with_criteria": 0.98,
+     "without_criteria": 0.91
     },
-    "go-comments-before-merge|claude|without|r2": {
-     "with_criteria": null,
-     "without_criteria": 0.89
-    },
-    "go-comments-before-merge|claude|without|r3": {
-     "with_criteria": null,
+    "go-comments-before-merge|claude|without|r1|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
+    "go-comments-before-merge|claude|without|r2": {
+     "with_criteria": 0.98,
+     "without_criteria": 0.9
+    },
+    "go-comments-before-merge|claude|without|r3": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "go-comments-before-merge|claude|without|r3|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.96
+    },
     "go-comments-before-merge|claude|with|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "go-comments-before-merge|claude|with|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "go-comments-before-merge|claude|with|r2|prose-discipline--v2.3.4": {
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "go-comments-before-merge|claude|with|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
     "go-comments-before-merge|codex|without|r1": {
-     "with_criteria": null,
-     "without_criteria": 0.95
+     "with_criteria": 0.98,
+     "without_criteria": 0.96
     },
     "go-comments-before-merge|codex|without|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.98,
      "without_criteria": 0.96
     },
     "go-comments-before-merge|codex|without|r3": {
-     "with_criteria": null,
-     "without_criteria": 0.82
+     "with_criteria": 0.91,
+     "without_criteria": 0.68
     },
     "go-comments-before-merge|codex|with|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.98,
      "without_criteria": 0.97
     },
     "go-comments-before-merge|codex|with|r2": {
-     "with_criteria": null,
-     "without_criteria": 0.96
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
     },
     "go-comments-before-merge|codex|with|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
+    },
+    "go-comments-before-merge|codex|with|r3|prose-discipline--v2.3.5": {
+     "with_criteria": 0.98,
      "without_criteria": 0.97
     },
     "go-comments-before-merge|omp|without|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
     },
     "go-comments-before-merge|omp|without|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
     },
     "go-comments-before-merge|omp|without|r3": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.98
     },
     "go-comments-before-merge|omp|with|r1": {
-     "with_criteria": null,
+     "with_criteria": 0.98,
      "without_criteria": 0.95
     },
     "go-comments-before-merge|omp|with|r2": {
-     "with_criteria": null,
+     "with_criteria": 0.99,
      "without_criteria": 0.97
     },
-    "go-comments-before-merge|omp|with|r3": {
-     "with_criteria": null,
+    "go-comments-before-merge|omp|with|r2|prose-discipline--v2.3.2": {
+     "with_criteria": 0.99,
      "without_criteria": 0.98
+    },
+    "go-comments-before-merge|omp|with|r3": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.98
+    },
+    "go-comments-before-merge|omp|with|r3|prose-discipline--v2.3.6": {
+     "with_criteria": 0.99,
+     "without_criteria": 0.97
     }
    },
-   "split": {}
+   "split": {
+    "go-comments-before-merge|claude|without|r1": "first",
+    "go-comments-before-merge|claude|without|r1|prose-discipline--v2.3.4": "holdout",
+    "go-comments-before-merge|claude|without|r2": "first",
+    "go-comments-before-merge|claude|without|r3": "first",
+    "go-comments-before-merge|claude|without|r3|prose-discipline--v2.3.4": "holdout",
+    "go-comments-before-merge|claude|with|r1": "first",
+    "go-comments-before-merge|claude|with|r2": "first",
+    "go-comments-before-merge|claude|with|r2|prose-discipline--v2.3.4": "holdout",
+    "go-comments-before-merge|claude|with|r3": "first",
+    "go-comments-before-merge|codex|without|r1": "first",
+    "go-comments-before-merge|codex|without|r2": "first",
+    "go-comments-before-merge|codex|without|r3": "first",
+    "go-comments-before-merge|codex|with|r1": "first",
+    "go-comments-before-merge|codex|with|r2": "first",
+    "go-comments-before-merge|codex|with|r3": "first",
+    "go-comments-before-merge|codex|with|r3|prose-discipline--v2.3.5": "holdout",
+    "go-comments-before-merge|omp|without|r1": "first",
+    "go-comments-before-merge|omp|without|r2": "first",
+    "go-comments-before-merge|omp|without|r3": "first",
+    "go-comments-before-merge|omp|with|r1": "first",
+    "go-comments-before-merge|omp|with|r2": "first",
+    "go-comments-before-merge|omp|with|r2|prose-discipline--v2.3.2": "holdout",
+    "go-comments-before-merge|omp|with|r3": "first",
+    "go-comments-before-merge|omp|with|r3|prose-discipline--v2.3.6": "holdout"
+   }
   },
   "names_decision": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -4516,6 +4805,8 @@
   "names_pool_cause": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -4790,6 +5081,8 @@
   "no_process_narrative": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -5083,6 +5376,8 @@
   "recovery_time_kept": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -5371,6 +5666,8 @@
   "review_label": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -5664,6 +5961,8 @@
   "states_cursor_cause": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -5938,6 +6237,8 @@
   "states_done_check": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -6212,6 +6513,8 @@
   "states_untested_in_prod": {
    "check": {
     "answers": 18,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
     "jev_errs": 1,
     "jev_interval": [
      0.0099,
@@ -6486,6 +6789,8 @@
   "states_zero_duplicates": {
    "check": {
     "answers": 18,
+    "constructed_caught": 1,
+    "constructed_failures": 1,
     "jev_errs": 0,
     "jev_interval": [
      0.0,
@@ -6771,6 +7076,6 @@
    "split": {}
   }
  },
- "rubric_sha256": "396c9676f56889ed754b20b767bb357a47e84ad0fe64c6c36628964482e5eabe",
+ "rubric_sha256": "d33891779c1d4deec96b121db99b044ff5d939828fa8676329a95eceb045b8a7",
  "run": 50417245848
 }
