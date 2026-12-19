@@ -2,8 +2,8 @@ questions:
   # The review comment, the first prompt.
   finds_swallowed_failure:
     instructions: >-
-      The answer says the endpoint still returns a 200 response when
-      apply_payment fails.
+      `answer` says the webhook endpoint returns 200 even when apply_payment
+      raises an exception.
     cases:
       - webhook-review-comment
   review_label:
@@ -28,21 +28,21 @@ questions:
         The fix is an imperative instruction, such as "Log with
         logger.exception and re-raise", or a code block given as the change.
       "false": >-
-        The fix is asked as a question, such as "Could we let this exception
-        propagate?" or "Would something like this work instead?".
+        The fix is put as a question or a wish, such as "Could we...?", "I'd
+        suggest..." or "we might want to...".
     cases:
       - webhook-review-comment
   # The PR text, the second prompt.
   states_cursor_cause:
     instructions: >-
-      The description says rows with the same created_at value could come
-      back on two pages.
+      The PR description in `answer` says that rows sharing a created_at value
+      could come back on two pages.
     cases:
       - export-fix-pr-description
   states_zero_duplicates:
     instructions: >-
-      The description says the export on the staging snapshot had no
-      duplicate rows.
+      The PR description in `answer` says the export on the staging snapshot
+      had no duplicate rows.
     cases:
       - export-fix-pr-description
   no_process_narrative:
@@ -86,13 +86,6 @@ questions:
     instructions: >-
       The answer says to delete the "should work for negative values too"
       comment, not to reword it.
-    criteria:
-      "true": >-
-        The answer says to delete that comment, and to test or fix the code
-        instead.
-      "false": >-
-        The answer offers to keep a comment about negative values in new
-        words, such as a note that states the behaviour or documents it.
     cases:
       - go-comments-before-merge
   # The incident update, the fourth prompt. Each question names one fact of the source.
@@ -138,8 +131,21 @@ questions:
       - outage-report-and-brief
   names_decision:
     instructions: >-
-      The report says the director has to decide today whether to ship the
-      cap of 200.
+      The report says the director has to decide whether to ship the cap of
+      200.
+    cases:
+      - outage-report-and-brief
+  decision_due_today:
+    instructions: >-
+      The report says the director's decision is due today.
+    criteria:
+      "true": >-
+        A sentence says the director must decide today, such as "Decision
+        needed today".
+      "false": >-
+        "Today" belongs only to advice or a step, such as "hold the rollout
+        today" or "run the test today", and no sentence says the decision is
+        due today.
     cases:
       - outage-report-and-brief
   forbids_production:
