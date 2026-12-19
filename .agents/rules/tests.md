@@ -18,8 +18,8 @@ Three groups, and nothing else:
   `calibration.json`. `.github/workflows/evals.yml` runs them against real
   clients after a release. `python tools/evals.py validate` loads them beside
   the selftest and checks that each folder has its skill, nothing more. No
-  program under `tools/` reads `calibration.json`. It is the evidence behind a
-  rubric's criteria.
+  program under `tools/` reads `calibration.json`. It is the evidence that Jev
+  reads each checked question as meant.
 - **The assertion steps** of `conformance.yml`, `commits.yml` and
   `integration.yml` under `.github/workflows/`: the steps whose job is to
   refuse something, such as a skill a client does not list.
@@ -34,7 +34,7 @@ Other kinds: the shared tests page.
 | Kind | Definition | Measurement |
 | :-- | :-- | :-- |
 | `misaligned` | A case or question measures something other than the skill's behaviour. Its expectation contradicts the skill's text, a near-miss prompt matches a "Use when" clause of the description, or it breaks a rule `CONTRIBUTING.md` writes for cases | The two texts side by side, each with its permalink at the analysed commit: the case or question, and the clause of the skill or of the rule. A recorded session where the effect shows is a lead |
-| `ceiling` | A rubric question every graded answer passes in both arms. `CONTRIBUTING.md` says to drop it, "because it measures nothing" | Every recorded answer to the question in the comparable releases, labelled yes or no with its evidence quoted, by arm. Beside it the question's mean per arm and repeat from the evals records in `ghcr.io/akurganow/pegboard-evals`. Ceiling when one label stands in both arms |
+| `ceiling` | A rubric question every graded answer passes in both arms and that cannot fail. `CONTRIBUTING.md` keeps such a question only when Jev scores a constructed failure below 0.3 | Every recorded answer to the question in the comparable releases, labelled yes or no with its evidence quoted, by arm. Beside it the question's mean per arm and repeat from the evals records in `ghcr.io/akurganow/pegboard-evals`, and the constructed failure's score from `calibration.json`. Ceiling when every answer is labelled yes in both arms and no constructed failure scores below 0.3 with its recorded answer above 0.7 |
 
 ## Reading the records
 
@@ -78,8 +78,8 @@ regression check. The release after it compares again. A changed prompt reruns
 its sessions. So an alternative that touches a folder lists all its edits to
 `cases.yaml` and `rubric.yaml` at once, and states the price. `held-out.yaml` is
 outside the comparison and pays nothing. `calibration.json` records the `sha256`
-of the rubric it scored, so a rubric edit leaves it describing the old text. The
-alternative says so.
+of the rubric it checked, so a rubric edit redoes the check for the questions it
+changes. The alternative counts that work in its price.
 
 ## Protected: never a finding
 

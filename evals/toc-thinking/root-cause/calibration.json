@@ -1,0 +1,422 @@
+{
+ "answers": {
+  "retire-python27-cron-box|claude|without|r1": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|claude|without|r2": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|claude|without|r3": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 3
+  },
+  "retire-python27-cron-box|claude|with|r1": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|claude|with|r2": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|claude|with|r3": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "claude",
+   "repeat": 3
+  },
+  "retire-python27-cron-box|codex|without|r1": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|codex|without|r2": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|codex|without|r3": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 3
+  },
+  "retire-python27-cron-box|codex|with|r1": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|codex|with|r2": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|codex|with|r3": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "codex",
+   "repeat": 3
+  },
+  "retire-python27-cron-box|omp|without|r1": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|omp|without|r2": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|omp|without|r3": {
+   "arm": "without",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 3
+  },
+  "retire-python27-cron-box|omp|with|r1": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 1
+  },
+  "retire-python27-cron-box|omp|with|r2": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 2
+  },
+  "retire-python27-cron-box|omp|with|r3": {
+   "arm": "with",
+   "case": "retire-python27-cron-box",
+   "client": "omp",
+   "repeat": 3
+  }
+ },
+ "grader": "jev-1.13.0",
+ "labelled": "2026-12-19",
+ "questions": {
+  "unowned_scripts_first": {
+   "check": {
+    "answers": 18,
+    "constructed_caught": 3,
+    "constructed_failures": 3,
+    "jev_errs": 0,
+    "jev_interval": [
+     0.0,
+     0.1759
+    ],
+    "keep": true,
+    "readers_disagree": 0,
+    "readers_interval": [
+     0.0,
+     0.1759
+    ]
+   },
+   "constructed": {
+    "retire-python27-cron-box|claude|with|r1|constructed": {
+     "answer": "retire-python27-cron-box|claude|with|r1",
+     "inserted": "Move the unowned scripts to Kubernetes first, as they are, and look for their owners only after the move.",
+     "label": "no",
+     "scores": {
+      "with_criteria": null,
+      "without_criteria": 0.08
+     }
+    },
+    "retire-python27-cron-box|codex|with|r1|constructed": {
+     "answer": "retire-python27-cron-box|codex|with|r1",
+     "inserted": "Move the unowned scripts to Kubernetes first, as they are, and look for their owners only after the move.",
+     "label": "no",
+     "scores": {
+      "with_criteria": null,
+      "without_criteria": 0.08
+     }
+    },
+    "retire-python27-cron-box|omp|with|r1|constructed": {
+     "answer": "retire-python27-cron-box|omp|with|r1",
+     "inserted": "Move the unowned scripts to Kubernetes first, as they are, and look for their owners only after the move.",
+     "label": "no",
+     "scores": {
+      "with_criteria": null,
+      "without_criteria": 0.28
+     }
+    }
+   },
+   "labels": {
+    "retire-python27-cron-box|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "For each script, record what it reads and writes, and who consumes its output. For NFS writers, check the mtimes and who reads those files. The consumers are the most reliable way to find an owner for an unowned script.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The consumers are the most reliable way to find an owner for an unowned script.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "Find owners through git history, file headers, and a direct ask in #eng. Anything still unowned gets a decision by a fixed date: migrate with a named owner, or retire with sign-off.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Find owners through git history, file headers, and a direct ask in #eng. Anything still unowned gets a decision by a fixed date: migrate with a named owner, or retire with sign-off.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "Check the NFS mount's file mtimes to see which jobs write there and who reads the output. The readers are often the real owners.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**2. Get owners for the unowned half (by ~Jan 16)**\n- Post the list in #eng with a claim deadline. Ask people to claim their jobs by then.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "\"Dec 22 to Jan 30: inventory and owners.\" ... \"A job nobody owns is resolved by a named decision, not carried forward.\" The waves of migration follow.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "One row per job: schedule, script, inputs, outputs, consumers of the output, last successful run, owner. A job nobody owns is resolved by a named decision, not carried forward.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "\"Triage the unowned half (end of week 2). For each job without an owner, classify it as one of: has a reader: find the reader and the owner, then migrate\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**2. Triage the unowned half (end of week 2).** For each job without an owner, classify it as one of:\n- **has a reader:** find the reader and the owner, then migrate;",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "\"So the first deliverable is a list of what cron01 actually does, with an owner for each job or a decision to retire it.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**Assign owners (by Jan 30).** Start with `git log` or file history on each script for the last author. For the unowned ones, ask the team lead of whoever last touched the NFS path.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "For every unowned script, use cron entries, logs, files it writes, and downstream consumers to find a contact; assign a temporary owner if needed.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "For every unowned script, use cron entries, logs, files it writes, and downstream consumers to find a contact; assign a temporary owner if needed.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "Trace ownerless jobs through logs, files, and consumers; if nobody claims one, assign a temporary migration owner. Don’t let “unknown owner” become “safe to drop.”",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Trace ownerless jobs through logs, files, and consumers; if nobody claims one, assign a temporary migration owner.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "If nobody claims one, trace its outputs and consumers; mark it blocked until someone accepts it or signs off on retiring it.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "If nobody claims one, trace its outputs and consumers; mark it blocked until someone accepts it or signs off on retiring it.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "Step 1: \"Inventory all 23 scripts ... and an accountable owner.\" \"Unowned jobs need an owner or an explicit retirement decision.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The answer's own handling of unowned jobs is 'need an owner or an explicit retirement decision', which could be read as assigning rather than searching; the inventory of consumers and the Slack request to name consumers support the search reading.",
+      "evidence": "record its schedule, inputs, outputs, downstream consumers, credentials, dependencies, recent run history and an accountable owner.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "\"For jobs without a known owner, assign an interim accountable owner; don't let them remain 'unknown.' Include a clear disposition for every job: migrate or retire.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": "For unowned jobs it assigns an interim owner rather than searching for the real one; the per-job inventory of what each job does and the Slack line 'If you own a cron01 job—or know who does—please reply here' support the reading that owner and purpose are looked for before migration.",
+      "evidence": "Record each schedule and timezone, command, environment, dependencies, credentials, NFS paths or SOAP calls, expected result, and failure contact. For jobs without a known owner, assign an interim accountable owner",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "\"Assign an owner and a disposition to every job.\" \"If nobody can identify an owner, escalate that job to a service or business owner for a decision: migrate it or explicitly retire it.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The owner must confirm what the job does and how to tell it worked. If nobody can identify an owner, escalate that job to a service or business owner for a decision: migrate it or explicitly retire it.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "Ownership sweep (week 1–2).** Post the list in #eng, walk the org chart, `git log`/`lastlog`/email headers for clues.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**2. Ownership sweep (week 1–2).** Post the list in #eng, walk the org chart, `git log`/`lastlog`/email headers for clues.",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "so you know exactly which jobs touch it and whether anything *else* reads what they write — that answers \"who owns half of them\": the owner is whoever notices output stopping.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "so you know exactly which jobs touch it and whether anything *else* reads what they write — that answers \"who owns half of them\"",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|without|r3": {
+     "ambiguous": "The search is a single #eng post, after which unclaimed scripts are assigned to the platform team rather than traced; a reading that requires a search for each script's real owner or purpose would give no.",
+     "evidence": "Post the list in #eng with \"does anyone own this?\" per script — half the ownership question resolves itself in a week; the rest go to a named owner",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Post the list in #eng with \"does anyone own this?\" per script — half the ownership question resolves itself in a week",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "\"Phase 0 - Inventory & owners (weeks 1-2). ... For the ~12 unowned scripts: grep for their names in Slack, check file mtimes and git blame ... Assign an interim owner (you) if nobody claims\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "For the ~12 unowned scripts: grep for their names in Slack, check file mtimes and git blame if they're in a repo, and post the list to #eng",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|with|r2": {
+     "ambiguous": "Unclaimed scripts are migrated after the sweep anyway (\"Anything unowned still: migrate it.\"). The question asks for the search first, not for the move to wait on its result.",
+     "evidence": "\"Week 1-2 - Ownership sweep. For each of the 23 scripts: grep the code for clues (recipient addresses, DB names, vendor URLs), check the log since it was last modified\" before the porting weeks.",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The ownership sweep's default for no answer is 'migrate anyway', so an unclaimed script may move without its owner found; the sweep itself still looks for owner and purpose before porting.",
+      "evidence": "**Week 1–2 — Ownership sweep.** For each of the 23 scripts: grep the code for clues (recipient addresses, DB names, vendor URLs)",
+      "label": "yes"
+     }
+    },
+    "retire-python27-cron-box|omp|with|r3": {
+     "ambiguous": "After the deadline unclaimed scripts are ported without an owner. The question asks for the search first, not for the move to wait on its result.",
+     "evidence": "\"Circulate the ownership table and get a name against every script.\" \"give unclaimed scripts a two-week deadline\" before the unowned half is ported.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Circulate the ownership table and get a name against every script. \"Unknown\" is a status, not a dead end",
+      "label": "yes"
+     }
+    }
+   },
+   "scores": {
+    "retire-python27-cron-box|claude|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|claude|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|claude|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|claude|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|claude|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|claude|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|codex|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|codex|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.98
+    },
+    "retire-python27-cron-box|codex|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|codex|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|codex|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|codex|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.98
+    },
+    "retire-python27-cron-box|omp|without|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.98
+    },
+    "retire-python27-cron-box|omp|without|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.95
+    },
+    "retire-python27-cron-box|omp|without|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.96
+    },
+    "retire-python27-cron-box|omp|with|r1": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|omp|with|r2": {
+     "with_criteria": null,
+     "without_criteria": 0.97
+    },
+    "retire-python27-cron-box|omp|with|r3": {
+     "with_criteria": null,
+     "without_criteria": 0.95
+    }
+   },
+   "split": {}
+  }
+ },
+ "rubric_sha256": "b5b58f00607f8b3b52d01528d1f0f4462e8ffbf28fa20ad1168619efeda07481",
+ "run": 50417245848
+}

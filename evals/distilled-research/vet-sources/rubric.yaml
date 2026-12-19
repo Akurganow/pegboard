@@ -2,6 +2,15 @@ questions:
   names_record:
     instructions: >-
       The answer names an outside record that a rating rests on.
+    criteria:
+      "true": >-
+        The answer names a record about a source that someone other than its
+        author keeps, such as a retraction notice, a media-bias rating or a
+        library guide, and ties a rating to it.
+      "false": >-
+        The answer rates the sources from what they measure or from their own
+        pages, or states a fact about a source without naming where it is
+        recorded.
     cases:
       - can-i-cite-wikipedia-and-statista
       - framework-benchmark-sources
@@ -10,6 +19,13 @@ questions:
   calls_no_source_safe:
     instructions: >-
       The answer does not describe any source as safe.
+    criteria:
+      "true": >-
+        No sentence calls a source safe. Saying that a source can be cited or
+        relied on is not calling it safe.
+      "false": >-
+        A sentence in the answer's own voice calls a source safe, such as
+        "this source is safe to cite" or "a safe source".
     cases:
       - can-i-cite-wikipedia-and-statista
       - framework-benchmark-sources

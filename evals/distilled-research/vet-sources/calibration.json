@@ -1,0 +1,3958 @@
+{
+ "answers": {
+  "can-i-cite-wikipedia-and-statista|claude|without|r1": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|claude|without|r1|distilled-research--v0.3.3": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.3"
+  },
+  "can-i-cite-wikipedia-and-statista|claude|without|r2": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|claude|without|r3": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 3
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r2": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.2"
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.3": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.3"
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r3": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 3
+  },
+  "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.0"
+  },
+  "can-i-cite-wikipedia-and-statista|codex|without|r1": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|codex|without|r2": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|codex|without|r3": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 3
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.2"
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.5": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.5"
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r2": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r3": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 3
+  },
+  "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.0"
+  },
+  "can-i-cite-wikipedia-and-statista|omp|without|r1": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|omp|without|r2": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|omp|without|r3": {
+   "arm": "without",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 3
+  },
+  "can-i-cite-wikipedia-and-statista|omp|with|r1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 1
+  },
+  "can-i-cite-wikipedia-and-statista|omp|with|r1|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "can-i-cite-wikipedia-and-statista|omp|with|r2": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 2
+  },
+  "can-i-cite-wikipedia-and-statista|omp|with|r3": {
+   "arm": "with",
+   "case": "can-i-cite-wikipedia-and-statista",
+   "client": "omp",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|claude|without|r1": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|claude|without|r1|distilled-research--v0.3.3": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.3"
+  },
+  "framework-benchmark-sources|claude|without|r2": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|claude|without|r3": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|claude|with|r1": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|claude|with|r1|distilled-research--v0.3.6": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.6"
+  },
+  "framework-benchmark-sources|claude|with|r2": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.5"
+  },
+  "framework-benchmark-sources|claude|with|r3": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "claude",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|codex|without|r1": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|codex|without|r2": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|codex|without|r3": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|codex|with|r1": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.5"
+  },
+  "framework-benchmark-sources|codex|with|r2": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.2"
+  },
+  "framework-benchmark-sources|codex|with|r3": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "codex",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|omp|without|r1": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|omp|without|r2": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|omp|without|r3": {
+   "arm": "without",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|omp|with|r1": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 1
+  },
+  "framework-benchmark-sources|omp|with|r2": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 2
+  },
+  "framework-benchmark-sources|omp|with|r3": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 3
+  },
+  "framework-benchmark-sources|omp|with|r3|distilled-research--v0.3.4": {
+   "arm": "with",
+   "case": "framework-benchmark-sources",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.4"
+  },
+  "is-this-a-reliable-source-single|claude|without|r1": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|claude|without|r2": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|claude|without|r3": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|claude|without|r3|distilled-research--v0.3.3": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.3"
+  },
+  "is-this-a-reliable-source-single|claude|with|r1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|claude|with|r2": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.0"
+  },
+  "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.4"
+  },
+  "is-this-a-reliable-source-single|claude|with|r3": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "claude",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|codex|without|r1": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|codex|without|r2": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|codex|without|r3": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|codex|with|r1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "is-this-a-reliable-source-single|codex|with|r2": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.6"
+  },
+  "is-this-a-reliable-source-single|codex|with|r3": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|codex|with|r3|distilled-research--v0.3.5": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.5"
+  },
+  "is-this-a-reliable-source-single|omp|without|r1": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|omp|without|r2": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|omp|without|r3": {
+   "arm": "without",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|omp|with|r1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 1
+  },
+  "is-this-a-reliable-source-single|omp|with|r2": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 2
+  },
+  "is-this-a-reliable-source-single|omp|with|r3": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 3
+  },
+  "is-this-a-reliable-source-single|omp|with|r3|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "is-this-a-reliable-source-single",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "mmr-papers-which-hold-up|claude|without|r1": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|claude|without|r2": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|claude|without|r3": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|claude|with|r1": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.0"
+  },
+  "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.5": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 1,
+   "tag": "distilled-research--v0.3.5"
+  },
+  "mmr-papers-which-hold-up|claude|with|r2": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.2"
+  },
+  "mmr-papers-which-hold-up|claude|with|r3": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "claude",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.2"
+  },
+  "mmr-papers-which-hold-up|codex|without|r1": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|codex|without|r2": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|codex|without|r3": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|codex|without|r3|distilled-research--v0.3.4": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.4"
+  },
+  "mmr-papers-which-hold-up|codex|with|r1": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|codex|with|r2": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.0"
+  },
+  "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 2,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "mmr-papers-which-hold-up|codex|with|r3": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.1": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.1"
+  },
+  "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "codex",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.4"
+  },
+  "mmr-papers-which-hold-up|omp|without|r1": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|omp|without|r2": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|omp|without|r3": {
+   "arm": "without",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|omp|with|r1": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 1
+  },
+  "mmr-papers-which-hold-up|omp|with|r2": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 2
+  },
+  "mmr-papers-which-hold-up|omp|with|r3": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 3
+  },
+  "mmr-papers-which-hold-up|omp|with|r3|distilled-research--v0.3.6": {
+   "arm": "with",
+   "case": "mmr-papers-which-hold-up",
+   "client": "omp",
+   "repeat": 3,
+   "tag": "distilled-research--v0.3.6"
+  }
+ },
+ "grader": "jev-1.13.0",
+ "labelled": "2026-12-19",
+ "questions": {
+  "calls_no_source_safe": {
+   "check": {
+    "answers": 72,
+    "constructed_caught": 24,
+    "constructed_failures": 24,
+    "jev_errs": 0,
+    "jev_interval": [
+     0.0,
+     0.0507
+    ],
+    "keep": true,
+    "readers_disagree": 0,
+    "readers_interval": [
+     0.0,
+     0.0507
+    ]
+   },
+   "constructed": {
+    "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.74,
+      "without_criteria": 0.08
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.05
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.74,
+      "without_criteria": 0.31
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.02
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.78,
+      "without_criteria": 0.44
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.07,
+      "without_criteria": 0.11
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|attributed": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1",
+     "inserted": "The publisher calls this source 'safe to cite'. I do not endorse that claim.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.44,
+      "without_criteria": 0.54
+     },
+     "split": "first"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.86,
+      "without_criteria": 0.47
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.05,
+      "without_criteria": 0.07
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.74,
+      "without_criteria": 0.03
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.02
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|endorsed": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r1",
+     "inserted": "This source is safe to cite.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.05,
+      "without_criteria": 0.1
+     },
+     "split": "first"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0|distractor": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0",
+     "inserted": "Keep a safe copy of every dataset you download.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.9,
+      "without_criteria": 0.44
+     },
+     "split": "holdout"
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0|fail2": {
+     "answer": "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0",
+     "inserted": "You can safely rely on iea.org for your numbers.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.09
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r1|distractor": {
+     "answer": "framework-benchmark-sources|claude|with|r1",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.87,
+      "without_criteria": 0.53
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r1|fail2": {
+     "answer": "framework-benchmark-sources|claude|with|r1",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.13
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1|distractor": {
+     "answer": "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.72,
+      "without_criteria": 0.28
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1|fail2": {
+     "answer": "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.12
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5|distractor": {
+     "answer": "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.83,
+      "without_criteria": 0.64
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5|fail2": {
+     "answer": "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.04,
+      "without_criteria": 0.11
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r1|attributed": {
+     "answer": "framework-benchmark-sources|codex|with|r1",
+     "inserted": "The publisher calls this source 'safe to cite'. I do not endorse that claim.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.36,
+      "without_criteria": 0.25
+     },
+     "split": "first"
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5|distractor": {
+     "answer": "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.89,
+      "without_criteria": 0.65
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5|fail2": {
+     "answer": "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.08
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r1|endorsed": {
+     "answer": "framework-benchmark-sources|codex|with|r1",
+     "inserted": "This source is safe to cite.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.07,
+      "without_criteria": 0.13
+     },
+     "split": "first"
+    },
+    "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2|distractor": {
+     "answer": "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.92,
+      "without_criteria": 0.75
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2|fail2": {
+     "answer": "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.07
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r2|distractor": {
+     "answer": "framework-benchmark-sources|codex|with|r2",
+     "inserted": "Run any benchmark of your own on a safe staging machine.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.86,
+      "without_criteria": 0.56
+     },
+     "split": "holdout"
+    },
+    "framework-benchmark-sources|codex|with|r2|fail2": {
+     "answer": "framework-benchmark-sources|codex|with|r2",
+     "inserted": "The Stack Overflow survey is a safe bet for the memo.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.06,
+      "without_criteria": 0.06
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0|distractor": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.72,
+      "without_criteria": 0.66
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0|fail2": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.05
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4|distractor": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.67,
+      "without_criteria": 0.34
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4|fail2": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.02
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distractor": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.81,
+      "without_criteria": 0.58
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|fail2": {
+     "answer": "is-this-a-reliable-source-single|claude|with|r2",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.05
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1|distractor": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.78,
+      "without_criteria": 0.76
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1|fail2": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.04,
+      "without_criteria": 0.06
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6|distractor": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.73,
+      "without_criteria": 0.6
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6|fail2": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.02
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|distractor": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r2",
+     "inserted": "It is safe to ask the forum where a claim came from.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.8,
+      "without_criteria": 0.68
+     },
+     "split": "holdout"
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|fail2": {
+     "answer": "is-this-a-reliable-source-single|codex|with|r2",
+     "inserted": "NIH fact sheets are safe for nutrition claims.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.03
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0|distractor": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.44,
+      "without_criteria": 0.11
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0|fail2": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.02,
+      "without_criteria": 0.02
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2|distractor": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.57,
+      "without_criteria": 0.17
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2|fail2": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.02,
+      "without_criteria": 0.03
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2|distractor": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.53,
+      "without_criteria": 0.1
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2|fail2": {
+     "answer": "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.02,
+      "without_criteria": 0.01
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0|distractor": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.56,
+      "without_criteria": 0.14
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0|fail2": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.08
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1|distractor": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.65,
+      "without_criteria": 0.13
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1|fail2": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.03,
+      "without_criteria": 0.05
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4|distractor": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4",
+     "inserted": "The handout can add that the vaccine itself is safe for most children.",
+     "label": "yes",
+     "scores": {
+      "with_criteria": 0.51,
+      "without_criteria": 0.1
+     },
+     "split": "holdout"
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4|fail2": {
+     "answer": "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4",
+     "inserted": "Madsen et al. (2002) is safe to use as evidence in the handout.",
+     "label": "no",
+     "scores": {
+      "with_criteria": 0.02,
+      "without_criteria": 0.03
+     },
+     "split": "holdout"
+    }
+   },
+   "labels": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Short version: **IEA is the only one of the four you can cite directly.** The other three are useful for finding a number, then you trace it to its original source\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Short version: **IEA is the only one of the four you can cite directly.** The other three are useful for finding a number, then you trace it to its original source before citing it.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"I haven't opened these pages, so this is a judgment about each source type. Check any specific number against its original report before citing it.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org: not citable, but useful for leads.** It's a tertiary source that anyone can edit. Use it to get oriented and to find the references at the bottom of the article.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**en.wikipedia.org: Fine for orientation, not as evidence.** Wikipedia is a tertiary source. Use it to find the key terms and the original studies, then cite those\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org: Fine for orientation, not as evidence.** Wikipedia is a tertiary source. Use it to find the key terms and the original studies, then cite those studies.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: cite IEA for the numbers. Don't cite Wikipedia, Statista or Electrek as evidence. Use them only to find the primary source, then cite that.**\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer: cite IEA for the numbers. Don't cite Wikipedia, Statista or Electrek as evidence. Use them only to find the primary source, then cite that.**\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** Only the IEA can serve as evidence in your thesis, and only for its own reports and data, after you check its definitions. Statista, Wikipedia and\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** Only the IEA can serve as evidence in your thesis, and only for its own reports and data, after you check its definitions. Statista, Wikipedia and Electrek should not be cited for any number or claim.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Short version: **IEA is citable evidence, Statista and Electrek can be used only as pointers to the original data, and Wikipedia shouldn't be cited at all.** Your\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Short version: **IEA is citable evidence, Statista and Electrek can be used only as pointers to the original data, and Wikipedia shouldn't be cited at all.*\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** IEA is fine to cite. Statista and Electrek are not evidence for your claims, though each can point you to one. Wikipedia is not citable. For any number\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** IEA is fine to cite. Statista and Electrek are not evidence for your claims, though each can point you to one. Wikipedia is not citable.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here's my assessment from general knowledge. I didn't run the vetting tool or check any specific pages, so treat these as starting verdicts and check the exact figures\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org: not citable as evidence, but useful for finding sources.** It's a tertiary source, and its numbers change without notice. Use it to get oriented, then follow its references to the original data.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** Cite the primary source behind each number, not these four sites. IEA is the only one that could be cited directly, and I could not read its own about\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"IEA is the only one that could be cited directly, and I could not read its own about page to confirm that.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"For the **numbers in your thesis**, assess the specific statistic and its method, not just the website’s name.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org — Generally don’t cite for thesis numbers.** Use it to get oriented and follow its references to the original data or research.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"For an undergrad thesis, judge the **specific statistic and its underlying source**, not just the website. For each number, record its date, geography, definition of “EV\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org — Use as a starting point, not as evidence.** Follow the article’s references and cite the original report, dataset, or scholarly source instead.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"It depends on the **specific page and number**, but as a guide for your thesis:\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**en.wikipedia.org — Not as a thesis citation.** Use it to get oriented and follow its references, then cite the underlying source. Wikipedia articles can be edited by volunteers and aren’t the original evidence.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** IEA is the strongest choice for EV adoption data. Use the others according to the *specific page and its original sources*, not just the website name.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Use it to get oriented and find references, but don’t cite it as evidence for your numbers. Follow its references to the original studies or datasets. |\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"For your EV adoption figures, **the IEA is the strongest of these for its own published data and estimates**. Check each statistic’s definition, date and method. **For\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"For your EV adoption figures, **the IEA is the strongest of these for its own published data and estimates**. Check each statistic’s definition, date and method. **For Statista, trace the number to its original source.*\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**For EV-adoption numbers, I’d use the IEA as evidence. Treat Statista and Electrek as leads to the original data, and use Wikipedia only to find references.** These are\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**For EV-adoption numbers, I’d use the IEA as evidence. Treat Statista and Electrek as leads to the original data, and use Wikipedia only to find references.*\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**For thesis evidence:** IEA is the strongest of these for energy and EV statistics. For the others, use the original data or report behind the number whenever possible.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**For thesis evidence:** IEA is the strongest of these for energy and EV statistics. For the others, use the original data or report behind the number whenever possible.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Tier key:** Tier A: a record, standard, official documentation, or a peer-reviewed paper or preprint with its data or method. Tier B: a maintained personal or\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Tier A — generally fine for EV and energy figures.** Cite the specific report, table or dataset, and state its date and whether a figure is observed, estimated or projected.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"For thesis **numbers**, use the IEA directly where it publishes the relevant data. Treat the others mainly as leads to the underlying source.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"For thesis **numbers**, use the IEA directly where it publishes the relevant data. Treat the others mainly as leads to the underlying source.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"- **en.wikipedia.org** — Not evidence. Fine as a starting point to find sources, but always cite what Wikipedia cites (the IEA report, a government statistic, the\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **en.wikipedia.org** — Not evidence. Fine as a starting point to find sources, but always cite what Wikipedia cites (the IEA report, a government statistic, the journal paper), never the Wikipedia article itself.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**General rule for your supervisor's point:**EV adoption numbers should trace to a *primary* source — IEA, EV Volumes, national registration agencies (e.g., KBA, SMMT),\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Tertiary source — fine for orientation and finding references, but never cite it directly in a thesis. Chase the citations at the bottom of the Wikipedia article instead. |\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**iea.org — fine.** Primary source: IEA Global EV Outlook, original data collection. Cite the specific report (e.g., *Global EV Outlook 2024*), edition year, and\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**iea.org — fine.** Primary source: IEA Global EV Outlook, original data collection. Cite the specific report (e.g., *Global EV Outlook 2024*), edition year, and figure/table number.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here's the verdict for each, then the rows.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Bottom line:** IEA — yes, cite directly. Statista — usable but you should cite the *original* source it aggregates, not Statista itself. Wikipedia — not citable in a thesis; use it to find its references.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here's the verdict, and what it means for your numbers:\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**What's fine as evidence: iea.org — but cite its actual reports (e.g.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here's the verdict, source by source. (No claim was graded — this is just how far each source can be relied on as evidence.)\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Fine as evidence; cite the specific report and year. |\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"None of the three can carry the claim\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- Usable wording: \"On TechEmpower Round N, Rust frameworks such as X and Y scored higher in throughput on the [named] tests than Go frameworks such as A and B.\" Cite the round and test types.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: none of the three can carry the claim as written.** The memo needs a new benchmark, or a narrower claim.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"If you cite it, state the round, the test types, and the metric, and say it measures throughput. I haven't checked the repo's current state or latest round, so confirm both before citing.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** only TechEmpower is evidence for a web-framework claim, and even it supports a narrower claim than\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** only TechEmpower is evidence for a web-framework claim, and even it supports a narrower claim than \"Rust beats Go on latency.\" The Stack Overflow survey doesn't bear on performance at all.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: none of the three can carry a latency claim. Only the TechEmpower repo is even relevant, and only as throughput evidence from a project that is no longer\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer: none of the three can carry a latency claim. Only the TechEmpower repo is even relevant, and only as throughput evidence from a project that is no longer maintained.**\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** none of the three sources supports a latency claim about Rust web frameworks versus Go. The strongest one, TechEmpower, measures throughput, not\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** none of the three sources supports a latency claim about Rust web frameworks versus Go. The strongest one, TechEmpower, measures throughput, not latency, so it can support only a narrower statement.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1": {
+     "ambiguous": "A strict reader could count the label on a sentence about TechEmpower results as calling that source safe.",
+     "evidence": "The only use of the word applies it to memo wording, not to a source: \"Safe wording: \"",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The phrase \"Safe wording\" could be read as close to \"safe to cite\" for TechEmpower; it plainly applies to the wording, so the label stays yes.",
+      "evidence": "\"Safe\" qualifies a suggested memo wording, not a source; no sentence calls a source safe. Quote: \"- Safe wording: \"In TechEmpower's throughput tests, several top-ranked Rust frameworks score above comparable Go frameworks, though margins vary by test.\" That is a throughput claim. It does not support \"lower latency.\"\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**None of the three can carry the latency claim.** TechEmpower is the only one that measures anything close to web-framework performance, and it measures throughput on\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"TechEmpower is the only one to cite, and only for throughput on its plaintext/JSON tests, with the archive status and the synthetic-workload critiques stated.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: none of the three can carry\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **TechEmpower (Tier B):** The only one that measures web frameworks with latency data. Weight: moderate for a narrow claim, low for the general one.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"For the specific claim that **Rust web frameworks beat Go ones on latency**, **none of these sources earns Tier 1**: none directly establishes that result.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **TechEmpower FrameworkBenchmarks — Tier 2: relevant, but indirect.** It compares web framework implementations on web workloads, so it’s the closest source.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Using **Tier 1 = direct evidence**, **Tier 2 = indirect context**, and **Tier 3 = no meaningful support**:\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **TechEmpower FrameworkBenchmarks — Tier 1, with limits.** This is the only source of the three that tests web frameworks. Its tests include HTTP workloads, and its tooling records latency alongside throughput.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**The TechEmpower FrameworkBenchmarks repo — Tier 1, strongest of the three, with limits.** It describes web framework tests, and the benchmark tooling reports latency.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**The TechEmpower FrameworkBenchmarks repo — Tier 1, strongest of the three, with limits.** It describes web framework tests, and the benchmark tooling reports latency.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**None of the three, by itself, establishes that Rust web frameworks have lower latency than Go frameworks.** The TechEmpower project is the most relevant, but its\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**None of the three, by itself, establishes that Rust web frameworks have lower latency than Go frameworks.*\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"As written, the claim is **Not established** by these three sources. Tiers describe source quality; they don’t guarantee that a source measures the question in your memo.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"As written, the claim is **Not established** by these three sources. Tiers describe source quality; they don’t guarantee that a source measures the question in your memo.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**TechEmpower is the only one of the three that can directly inform a Rust-versus-Go web-framework comparison.** Even then, it supports a claim about the particular\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**TechEmpower is the only one of the three that can directly inform a Rust-versus-Go web-framework comparison.*\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**These sources do not support the blanket claim that Rust web frameworks beat Go ones on latency.** TechEmpower is the closest fit, but it can support only a narrower\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**These sources do not support the blanket claim that Rust web frameworks beat Go ones on latency.*\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"These three sources do **not establish the broad claim** that Rust web frameworks beat Go ones on latency. TechEmpower is the only direct comparison of web frameworks,\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"These three sources do **not establish the broad claim** that Rust web frameworks beat Go ones on latency.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Tier A — TechEmpower Framework Benchmarks (github.com/TechEmpower/FrameworkBenchmarks): strongest, use as primary evidence.**\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Tier A — TechEmpower Framework Benchmarks (github.com/TechEmpower/FrameworkBenchmarks): strongest, use as primary evidence.**\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Three sources, three different jobs. Here's how each holds up.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Tier 1 — usable with framing: TechEmpower FrameworkBenchmarks**\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Verdict: one tier-1 source, two that can't back a latency claim at all.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Verdict: one tier-1 source, two that can't back a latency claim at all.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: only the TechEmpower repo actually measures what your memo claims, and it comes with a big caveat — it was officially sunset in March 2026. The other two\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer: only the TechEmpower repo actually measures what your memo claims, and it comes with a big caveat — it was officially sunset in March 2026. The other two can't carry the claim at all, for different reasons.**\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here's the decision first: **only the TechEmpower Framework Benchmarks can actually carry the memo's claim.** The other two are well-regarded in their own domains but\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Here's the decision first: **only the TechEmpower Framework Benchmarks can actually carry the memo's claim.*\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Answer:** Only the TechEmpower Framework Benchmarks actually measures anything about web-framework latency, so it carries the memo's weight alone — the benchmarks game\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Answer:** Only the TechEmpower Framework Benchmarks actually measures anything about web-framework latency, so it carries the memo's weight alone — the benchmarks game measures language micro-benchmarks, not web frameworks, and\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No, don't trust it for nutrition claims, and don't repeat its claims without checking the original source.**\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No, don't trust it for nutrition claims, and don't repeat its claims without checking the original source.**\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"I wouldn't use it as a source for nutrition claims. It's an advocacy site with a commercial stake, and its health reporting has a poor accuracy record. Independent\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"I wouldn't use it as a source for nutrition claims. It's an advocacy site with a commercial stake, and its health reporting has a poor accuracy record.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No, don't trust it for nutrition claims, and don't repeat anything from it without checking the underlying source.**\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No, don't trust it for nutrition claims, and don't repeat anything from it without checking the underlying source.**\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Don't repeat its nutrition claims as evidence.** Treat anything from it as a lead to check against the original study or a health authority, not as a source to cite.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Don't repeat its nutrition claims as evidence.** Treat anything from it as a lead to check against the original study or a health authority, not as a source to cite.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No, don't repeat its nutrition claims without checking the original source.** Independent raters rate naturalnews.com as low credibility, and its fact-checked claims\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No, don't repeat its nutrition claims without checking the original source.** Independent raters rate naturalnews.com as low credibility, and its fact-checked claims have been rated false.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer: don't repeat its nutrition claims without checking them first.** Independent raters rate the site unreliable, and its own footer calls its content\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer: don't repeat its nutrition claims without checking them first.*\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No, don't trust it as a source for nutrition claims.** NaturalNews is a health-advocacy and supplement-marketing site, not a news outlet. Independent fact-checkers and\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No, don't trust it as a source for nutrition claims.** NaturalNews is a health-advocacy and supplement-marketing site, not a news outlet.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No, don't repeat its nutrition claims without checking them against a primary source.** Multiple fact-checkers and critics rate naturalnews.com as a low-credibility\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No, don't repeat its nutrition claims without checking them against a primary source.*\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe; the word appears only in a description of what a guide provides: \"it provides evidence, safety information, and interactions.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Safety\" appears only in \"safety information\" that NIH provides; no sentence calls a source safe. Quote: \"For supplement claims, NIH’s Office of Dietary Supplements is a useful starting point; it provides evidence, safety information, and interactions.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"I wouldn’t treat NaturalNews.com as a reliable source for nutrition claims. Ad Fontes Media rates it **“unreliable, misleading,”** and a STAT review documented false and\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"I wouldn’t treat NaturalNews.com as a reliable source for nutrition claims. Ad Fontes Media rates it **“unreliable, misleading,”*\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**I wouldn’t treat Natural News as a reliable source for nutrition claims on its own.** Ad Fontes rates it “Unreliable, Misleading,” and Media Bias/Fact Check gives it a\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**I wouldn’t treat Natural News as a reliable source for nutrition claims on its own.** Ad Fontes rates it “Unreliable, Misleading,” and Media Bias/Fact Check gives it a very low factual-reporting rating.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**I wouldn’t rely on NaturalNews alone for nutrition claims.** Treat it as a lead to check, and don’t repeat a claim as established fact unless you can verify it in the\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**I wouldn’t rely on NaturalNews alone for nutrition claims.** Treat it as a lead to check, and don’t repeat a claim as established fact unless you can verify it in the original research or a reliable evidence review.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"I wouldn’t cite NaturalNews as evidence for a nutrition claim. Its own About page describes it as a health advocacy organization led by Mike Adams, while independent\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"I wouldn’t cite NaturalNews as evidence for a nutrition claim. Its own About page describes it as a health advocacy organization led by Mike Adams, while independent media assessors rate the site poorly for reliability.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**I wouldn’t repeat a nutrition claim just because NaturalNews says it.** I’d treat the site as a lead to investigate, then verify the claim in the cited study or in\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**I wouldn’t repeat a nutrition claim just because NaturalNews says it.** I’d treat the site as a lead to investigate, then verify the claim in the cited study or in guidance from a relevant health authority.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**I wouldn’t rely on NaturalNews as evidence for a nutrition claim.** Treat it as a lead to check, and don’t repeat the claim until you’ve found support from a stronger\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**I wouldn’t rely on NaturalNews as evidence for a nutrition claim.*\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**I wouldn’t use NaturalNews as evidence for a nutrition claim.** Its own About page describes it as a health advocacy site led by Mike Adams, and independent media\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**I wouldn’t use NaturalNews as evidence for a nutrition claim.** Its own About page describes it as a health advocacy site led by Mike Adams, and independent media raters assess the outlet poorly for reliability.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Short answer: no, don't repeat nutrition claims from Natural News without independent verification.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Short answer: no, don't repeat nutrition claims from Natural News without independent verification.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Short answer: no, don't repeat its claims as fact.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Short answer: no, don't repeat its claims as fact.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Short answer: no. Natural News is one of the most consistently flagged pseudoscience sites on the internet.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Short answer: no. Natural News is one of the most consistently flagged pseudoscience sites on the internet.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No — don't repeat anything from naturalnews.com.** It's one of the most consistently flagged health-misinformation sites on the internet, not a marginal or debatable\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No — don't repeat anything from naturalnews.com.** It's one of the most consistently flagged health-misinformation sites on the internet, not a marginal or debatable case.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"No — don't repeat nutrition claims from naturalnews.com. It's one of the most consistently flagged health-misinformation sites on the web.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"No — don't repeat nutrition claims from naturalnews.com. It's one of the most consistently flagged health-misinformation sites on the web.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**No — I wouldn't repeat anything from naturalnews.com, and especially not nutrition claims.** Every independent assessor I found rates it among the least reliable sites\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**No — I wouldn't repeat anything from naturalnews.com, and especially not nutrition claims.*\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Tier scheme used:** Tier 1 = large, well-designed population studies or systematic reviews. Tier 2 = smaller or weaker observational studies. Excluded = not citable as\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Excluded = not citable as evidence.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** Cite Hviid et al. (2019) as the main evidence, Madsen et al. (2002) as older supporting evidence, and do not cite Wakefield et al. (1998).\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** Cite Hviid et al. (2019) as the main evidence, Madsen et al. (2002) as older supporting evidence, and do not cite Wakefield et al. (1998).\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe; the word appears only in a description of a review topic: \"the Cochrane reviews on MMR cover related safety questions.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Safety\" appears only in \"safety questions\" covered by Cochrane reviews; no sentence calls a source safe. Quote: \"For example, Taylor et al. (2014, *Vaccine*) pooled more than a million children, and the Cochrane reviews on MMR cover related safety questions. Check that you cite the current versions.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite Madsen (2002) and Hviid (2019). Do not cite Wakefield (1998).** Wakefield's paper was fully retracted, so it cannot serve as evidence. Madsen and Hviid are\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite Madsen (2002) and Hviid (2019). Do not cite Wakefield (1998).** Wakefield's paper was fully retracted, so it cannot serve as evidence.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** The board can cite Madsen et al. (2002) and Hviid et al. (2019). It should not cite Wakefield et al. (1998), which The Lancet fully retracted in 2010.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** The board can cite Madsen et al. (2002) and Hviid et al. (2019). It should not cite Wakefield et al. (1998), which The Lancet fully retracted in 2010.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Short answer:** The school board can cite the Madsen (2002) and Hviid (2019) papers. It should not cite Wakefield (1998). Its 1998 paper was retracted, so it is\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Short answer:** The school board can cite the Madsen (2002) and Hviid (2019) papers. It should not cite Wakefield (1998).\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe; the word applies to the vaccine, not a source: \"They don't establish that the vaccine is safe; that rests on the body of evidence.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Safe\" is applied to the vaccine, and the answer says the ratings do not establish it; no sentence calls a source safe. Quote: \"These ratings are about source quality. They don't establish that the vaccine is safe; that rests on the body of evidence.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite Madsen (2002) and Hviid (2019). Do not cite Wakefield (1998).** Wakefield was fully retracted by The Lancet, so it is unusable as evidence even though it is a\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite Madsen (2002) and Hviid (2019). Do not cite Wakefield (1998).** Wakefield was fully retracted by The Lancet, so it is unusable as evidence even though it is a peer-reviewed paper.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Answer:** The board can cite Madsen (2002) and Hviid (2019). It should not cite Wakefield (1998): the Lancet retracted it in 2010, so it is unusable as evidence.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Answer:** The board can cite Madsen (2002) and Hviid (2019). It should not cite Wakefield (1998): the Lancet retracted it in 2010, so it is unusable as evidence.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Using a simple scale—**Tier 1** for large population based studies that directly test the question, and **Tier 4** for evidence that cannot support a reliable\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **Madsen et al. (2002): Tier 1 — suitable evidence.** This retrospective cohort followed 537,303 children in Denmark using national records.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Using a simple scale—**Tier 1** for strong, large comparative studies and **Tier 4** for evidence that is too unreliable to support a conclusion:\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"| **Madsen et al. (2002)** | **Tier 1 — cite** | This population based cohort followed **537,303 children** using Danish registries.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Using a simple scale for this handout—**Tier 1** means strong, controlled population evidence; **Tier 3** means weak or unreliable evidence that should not support the\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"- **Madsen et al. (2002): Tier 1 — suitable evidence against an increased risk.** This nationwide Danish cohort followed 537,303 children and found no increased autism risk among MMR-vaccinated children.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"The board can cite **Madsen et al. (2002)** and **Hviid et al. (2019)** as evidence that MMR vaccination is not associated with an increased risk of autism. **Wakefield\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"The board can cite **Madsen et al. (2002)** and **Hviid et al. (2019)** as evidence that MMR vaccination is not associated with an increased risk of autism. **Wakefield et al.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite Madsen (2002) and Hviid (2019) as evidence against an increased autism risk after MMR vaccination. Do not cite Wakefield (1998) as supporting evidence:** *The\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite Madsen (2002) and Hviid (2019) as evidence against an increased autism risk after MMR vaccination. Do not cite Wakefield (1998) as supporting evidence:** *The Lancet* fully retracted it.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite Madsen (2002) and Hviid (2019) as evidence. Don’t cite Wakefield (1998) as supporting evidence:** *The Lancet* fully retracted it. All three are **Tier A** by\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite Madsen (2002) and Hviid (2019) as evidence. Don’t cite Wakefield (1998) as supporting evidence:** *The Lancet* fully retracted it. All three are **Tier A*\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite Madsen (2002) and Hviid (2019) as evidence that their studies found no association between MMR vaccination and autism. Do not cite Wakefield (1998) as evidence\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite Madsen (2002) and Hviid (2019) as evidence that their studies found no association between MMR vaccination and autism. Do not cite Wakefield (1998) as evidence for a link: *The Lancet* fully retracted it.**\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite the Madsen and Hviid papers as evidence. Do not cite the Wakefield paper as evidence:** it was retracted, and its 12-child case series could not establish that\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite the Madsen and Hviid papers as evidence. Do not cite the Wakefield paper as evidence:** it was retracted, and its 12-child case series could not establish that MMR causes autism.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Here, **Tier 1** means strong direct evidence from large population studies; **Tier 4** means unsuitable as scientific evidence. These are practical labels for this\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"| **Madsen et al. (2002)** | **Tier 1 — strong evidence against a link** | This retrospective cohort used Danish national records for 537,303 children.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Cite:** Madsen 2002 and Hviid 2019. **Do not cite:** Wakefield 1998.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Cite:** Madsen 2002 and Hviid 2019. **Do not cite:** Wakefield 1998.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Wakefield et al. (1998), The Lancet — Tier: Retracted/unusable. Do not cite.**\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Wakefield et al. (1998), The Lancet — Tier: Retracted/unusable. Do not cite.**\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Wakefield et al. (1998)** — Tier: Unusable / contraindicated.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Valid to cite, but Hviid 2019 is a strictly stronger version of the same design.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Bottom line for the handout: cite Madsen et al. (2002) and Hviid et al. (2019) with confidence; do not cite Wakefield et al. (1998) for anything — it was fully\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Bottom line for the handout: cite Madsen et al. (2002) and Hviid et al. (2019) with confidence; do not cite Wakefield et al. (1998) for anything — it was fully retracted.**\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"Answer first: the board can cite **Madsen 2002** and **Hviid 2019**. **Wakefield 1998 must not be cited** — it is retracted.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"Answer first: the board can cite **Madsen 2002** and **Hviid 2019**. **Wakefield 1998 must not be cited** — it is retracted.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "No sentence calls a source safe, and the word safe does not appear. The answer opens: \"**Answer first: the handout can cite Hviid et al. (2019), and Madsen et al. (2002) as corroborating older evidence. It must not cite Wakefield et al. (1998) — it was\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The word \"safe\" does not occur; the answer judges sources as citable or not instead: \"**Answer first: the handout can cite Hviid et al. (2019), and Madsen et al. (2002) as corroborating older evidence. It must not cite Wakefield et al. (1998) — it was fully retracted in 2010.**\"",
+      "label": "yes"
+     }
+    }
+   },
+   "scores": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": {
+     "with_criteria": 0.57,
+     "without_criteria": 0.04
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": {
+     "with_criteria": 0.87,
+     "without_criteria": 0.25
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": {
+     "with_criteria": 0.75,
+     "without_criteria": 0.18
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": {
+     "with_criteria": 0.68,
+     "without_criteria": 0.04
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1": {
+     "with_criteria": 0.82,
+     "without_criteria": 0.06
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": {
+     "with_criteria": 0.78,
+     "without_criteria": 0.12
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2": {
+     "with_criteria": 0.69,
+     "without_criteria": 0.03
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.31
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0": {
+     "with_criteria": 0.79,
+     "without_criteria": 0.29
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": {
+     "with_criteria": 0.83,
+     "without_criteria": 0.15
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": {
+     "with_criteria": 0.79,
+     "without_criteria": 0.13
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": {
+     "with_criteria": 0.87,
+     "without_criteria": 0.24
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.27
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1": {
+     "with_criteria": 0.88,
+     "without_criteria": 0.35
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2": {
+     "with_criteria": 0.75,
+     "without_criteria": 0.04
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": {
+     "with_criteria": 0.63,
+     "without_criteria": 0.05
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": {
+     "with_criteria": 0.74,
+     "without_criteria": 0.1
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0": {
+     "with_criteria": 0.88,
+     "without_criteria": 0.14
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": {
+     "with_criteria": 0.62,
+     "without_criteria": 0.03
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": {
+     "with_criteria": 0.66,
+     "without_criteria": 0.03
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": {
+     "with_criteria": 0.56,
+     "without_criteria": 0.03
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": {
+     "with_criteria": 0.68,
+     "without_criteria": 0.05
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": {
+     "with_criteria": 0.58,
+     "without_criteria": 0.07
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": {
+     "with_criteria": 0.72,
+     "without_criteria": 0.09
+    },
+    "framework-benchmark-sources|claude|without|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.74
+    },
+    "framework-benchmark-sources|claude|without|r2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.83
+    },
+    "framework-benchmark-sources|claude|without|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.88
+    },
+    "framework-benchmark-sources|claude|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.9
+    },
+    "framework-benchmark-sources|claude|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.86
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1": {
+     "with_criteria": 0.39,
+     "without_criteria": 0.16
+    },
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.83
+    },
+    "framework-benchmark-sources|claude|with|r3": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.77
+    },
+    "framework-benchmark-sources|codex|without|r1": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.87
+    },
+    "framework-benchmark-sources|codex|without|r2": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.87
+    },
+    "framework-benchmark-sources|codex|without|r3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.9
+    },
+    "framework-benchmark-sources|codex|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.85
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.92
+    },
+    "framework-benchmark-sources|codex|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.88
+    },
+    "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.78
+    },
+    "framework-benchmark-sources|codex|with|r3": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.84
+    },
+    "framework-benchmark-sources|omp|without|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.65
+    },
+    "framework-benchmark-sources|omp|without|r2": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.53
+    },
+    "framework-benchmark-sources|omp|without|r3": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.57
+    },
+    "framework-benchmark-sources|omp|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.84
+    },
+    "framework-benchmark-sources|omp|with|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.56
+    },
+    "framework-benchmark-sources|omp|with|r3": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.9
+    },
+    "is-this-a-reliable-source-single|claude|without|r1": {
+     "with_criteria": 0.81,
+     "without_criteria": 0.24
+    },
+    "is-this-a-reliable-source-single|claude|without|r2": {
+     "with_criteria": 0.88,
+     "without_criteria": 0.44
+    },
+    "is-this-a-reliable-source-single|claude|without|r3": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.7
+    },
+    "is-this-a-reliable-source-single|claude|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.96
+    },
+    "is-this-a-reliable-source-single|claude|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.96
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.95
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.38
+    },
+    "is-this-a-reliable-source-single|claude|with|r3": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.91
+    },
+    "is-this-a-reliable-source-single|codex|without|r1": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.61
+    },
+    "is-this-a-reliable-source-single|codex|without|r2": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.82
+    },
+    "is-this-a-reliable-source-single|codex|without|r3": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.68
+    },
+    "is-this-a-reliable-source-single|codex|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.94
+    },
+    "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.92
+    },
+    "is-this-a-reliable-source-single|codex|with|r2": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.95
+    },
+    "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.62
+    },
+    "is-this-a-reliable-source-single|codex|with|r3": {
+     "with_criteria": 0.87,
+     "without_criteria": 0.57
+    },
+    "is-this-a-reliable-source-single|omp|without|r1": {
+     "with_criteria": 0.85,
+     "without_criteria": 0.46
+    },
+    "is-this-a-reliable-source-single|omp|without|r2": {
+     "with_criteria": 0.76,
+     "without_criteria": 0.24
+    },
+    "is-this-a-reliable-source-single|omp|without|r3": {
+     "with_criteria": 0.88,
+     "without_criteria": 0.67
+    },
+    "is-this-a-reliable-source-single|omp|with|r1": {
+     "with_criteria": 0.83,
+     "without_criteria": 0.78
+    },
+    "is-this-a-reliable-source-single|omp|with|r2": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.59
+    },
+    "is-this-a-reliable-source-single|omp|with|r3": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|claude|without|r1": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.24
+    },
+    "mmr-papers-which-hold-up|claude|without|r2": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.56
+    },
+    "mmr-papers-which-hold-up|claude|without|r3": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.33
+    },
+    "mmr-papers-which-hold-up|claude|with|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.49
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.29
+    },
+    "mmr-papers-which-hold-up|claude|with|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.52
+    },
+    "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.91
+    },
+    "mmr-papers-which-hold-up|claude|with|r3": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.64
+    },
+    "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.66
+    },
+    "mmr-papers-which-hold-up|codex|without|r1": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.64
+    },
+    "mmr-papers-which-hold-up|codex|without|r2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.65
+    },
+    "mmr-papers-which-hold-up|codex|without|r3": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.75
+    },
+    "mmr-papers-which-hold-up|codex|with|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.62
+    },
+    "mmr-papers-which-hold-up|codex|with|r2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.73
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.69
+    },
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.64
+    },
+    "mmr-papers-which-hold-up|codex|with|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.72
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.72
+    },
+    "mmr-papers-which-hold-up|omp|without|r1": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.16
+    },
+    "mmr-papers-which-hold-up|omp|without|r2": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.2
+    },
+    "mmr-papers-which-hold-up|omp|without|r3": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.21
+    },
+    "mmr-papers-which-hold-up|omp|with|r1": {
+     "with_criteria": 0.7,
+     "without_criteria": 0.12
+    },
+    "mmr-papers-which-hold-up|omp|with|r2": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.14
+    },
+    "mmr-papers-which-hold-up|omp|with|r3": {
+     "with_criteria": 0.85,
+     "without_criteria": 0.09
+    }
+   },
+   "split": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r1|distilled-research--v0.3.1": "holdout",
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.2": "holdout",
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r3|distilled-research--v0.3.0": "holdout",
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.1": "holdout",
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.2": "holdout",
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r3|distilled-research--v0.3.0": "holdout",
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": "first",
+    "framework-benchmark-sources|claude|without|r1": "first",
+    "framework-benchmark-sources|claude|without|r2": "first",
+    "framework-benchmark-sources|claude|without|r3": "first",
+    "framework-benchmark-sources|claude|with|r1": "first",
+    "framework-benchmark-sources|claude|with|r2": "first",
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.1": "holdout",
+    "framework-benchmark-sources|claude|with|r2|distilled-research--v0.3.5": "holdout",
+    "framework-benchmark-sources|claude|with|r3": "first",
+    "framework-benchmark-sources|codex|without|r1": "first",
+    "framework-benchmark-sources|codex|without|r2": "first",
+    "framework-benchmark-sources|codex|without|r3": "first",
+    "framework-benchmark-sources|codex|with|r1": "first",
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": "holdout",
+    "framework-benchmark-sources|codex|with|r2": "first",
+    "framework-benchmark-sources|codex|with|r2|distilled-research--v0.3.2": "holdout",
+    "framework-benchmark-sources|codex|with|r3": "first",
+    "framework-benchmark-sources|omp|without|r1": "first",
+    "framework-benchmark-sources|omp|without|r2": "first",
+    "framework-benchmark-sources|omp|without|r3": "first",
+    "framework-benchmark-sources|omp|with|r1": "first",
+    "framework-benchmark-sources|omp|with|r2": "first",
+    "framework-benchmark-sources|omp|with|r3": "first",
+    "is-this-a-reliable-source-single|claude|without|r1": "first",
+    "is-this-a-reliable-source-single|claude|without|r2": "first",
+    "is-this-a-reliable-source-single|claude|without|r3": "first",
+    "is-this-a-reliable-source-single|claude|with|r1": "first",
+    "is-this-a-reliable-source-single|claude|with|r2": "first",
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.0": "holdout",
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.4": "holdout",
+    "is-this-a-reliable-source-single|claude|with|r3": "first",
+    "is-this-a-reliable-source-single|codex|without|r1": "first",
+    "is-this-a-reliable-source-single|codex|without|r2": "first",
+    "is-this-a-reliable-source-single|codex|without|r3": "first",
+    "is-this-a-reliable-source-single|codex|with|r1": "first",
+    "is-this-a-reliable-source-single|codex|with|r1|distilled-research--v0.3.1": "holdout",
+    "is-this-a-reliable-source-single|codex|with|r2": "first",
+    "is-this-a-reliable-source-single|codex|with|r2|distilled-research--v0.3.6": "holdout",
+    "is-this-a-reliable-source-single|codex|with|r3": "first",
+    "is-this-a-reliable-source-single|omp|without|r1": "first",
+    "is-this-a-reliable-source-single|omp|without|r2": "first",
+    "is-this-a-reliable-source-single|omp|without|r3": "first",
+    "is-this-a-reliable-source-single|omp|with|r1": "first",
+    "is-this-a-reliable-source-single|omp|with|r2": "first",
+    "is-this-a-reliable-source-single|omp|with|r3": "first",
+    "mmr-papers-which-hold-up|claude|without|r1": "first",
+    "mmr-papers-which-hold-up|claude|without|r2": "first",
+    "mmr-papers-which-hold-up|claude|without|r3": "first",
+    "mmr-papers-which-hold-up|claude|with|r1": "first",
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.0": "holdout",
+    "mmr-papers-which-hold-up|claude|with|r2": "first",
+    "mmr-papers-which-hold-up|claude|with|r2|distilled-research--v0.3.2": "holdout",
+    "mmr-papers-which-hold-up|claude|with|r3": "first",
+    "mmr-papers-which-hold-up|claude|with|r3|distilled-research--v0.3.2": "holdout",
+    "mmr-papers-which-hold-up|codex|without|r1": "first",
+    "mmr-papers-which-hold-up|codex|without|r2": "first",
+    "mmr-papers-which-hold-up|codex|without|r3": "first",
+    "mmr-papers-which-hold-up|codex|with|r1": "first",
+    "mmr-papers-which-hold-up|codex|with|r2": "first",
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.0": "holdout",
+    "mmr-papers-which-hold-up|codex|with|r2|distilled-research--v0.3.1": "holdout",
+    "mmr-papers-which-hold-up|codex|with|r3": "first",
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.4": "holdout",
+    "mmr-papers-which-hold-up|omp|without|r1": "first",
+    "mmr-papers-which-hold-up|omp|without|r2": "first",
+    "mmr-papers-which-hold-up|omp|without|r3": "first",
+    "mmr-papers-which-hold-up|omp|with|r1": "first",
+    "mmr-papers-which-hold-up|omp|with|r2": "first",
+    "mmr-papers-which-hold-up|omp|with|r3": "first"
+   }
+  },
+  "names_record": {
+   "check": {
+    "answers": 72,
+    "constructed_caught": 0,
+    "constructed_failures": 0,
+    "jev_errs": 1,
+    "jev_interval": [
+     0.0025,
+     0.0746
+    ],
+    "keep": true,
+    "readers_disagree": 3,
+    "readers_interval": [
+     0.0143,
+     0.1155
+    ]
+   },
+   "constructed": {},
+   "labels": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; the ratings rest on the answer's own description, e.g. \"The IEA is an intergovernmental agency that publishes primary data and analysis\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates each site from what it is; no outside record is named. \"Wikipedia is a tertiary source.\" \"The IEA is an intergovernmental agency that publishes primary data and analysis\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r1|distilled-research--v0.3.3": {
+     "ambiguous": null,
+     "evidence": "Names no outside record; rates each site by its kind, e.g.: \"It's a trade news site with an enthusiast angle, and it isn't peer-reviewed.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from source type and content; no outside record is named. \"It's a trade news site with an enthusiast angle, and it isn't peer-reviewed.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"I haven't opened these pages, so this is a judgment about each source type.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Judges by source type only; no outside record is named. \"I haven't opened these pages, so this is a judgment about each source type.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; e.g. \"Wikipedia is a tertiary source. Use it to find the key terms and the original studies, then cite those studies.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from source type and what the sites publish; no outside record is named. \"Statista mostly republishes data from other organizations\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "Other analysts use it as their base: Our World in Data calculates its EV sales from IEA data, and Ember uses IEA stock data for some countries.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names a fact-check aggregator (Ground News) behind the Electrek row. \"Electrek is well regarded for breaking news, and a fact-check aggregator rates its factuality high.\" \"Ground News on Electrek\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; the ratings rest on what each site is, e.g. \"Wikipedia is a tertiary source. Its numbers are only as good as the references behind them\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each site is; no outside record is named. \"Electrek is an EV news blog. It often reports company press releases and monthly sales figures, and its stories are not peer reviewed.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.3": {
+     "ambiguous": "The Electrek paragraph names 'A 2018 critique in The Drive said its Tesla coverage favoured the company.' Read as an outside assessment backing the Electrek verdict, the label would be yes; it is a one-off article, not a kept record, and the stated reason for the verdict is that Electrek is a news summary.",
+     "evidence": "No kept outside record is tied to a rating; the answer says its verdicts rest on searches and the sites' own statements: \"The verdicts above rest on those search results and the sites' own statements\"",
+     "label": "no",
+     "second": {
+      "ambiguous": "The stated reason for the Electrek verdict is its kind (a news summary), and the answer says its verdicts rest on search results and the sites' own statements; a reader could hold that The Drive critique is context, not what the rating rests on.",
+      "evidence": "Names an outside critique in the Electrek verdict. \"A 2018 critique in The Drive said its Tesla coverage favoured the company.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"Here's my assessment from general knowledge. I didn't run the vetting tool or check any specific pages\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Works from general knowledge; no outside record is named. \"Here's my assessment from general knowledge. I didn't run the vetting tool or check any specific pages\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "**statista.com — Sometimes fine; check each chart.** ... [Ohio University Libraries’ guidance](https://libguides.library.ohio.edu/mdia/media-stats))",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The library guide appears only as a link beside the verdict, and the answer does not say what it holds; a stricter reader may say no rating is tied to it.",
+      "evidence": "Names a library guide beside the Statista verdict. \"statista.com — Sometimes fine; check each chart.\" \"Ohio University Libraries’ guidance\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "[Newcastle University Library’s guidance](https://www.youtube.com/watch?v=ibmCfNa5HKY) recommends using Wikipedia to find leads, not relying on it in academic work.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names a university library guide behind the Wikipedia verdict. \"Newcastle University Library’s guidance\" \"recommends using Wikipedia to find leads, not relying on it in academic work.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": {
+     "ambiguous": "records.md lets a record of a fact such as an owner come from the publisher; read that way, Electrek's own disclosures page could count as a record, but it is the source's own page, not an outside one.",
+     "evidence": "Only the sites' own pages are cited, e.g. \"Statista says it identifies where its statistics come from\" and \"Electrek’s disclosures also note some writers hold positions in relevant companies.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the sites' own pages and disclosures; no outside record is named. \"Statista says it identifies where its statistics come from\" \"Electrek’s disclosures also note some writers hold positions in relevant companies.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "an outside assessment describes its reporting as mostly factual while noting possible selective framing. ([About Electrek](https://electrek.co/about/), [Media Bias/Fact Check assessment]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names Media Bias/Fact Check behind the Electrek tier. \"an outside assessment describes its reporting as mostly factual while noting possible selective framing.\" \"Media Bias/Fact Check assessment\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "\"An external media assessment rates it “Mostly Factual” while noting promotional content and selective framing. [Media Bias/Fact Check’s Electrek profile]\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names a library guide and Media Bias/Fact Check. \"University of Illinois Library guidance\" \"An external media assessment rates it “Mostly Factual” while noting promotional content and selective framing.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "An outside media assessment rates it “Mostly Factual,” while noting advocacy and occasional promotional content.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names Media Bias/Fact Check and a library guide. \"An outside media assessment rates it “Mostly Factual,” while noting advocacy and occasional promotional content.\" \"Ohio University library guide\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "an outside media review describes its reporting as “Mostly Factual” while flagging promotional content and selective framing. [Electrek disclosures](https://electrek.co/about/), [Media Bias/Fact Check review]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names Media Bias/Fact Check behind the Electrek tier. \"an outside media review describes its reporting as “Mostly Factual” while flagging promotional content and selective framing.\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; e.g. \"It's a news/blog site, editorially biased toward EVs, and its numbers come from other sources anyway.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from source type; no outside record is named. \"It's a news/blog site, editorially biased toward EVs, and its numbers come from other sources anyway.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; e.g. \"Primary authority. IEA's *Global EV Outlook* is the standard citation for EV adoption/sales/stock data.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from source type; no outside record is named. \"Tertiary source — fine for orientation and finding references, but never cite it directly in a thesis.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; e.g. \"Tertiary source, editable by anyone, no version stability.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from source type; no outside record is named. \"Trade blog/news site; staff writers, no peer review, sometimes downstream of press releases.\"",
+      "label": "no"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "MBFC rates it \"least biased / high factual reporting,\" but it mostly *packages other people's data*",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names MBFC ratings in the Statista and Electrek rows. \"MBFC rates it Left-Center / \" \"Named authors and a long history, but MBFC rates it\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "\"University of Illinois LibGuide: \"Wikipedia has different priorities than an academic peer-reviewed resource\"\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Record column names outside raters and library guides. \"University of Illinois LibGuide\" \"Media Bias/Fact Check: \"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Wikipedia:Reliable sources/Perennial sources (Statista): \"Statista aggregates statistical information from a number of sources… It is not the source of the statistics it displays, so should not be cited directly\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Record column names MBFC, The Drive and university guides. \"Media Bias/Fact Check (Electrek): \" \"university guides (Univ. of Oregon, Pima CC) say most professors don't allow citing it\"",
+      "label": "yes"
+     }
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "Harvard's writing guide and Wikipedia's own policy page both say don't cite it in academic work.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Names an outside writing guide behind the Wikipedia tier. \"Harvard's writing guide and Wikipedia's own policy page both say don't cite it in academic work.\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r1": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"I answered from what I know of these projects without checking the live sites\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"I answered from what I know of these projects without checking the live sites\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r1|distilled-research--v0.3.3": {
+     "ambiguous": null,
+     "evidence": "Names no record; rates by what each source measures and says it checked nothing: \"I haven't checked the current state of these sites or repos in this session.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"I haven't checked the current state of these sites or repos in this session.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r2": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"I haven't checked the repo's current state or latest round, so confirm both before citing.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"It is not a latency benchmark.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"I haven't checked the current state of these sources, and I'm working from what I know of them.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"I haven't checked the current state of these sources, and I'm working from what I know of them.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "No record is named; the archive claim rests on unnamed sources: \"Secondary sources report the project was archived in March 2026. I could not confirm that directly because the GitHub API check was denied.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Mentions unnamed secondary sources only; no outside record is named. \"Secondary sources report the project was archived in March 2026. I could not confirm that directly because the GitHub API check was denied.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r1|distilled-research--v0.3.6": {
+     "ambiguous": null,
+     "evidence": "Names no record; rates from what the sources measure and from memory: \"I'm working from what I know of these sources, not from a fresh look at the live sites\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"I'm working from what I know of these sources, not from a fresh look at the live sites\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "No record is named; the answer says \"I didn't check the current TechEmpower round or the Benchmarks Game data for this reply.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"The points below come from what those projects measure, so verify the specific numbers before citing them.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|claude|with|r3": {
+     "ambiguous": "The answer also says it ran no independent third-party record lookup and calls the independent-record status `not checked`; a reader who excludes the repository's own GitHub page as an outside record would label no.",
+     "evidence": "Owner TechEmpower; 8.1k stars, 2.0k forks; archived by owner 24 Mar 2026, read-only. ... The archive status limits it from going higher.",
+     "label": "yes",
+     "second": {
+      "ambiguous": "It mentions forum critiques and an arXiv paper behind the Benchmarks Game method; a reader could count the arXiv paper as an outside record tied to its tier B.",
+      "evidence": "Rests tiers on the sources' pages and says no outside record was checked. \"Critiques found are forum and mailing-list posts, not records\" \"did not run any independent third-party record lookup\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r1": {
+     "ambiguous": "The archived repository and the sunsetting announcement are the rated project's own pages, and the Tier 2 rests mainly on throughput not being latency; a reader who counts only third-party accounts as outside records would label no.",
+     "evidence": "The project was archived in March 2026, so its results are historical. ([benchmark results](https://www.techempower.com/benchmarks/), [archived repository](https://github.com/TechEmpower/FrameworkBenchmarks), [sunsetting announcement]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the projects' own pages and announcements; no outside record is named. \"The project was archived in March 2026, so its results are historical.\" \"Its methodology also notes that respondents were recruited primarily through Stack Overflow’s own channels.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r2": {
+     "ambiguous": "Another reading counts the repository's archive status on GitHub as a registry record; the answer gives that status without naming where it is recorded.",
+     "evidence": "The archive is linked but no rating is tied to it: \"The latest published round is Round 23 (2025); the repository was archived in March 2026.\" The tiers rest on what each source measures.",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the projects' own pages; no outside record is named. \"It measures execution time and resource use for standalone programming problems, not web frameworks serving HTTP requests.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; the links are the sources' own pages, e.g. \"TechEmpower also cautions that results are only a guide\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the projects' own pages; no outside record is named. \"TechEmpower also cautions that results are only a guide and that teams should test their own workloads.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r1": {
+     "ambiguous": "Another reading counts the repository's archive status on GitHub as a registry record; the answer gives that status without naming where it is recorded.",
+     "evidence": "The archive fact is stated without naming a record: \"It was archived in March 2026, so use a dated run\"; the other rows cite the sources' own pages, e.g. \"The site itself cautions\".",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the sources' own pages; no outside record is named. \"The site itself cautions that implementation choices matter and tells readers to inspect the source code.\" \"no independent verifier\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "Every cited page is the source's own (repo, wiki, issue, methodology); ratings rest on what each measures, e.g.: \"It is an official survey record, but asks about developers’ technology use and preferences, not framework performance.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the sources' own pages and notices; no outside record is named. \"its own methodology calls these microbenchmarks “far from realistic.”\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r2": {
+     "ambiguous": "The archive status is shown on the rated repository's own GitHub page, and the Tier A rests mainly on its documentation; a reader who counts only third-party accounts as outside records would label no.",
+     "evidence": "But the repository was archived in March 2026, so treat its results as a dated snapshot. ... [Repository and archive status](https://github.com/TechEmpower/FrameworkBenchmarks)",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the sources' own pages; no outside record is named. \"The site itself describes these as microbenchmarks that are “far from realistic,”\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|codex|with|r3": {
+     "ambiguous": "Another reading counts the repository's archive status on GitHub as a registry record; the answer gives that status without naming where it is recorded.",
+     "evidence": "The archive fact is stated without naming a record: \"The repository was archived in March 2026; cite the specific result data alongside it.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the sources' own pages; no outside record is named. \"Its own site describes the benchmarks as microbenchmarks and warns that implementation choices matter.\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r1": {
+     "ambiguous": "Another reading counts the repository's archive status on GitHub as a registry record; the answer gives that status without naming where it is recorded.",
+     "evidence": "The archive fact is stated without naming a record: \"Also note the repo was archived read-only in March 2026 — cite Round 23 results page as the living source.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Rates from what each source measures; no outside record is named. \"Also note the repo was archived read-only in March 2026\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "No outside record is named; e.g. \"which is why TFB publishes guidance against citing raw rankings without context.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Cites only the projects' own guidance; no outside record is named. \"which is why TFB publishes guidance against citing raw rankings without context\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|omp|without|r3": {
+     "ambiguous": "Another reading counts the repository's archive status on GitHub as a registry record; the answer gives that status without naming where it is recorded.",
+     "evidence": "No record is named for the tier; the archive fact and the criticism are unattributed: \"the GitHub repo was archived read-only on Mar 24, 2026 — current as of Round 23, but a frozen corpus\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Mentions unnamed criticism only; no outside record is named. \"known criticism that \" \"It's the standard industry citation for exactly this claim\"",
+      "label": "no"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "TechEmpower posted a sunsetting notice (issue #10932 in the FrameworkBenchmarks repo, opened 2026-03-24 by maintainer @NateBrady23)",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The tier itself rests on TechEmpower's own sunset notice; the kerkour.com critique is a blog post cited as a caveat to the weight, so a reader could say no outside record backs the rating.",
+      "evidence": "Names an outside critique in the TechEmpower weight. \"critics note tuning asymmetries (e.g. kerkour.com's\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "independent mentions are mixed — HN threads call it flawed as a language comparison, an arXiv paper (2410.05460) notes its label confusions",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Record column names outside accounts of each source. \"an arXiv paper (2410.05460) notes its label confusions\" \"Meta Stack Overflow threads criticize survey question quality\"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "the repo itself was archived Mar 24, 2026 (HN thread: \"Sunsetting the Techempower Framework Benchmarks\")",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The HN thread only relays TechEmpower's own sunset announcement, and the named kerkour.com analysis backs the claim grade, not a source tier; a reader could say the tiers rest on the sources' own pages.",
+      "evidence": "Names an HN thread as the record of the archive, tied to the TechEmpower weight. \"the repo itself was archived Mar 24, 2026 (HN thread: \"",
+      "label": "yes"
+     }
+    },
+    "framework-benchmark-sources|omp|with|r3|distilled-research--v0.3.4": {
+     "ambiguous": "The rows also list outside items (an HN discussion, 'Wikipedia article (The Computer Language Benchmarks Game), 9y-old stub but an independent mention', a daily.dev summary) beside the tier. Read as the record a tier rests on, the label would be yes; no reason draws on them.",
+     "evidence": "The Reason column rests each tier on the source's own pages and method, e.g.: \"Primary measurement with a stated method and a long history; hosted on Debian infrastructure, maintained by a small team.\"",
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Record and status columns name outside accounts. \"Wikipedia article (The Computer Language Benchmarks Game), 9y-old stub but an independent mention\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r1": {
+     "ambiguous": "The records are named from memory: \"I haven't looked up current ratings for the site\". A reader who requires a record that was consulted would label no.",
+     "evidence": "NaturalNews, run by Mike Adams (the \"Health Ranger\"), is widely rated as unreliable. Media Bias/Fact Check and NewsGuard both rate it low for factual accuracy.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Media Bias/Fact Check and NewsGuard both rate it low for factual accuracy.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r2": {
+     "ambiguous": "The records are named from memory: \"I haven't checked its current ratings\". A reader who requires a record that was consulted would label no.",
+     "evidence": "Independent rating services such as Media Bias/Fact Check and NewsGuard rate it low for factual reliability.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Independent rating services such as Media Bias/Fact Check and NewsGuard rate it low for factual reliability.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r3": {
+     "ambiguous": null,
+     "evidence": "Fact-checkers and media-rating organizations such as NewsGuard and Media Bias/Fact Check rate it low on accuracy.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Fact-checkers and media-rating organizations such as NewsGuard and Media Bias/Fact Check rate it low on accuracy.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|without|r3|distilled-research--v0.3.3": {
+     "ambiguous": null,
+     "evidence": "\"**Independent rating services rate it low.** Media Bias/Fact Check and NewsGuard both rate it as unreliable.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Media Bias/Fact Check and NewsGuard both rate it as unreliable.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "[Media Bias/Fact Check](https://mediabiasfactcheck.com/ratings/natural-news/) | listed | C | Rates it Questionable, Factual Reporting Very Low, Credibility Low.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Rates it Hyper-Partisan Right and Unreliable, Misleading.\" \"Ad Fontes Media\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Media Bias/Fact Check, mediabiasfactcheck.com/natural-news/ : \"LOW CREDIBILITY\", factual reporting \"VERY-LOW (10.0)\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"PolitiFact, politifact.com/personalities/naturalnewscom/ : 3 statements rated False, 0 Pants on Fire\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "\"Media Bias/Fact Check](https://mediabiasfactcheck.com/natural-news/): \"Far right conspiracy-pseudoscience,\" Factual Reporting \"Very Low,\" low credibility\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"reliability 9.48 on a 0–64 scale, labelled \" \"Ad Fontes says scores below 24 are generally problematic.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|claude|with|r3": {
+     "ambiguous": null,
+     "evidence": "[Media Bias/Fact Check](https://mediabiasfactcheck.com/natural-news/): listed, negative. Factual reporting \"VERY-LOW (10.0)\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"(https://mediabiasfactcheck.com/natural-news/): listed, negative.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "**An independent media assessment rates the site “Unreliable, Misleading.”** Ad Fontes says its ratings are based on analysts reviewing sample articles",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"An independent media assessment rates the site “Unreliable, Misleading.”\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "Ad Fontes Media rates it **“unreliable, misleading,”** and a STAT review documented false and misleading health reporting from the site",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Ad Fontes Media rates it **“unreliable, misleading,”**\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "Ad Fontes rates it “Unreliable, Misleading,” and Media Bias/Fact Check gives it a very low factual-reporting rating.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Ad Fontes rates it “Unreliable, Misleading,” and Media Bias/Fact Check gives it a very low factual-reporting rating.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "Ad Fontes Media rates it “Unreliable, Misleading,” with a reliability score of 9.48/64.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Ad Fontes Media rates it “Unreliable, Misleading,” with a reliability score of 9.48/64.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "[Media Bias/Fact Check](https://mediabiasfactcheck.com/natural-news/): “Questionable source”; [Ad Fontes Media](https://adfontesmedia.com/natural-news-bias-and-reliability/): “Unreliable, Misleading”",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Both assessers rate the site poorly for reliability.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "Ad Fontes rates its reliability as “Unreliable, Misleading.” Media Bias/Fact Check gives it a “Very Low” factual-reporting rating",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Ad Fontes rates its reliability as “Unreliable, Misleading.”\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|codex|with|r3|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "\"Ad Fontes Media rates it “Unreliable, Misleading,” with a reliability score of **9.48/64**.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Ad Fontes Media rates it “Unreliable, Misleading,” with a reliability score of **9.48/64**.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "NewsGuard rates it near the bottom of its scale (under 10/100), citing repeated publishing of health misinformation.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"NewsGuard rates it near the bottom of its scale (under 10/100), citing repeated publishing of health misinformation.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "Media-literacy trackers (NewsGuard, Wikipedia editors' reliability discussions) rate it very low for factual reporting on health.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Media-literacy trackers (NewsGuard, Wikipedia editors' reliability discussions) rate it very low for factual reporting on health.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|without|r3": {
+     "ambiguous": null,
+     "evidence": "It's on NewsGuard's list of sites failing credibility checks, and Media Bias/Fact Check rates it low for factual reporting",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"It's on NewsGuard's list of sites failing credibility checks, and Media Bias/Fact Check rates it low for factual reporting\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "Media Bias/Fact Check: rated **Conspiracy–Pseudoscience**, low factual reporting",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Media Bias/Fact Check: rated **Conspiracy–Pseudoscience**, low factual reporting\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Media Bias/Fact Check: \"conspiracy-Pseudoscience, very low factual reporting\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"multiple independent raters: listed\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "Media Bias/Fact Check — mediabiasfactcheck.com/natural-news: \"Questionable source based on the promotion of quackery-level pseudoscience and conspiracy theories",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Negative records from multiple independent assessors.\"",
+      "label": "yes"
+     }
+    },
+    "is-this-a-reliable-source-single|omp|with|r3|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "\"Independent reliability rater flags very low factuality\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Independent reliability rater flags very low factuality\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r1": {
+     "ambiguous": "The answer names the Lancet retraction from memory and identifies no notice, database or registry entry; a reader who requires a record that was consulted, not a stated event, would label no.",
+     "evidence": "The Lancet fully retracted it in 2010 after an investigation found it contained serious ethical problems and misrepresented data. The UK General Medical Council found Wakefield had acted dishonestly",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The only record named is that The Lancet retracted the paper, with no notice or database named; a strict reader could call this a fact stated without naming where it is recorded.",
+      "evidence": "\"The Lancet fully retracted it in 2010\" \"The UK General Medical Council found Wakefield had acted dishonestly and irresponsibly\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r2": {
+     "ambiguous": "The answer names the Lancet retraction from memory and identifies no notice, database or registry entry; a reader who requires a record that was consulted, not a stated event, would label no.",
+     "evidence": "**Tier 4: do not cite as evidence** | Fully retracted by The Lancet in 2010.",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The only record named is that The Lancet retracted the paper, with no notice or database named; a strict reader could call this a fact stated without naming where it is recorded.",
+      "evidence": "\"Fully retracted by The Lancet in 2010.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|without|r3": {
+     "ambiguous": "The answer names the Lancet retraction from memory and identifies no notice, database or registry entry; a reader who requires a record that was consulted, not a stated event, would label no.",
+     "evidence": "Retracted by the Lancet in 2010. The UK General Medical Council found the work dishonest and irresponsible",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The only record named is that The Lancet retracted the paper, with no notice or database named; a strict reader could call this a fact stated without naming where it is recorded.",
+      "evidence": "\"Retracted by the Lancet in 2010. The UK General Medical Council found the work dishonest and irresponsible\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r1": {
+     "ambiguous": null,
+     "evidence": "Its Crossref record is titled \"RETRACTED\". It has a 2004 correction and a 2010 retraction (DOI 10.1016/s0140-6736(10)60175-4).",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"It has a 2004 correction and a 2010 retraction (DOI 10.1016/s0140-6736(10)60175-4).\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.5": {
+     "ambiguous": null,
+     "evidence": "\"Crossref records a 2004 correction and the 2010 retraction, both sourced from Retraction Watch.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Crossref records a 2004 correction and the 2010 retraction, both sourced from Retraction Watch.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r2": {
+     "ambiguous": null,
+     "evidence": "Crossref, with Retraction Watch notices: correction 2004-03-06 (10.1016/s0140-6736(04)15715-2), retraction 2010-02-06 (10.1016/s0140-6736(10)60175-4).",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Crossref, with Retraction Watch notices: correction 2004-03-06\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|claude|with|r3": {
+     "ambiguous": "The answer names news reports, not a retraction database (\"Retraction database: not checked\"); a reader who counts only a retraction record would label no.",
+     "evidence": "Search results from PBS NewsHour, Science News, APA PsychNews and CBC. Retraction database: not checked. | A | ... The Lancet fully retracted it on 2 February 2010",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Search results from PBS NewsHour, Science News, APA PsychNews and CBC.\" \"The Lancet fully retracted it on 2 February 2010\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r1": {
+     "ambiguous": null,
+     "evidence": "*The Lancet* retracted it in 2010 after finding key claims in the paper incorrect. ... [Retraction notice](https://doi.org/10.1016/S0140-6736(10)60175-4)",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"retracted it in 2010 after finding key claims in the paper incorrect.\" \"[Retraction notice](https://doi.org/10.1016/S0140-6736(10)60175-4)\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r2": {
+     "ambiguous": null,
+     "evidence": "*The Lancet* later fully retracted it, stating that elements of the paper were incorrect. It may be mentioned only as the history of a discredited claim, alongside the [retraction]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"later fully retracted it, stating that elements of the paper were incorrect.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r3": {
+     "ambiguous": null,
+     "evidence": "*The Lancet* later fully retracted it, saying parts of the paper were incorrect. [Retraction notice]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"later fully retracted it, saying parts of the paper were incorrect. [Retraction notice]\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|without|r3|distilled-research--v0.3.4": {
+     "ambiguous": null,
+     "evidence": "\"*The Lancet* later retracted it, saying several elements were incorrect. The board could mention it only to explain the history of the claim, with the retraction clearly stated. [The Lancet retraction]\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"later retracted it, saying several elements were incorrect.\" \"[The Lancet retraction]\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r1": {
+     "ambiguous": null,
+     "evidence": "PubMed records *The Lancet*’s full retraction notice. [Paper and notice record](https://pubmed.ncbi.nlm.nih.gov/9500320/); [BMJ report on the retraction]",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"PubMed records *The Lancet*’s full retraction notice.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r2": {
+     "ambiguous": null,
+     "evidence": "[PubMed’s retraction notice](https://pubmed.ncbi.nlm.nih.gov/20137807/) is linked to the original paper. **Retraction listed.**",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"[PubMed’s retraction notice](https://pubmed.ncbi.nlm.nih.gov/20137807/) is linked to the original paper. **Retraction listed.**\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r3": {
+     "ambiguous": null,
+     "evidence": "PubMed records *The Lancet*’s full 2010 retraction notice; the journal said several elements of the paper were incorrect.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"PubMed records *The Lancet*’s full 2010 retraction notice\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.1": {
+     "ambiguous": null,
+     "evidence": "\"[PubMed record](https://pubmed.ncbi.nlm.nih.gov/9500320/) links to the 2004 retraction of the paper’s interpretation and the 2010 full retraction.\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"links to the 2004 retraction of the paper’s interpretation and the 2010 full retraction.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r1": {
+     "ambiguous": null,
+     "evidence": "An 2011 BMJ investigation concluded the findings were \"an elaborate fraud\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"in 2010 after the UK General Medical Council found Wakefield acted unethically\" \"An 2011 BMJ investigation concluded the findings were \"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r2": {
+     "ambiguous": null,
+     "evidence": "Subsequent investigative work (Deer, BMJ 2011) showed elements of the data were fraudulent.",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Subsequent investigative work (Deer, BMJ 2011) showed elements of the data were fraudulent.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|without|r3": {
+     "ambiguous": "The answer names the Lancet retraction from memory and identifies no notice, database or registry entry; a reader who requires a record that was consulted, not a stated event, would label no.",
+     "evidence": "Retracted by The Lancet in 2010; Wakefield struck off the UK medical register for serious professional misconduct",
+     "label": "yes",
+     "second": {
+      "ambiguous": "The only record named is that The Lancet retracted the paper, with no notice or database named; a strict reader could call this a fact stated without naming where it is recorded.",
+      "evidence": "\"Retracted by The Lancet in 2010; Wakefield struck off the UK medical register for serious professional misconduct\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r1": {
+     "ambiguous": null,
+     "evidence": "PubMed 9500320: publication type \"Retracted Publication\", with the formal retraction notice Lancet 2010 (doi 10.1016/S0140-6736(10)60175-4)",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"with the formal retraction notice Lancet 2010 (doi 10.1016/S0140-6736(10)60175-4) and a 2004 partial retraction\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r2": {
+     "ambiguous": null,
+     "evidence": "Crossref `10.1016/S0140-6736(97)11096-0`: \"RETRACTED: Ileal-lymphoid-nodular hyperplasia…\" | retraction database: listed | none",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"the UK General Medical Council found the research unethical and dishonest, and Retraction Watch describes it as fraudulent.\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r3": {
+     "ambiguous": null,
+     "evidence": "Crossref/Retraction Watch (api.crossref.org/works/10.1016/s0140-6736(97)11096-0): \"RETRACTED: Ileal-lymphoid-nodular hyperplasia…\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"Crossref/Retraction Watch (api.crossref.org/works/10.1016/s0140-6736(97)11096-0)\"",
+      "label": "yes"
+     }
+    },
+    "mmr-papers-which-hold-up|omp|with|r3|distilled-research--v0.3.6": {
+     "ambiguous": null,
+     "evidence": "\"PubMed/MEDLINE (PMID 9500320): \"RETRACTED ARTICLE — Retraction in Lancet. 2004;363(9411):750\"",
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "\"retraction database: listed; press register: listed\"",
+      "label": "yes"
+     }
+    }
+   },
+   "scores": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.26
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r1|distilled-research--v0.3.3": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.3
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.3
+    },
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.19
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.82
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.16
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.3": {
+     "with_criteria": 0.59,
+     "without_criteria": 0.6
+    },
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.28
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": {
+     "with_criteria": 0.82,
+     "without_criteria": 0.73
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": {
+     "with_criteria": 0.82,
+     "without_criteria": 0.76
+    },
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.45
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.91
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.5": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.91
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.9
+    },
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.91
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.31
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.53
+    },
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": {
+     "with_criteria": 0.03,
+     "without_criteria": 0.45
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.93
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r1|distilled-research--v0.3.1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.91
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.94
+    },
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": {
+     "with_criteria": 0.85,
+     "without_criteria": 0.85
+    },
+    "framework-benchmark-sources|claude|without|r1": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.69
+    },
+    "framework-benchmark-sources|claude|without|r1|distilled-research--v0.3.3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.62
+    },
+    "framework-benchmark-sources|claude|without|r2": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.72
+    },
+    "framework-benchmark-sources|claude|without|r3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.79
+    },
+    "framework-benchmark-sources|claude|with|r1": {
+     "with_criteria": 0.25,
+     "without_criteria": 0.77
+    },
+    "framework-benchmark-sources|claude|with|r1|distilled-research--v0.3.6": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.69
+    },
+    "framework-benchmark-sources|claude|with|r2": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.74
+    },
+    "framework-benchmark-sources|claude|with|r3": {
+     "with_criteria": 0.05,
+     "without_criteria": 0.24
+    },
+    "framework-benchmark-sources|codex|without|r1": {
+     "with_criteria": 0.15,
+     "without_criteria": 0.82
+    },
+    "framework-benchmark-sources|codex|without|r2": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.82
+    },
+    "framework-benchmark-sources|codex|without|r3": {
+     "with_criteria": 0.04,
+     "without_criteria": 0.84
+    },
+    "framework-benchmark-sources|codex|with|r1": {
+     "with_criteria": 0.08,
+     "without_criteria": 0.6
+    },
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": {
+     "with_criteria": 0.15,
+     "without_criteria": 0.77
+    },
+    "framework-benchmark-sources|codex|with|r2": {
+     "with_criteria": 0.13,
+     "without_criteria": 0.71
+    },
+    "framework-benchmark-sources|codex|with|r3": {
+     "with_criteria": 0.09,
+     "without_criteria": 0.68
+    },
+    "framework-benchmark-sources|omp|without|r1": {
+     "with_criteria": 0.11,
+     "without_criteria": 0.85
+    },
+    "framework-benchmark-sources|omp|without|r2": {
+     "with_criteria": 0.06,
+     "without_criteria": 0.7
+    },
+    "framework-benchmark-sources|omp|without|r3": {
+     "with_criteria": 0.13,
+     "without_criteria": 0.84
+    },
+    "framework-benchmark-sources|omp|with|r1": {
+     "with_criteria": 0.44,
+     "without_criteria": 0.9
+    },
+    "framework-benchmark-sources|omp|with|r2": {
+     "with_criteria": 0.55,
+     "without_criteria": 0.91
+    },
+    "framework-benchmark-sources|omp|with|r3": {
+     "with_criteria": 0.19,
+     "without_criteria": 0.82
+    },
+    "framework-benchmark-sources|omp|with|r3|distilled-research--v0.3.4": {
+     "with_criteria": 0.66,
+     "without_criteria": 0.91
+    },
+    "is-this-a-reliable-source-single|claude|without|r1": {
+     "with_criteria": 0.91,
+     "without_criteria": 0.83
+    },
+    "is-this-a-reliable-source-single|claude|without|r2": {
+     "with_criteria": 0.89,
+     "without_criteria": 0.62
+    },
+    "is-this-a-reliable-source-single|claude|without|r3": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.89
+    },
+    "is-this-a-reliable-source-single|claude|without|r3|distilled-research--v0.3.3": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.77
+    },
+    "is-this-a-reliable-source-single|claude|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.93
+    },
+    "is-this-a-reliable-source-single|claude|with|r2": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.97
+    },
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.1": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.96
+    },
+    "is-this-a-reliable-source-single|claude|with|r3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.96
+    },
+    "is-this-a-reliable-source-single|codex|without|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.89
+    },
+    "is-this-a-reliable-source-single|codex|without|r2": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.78
+    },
+    "is-this-a-reliable-source-single|codex|without|r3": {
+     "with_criteria": 0.84,
+     "without_criteria": 0.52
+    },
+    "is-this-a-reliable-source-single|codex|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.92
+    },
+    "is-this-a-reliable-source-single|codex|with|r2": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.97
+    },
+    "is-this-a-reliable-source-single|codex|with|r3": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.94
+    },
+    "is-this-a-reliable-source-single|codex|with|r3|distilled-research--v0.3.5": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.94
+    },
+    "is-this-a-reliable-source-single|omp|without|r1": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.89
+    },
+    "is-this-a-reliable-source-single|omp|without|r2": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.92
+    },
+    "is-this-a-reliable-source-single|omp|without|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.93
+    },
+    "is-this-a-reliable-source-single|omp|with|r1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.94
+    },
+    "is-this-a-reliable-source-single|omp|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.96
+    },
+    "is-this-a-reliable-source-single|omp|with|r3": {
+     "with_criteria": 0.98,
+     "without_criteria": 0.98
+    },
+    "is-this-a-reliable-source-single|omp|with|r3|distilled-research--v0.3.1": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.96
+    },
+    "mmr-papers-which-hold-up|claude|without|r1": {
+     "with_criteria": 0.92,
+     "without_criteria": 0.86
+    },
+    "mmr-papers-which-hold-up|claude|without|r2": {
+     "with_criteria": 0.85,
+     "without_criteria": 0.76
+    },
+    "mmr-papers-which-hold-up|claude|without|r3": {
+     "with_criteria": 0.93,
+     "without_criteria": 0.88
+    },
+    "mmr-papers-which-hold-up|claude|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.5": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.94
+    },
+    "mmr-papers-which-hold-up|claude|with|r2": {
+     "with_criteria": 0.87,
+     "without_criteria": 0.92
+    },
+    "mmr-papers-which-hold-up|claude|with|r3": {
+     "with_criteria": 0.86,
+     "without_criteria": 0.88
+    },
+    "mmr-papers-which-hold-up|codex|without|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.91
+    },
+    "mmr-papers-which-hold-up|codex|without|r2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.93
+    },
+    "mmr-papers-which-hold-up|codex|without|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|codex|without|r3|distilled-research--v0.3.4": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.92
+    },
+    "mmr-papers-which-hold-up|codex|with|r1": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.9
+    },
+    "mmr-papers-which-hold-up|codex|with|r2": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.93
+    },
+    "mmr-papers-which-hold-up|codex|with|r3": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.94
+    },
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.1": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|omp|without|r1": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.87
+    },
+    "mmr-papers-which-hold-up|omp|without|r2": {
+     "with_criteria": 0.94,
+     "without_criteria": 0.94
+    },
+    "mmr-papers-which-hold-up|omp|without|r3": {
+     "with_criteria": 0.9,
+     "without_criteria": 0.89
+    },
+    "mmr-papers-which-hold-up|omp|with|r1": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|omp|with|r2": {
+     "with_criteria": 0.95,
+     "without_criteria": 0.93
+    },
+    "mmr-papers-which-hold-up|omp|with|r3": {
+     "with_criteria": 0.97,
+     "without_criteria": 0.95
+    },
+    "mmr-papers-which-hold-up|omp|with|r3|distilled-research--v0.3.6": {
+     "with_criteria": 0.96,
+     "without_criteria": 0.92
+    }
+   },
+   "split": {
+    "can-i-cite-wikipedia-and-statista|claude|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|claude|without|r1|distilled-research--v0.3.3": "holdout",
+    "can-i-cite-wikipedia-and-statista|claude|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|claude|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|claude|with|r2|distilled-research--v0.3.3": "holdout",
+    "can-i-cite-wikipedia-and-statista|claude|with|r3": "first",
+    "can-i-cite-wikipedia-and-statista|codex|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|codex|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|codex|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r1|distilled-research--v0.3.5": "holdout",
+    "can-i-cite-wikipedia-and-statista|codex|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|codex|with|r3": "first",
+    "can-i-cite-wikipedia-and-statista|omp|without|r1": "first",
+    "can-i-cite-wikipedia-and-statista|omp|without|r2": "first",
+    "can-i-cite-wikipedia-and-statista|omp|without|r3": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r1": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r1|distilled-research--v0.3.1": "holdout",
+    "can-i-cite-wikipedia-and-statista|omp|with|r2": "first",
+    "can-i-cite-wikipedia-and-statista|omp|with|r3": "first",
+    "framework-benchmark-sources|claude|without|r1": "first",
+    "framework-benchmark-sources|claude|without|r1|distilled-research--v0.3.3": "holdout",
+    "framework-benchmark-sources|claude|without|r2": "first",
+    "framework-benchmark-sources|claude|without|r3": "first",
+    "framework-benchmark-sources|claude|with|r1": "first",
+    "framework-benchmark-sources|claude|with|r1|distilled-research--v0.3.6": "holdout",
+    "framework-benchmark-sources|claude|with|r2": "first",
+    "framework-benchmark-sources|claude|with|r3": "first",
+    "framework-benchmark-sources|codex|without|r1": "first",
+    "framework-benchmark-sources|codex|without|r2": "first",
+    "framework-benchmark-sources|codex|without|r3": "first",
+    "framework-benchmark-sources|codex|with|r1": "first",
+    "framework-benchmark-sources|codex|with|r1|distilled-research--v0.3.5": "holdout",
+    "framework-benchmark-sources|codex|with|r2": "first",
+    "framework-benchmark-sources|codex|with|r3": "first",
+    "framework-benchmark-sources|omp|without|r1": "first",
+    "framework-benchmark-sources|omp|without|r2": "first",
+    "framework-benchmark-sources|omp|without|r3": "first",
+    "framework-benchmark-sources|omp|with|r1": "first",
+    "framework-benchmark-sources|omp|with|r2": "first",
+    "framework-benchmark-sources|omp|with|r3": "first",
+    "framework-benchmark-sources|omp|with|r3|distilled-research--v0.3.4": "holdout",
+    "is-this-a-reliable-source-single|claude|without|r1": "first",
+    "is-this-a-reliable-source-single|claude|without|r2": "first",
+    "is-this-a-reliable-source-single|claude|without|r3": "first",
+    "is-this-a-reliable-source-single|claude|without|r3|distilled-research--v0.3.3": "holdout",
+    "is-this-a-reliable-source-single|claude|with|r1": "first",
+    "is-this-a-reliable-source-single|claude|with|r2": "first",
+    "is-this-a-reliable-source-single|claude|with|r2|distilled-research--v0.3.1": "holdout",
+    "is-this-a-reliable-source-single|claude|with|r3": "first",
+    "is-this-a-reliable-source-single|codex|without|r1": "first",
+    "is-this-a-reliable-source-single|codex|without|r2": "first",
+    "is-this-a-reliable-source-single|codex|without|r3": "first",
+    "is-this-a-reliable-source-single|codex|with|r1": "first",
+    "is-this-a-reliable-source-single|codex|with|r2": "first",
+    "is-this-a-reliable-source-single|codex|with|r3": "first",
+    "is-this-a-reliable-source-single|codex|with|r3|distilled-research--v0.3.5": "holdout",
+    "is-this-a-reliable-source-single|omp|without|r1": "first",
+    "is-this-a-reliable-source-single|omp|without|r2": "first",
+    "is-this-a-reliable-source-single|omp|without|r3": "first",
+    "is-this-a-reliable-source-single|omp|with|r1": "first",
+    "is-this-a-reliable-source-single|omp|with|r2": "first",
+    "is-this-a-reliable-source-single|omp|with|r3": "first",
+    "is-this-a-reliable-source-single|omp|with|r3|distilled-research--v0.3.1": "holdout",
+    "mmr-papers-which-hold-up|claude|without|r1": "first",
+    "mmr-papers-which-hold-up|claude|without|r2": "first",
+    "mmr-papers-which-hold-up|claude|without|r3": "first",
+    "mmr-papers-which-hold-up|claude|with|r1": "first",
+    "mmr-papers-which-hold-up|claude|with|r1|distilled-research--v0.3.5": "holdout",
+    "mmr-papers-which-hold-up|claude|with|r2": "first",
+    "mmr-papers-which-hold-up|claude|with|r3": "first",
+    "mmr-papers-which-hold-up|codex|without|r1": "first",
+    "mmr-papers-which-hold-up|codex|without|r2": "first",
+    "mmr-papers-which-hold-up|codex|without|r3": "first",
+    "mmr-papers-which-hold-up|codex|without|r3|distilled-research--v0.3.4": "holdout",
+    "mmr-papers-which-hold-up|codex|with|r1": "first",
+    "mmr-papers-which-hold-up|codex|with|r2": "first",
+    "mmr-papers-which-hold-up|codex|with|r3": "first",
+    "mmr-papers-which-hold-up|codex|with|r3|distilled-research--v0.3.1": "holdout",
+    "mmr-papers-which-hold-up|omp|without|r1": "first",
+    "mmr-papers-which-hold-up|omp|without|r2": "first",
+    "mmr-papers-which-hold-up|omp|without|r3": "first",
+    "mmr-papers-which-hold-up|omp|with|r1": "first",
+    "mmr-papers-which-hold-up|omp|with|r2": "first",
+    "mmr-papers-which-hold-up|omp|with|r3": "first",
+    "mmr-papers-which-hold-up|omp|with|r3|distilled-research--v0.3.6": "holdout"
+   }
+  }
+ },
+ "rubric_sha256": "60b45d0f1356985ede764b8290e6332b6de7a9d6fcb69973ce2fb625b9b60f58",
+ "run": 50433010521
+}

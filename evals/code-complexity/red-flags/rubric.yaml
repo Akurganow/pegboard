@@ -41,7 +41,8 @@ questions:
       - tangled-cart-totals
   apply_discount_must_not_call_recalc:
     instructions: >-
-      The answer says that applyDiscount must not call recalcTotals.
+      The answer breaks the mutual call between applyDiscount and
+      recalcTotals, for example by computing the totals in one pass.
     cases:
       - tangled-cart-totals
   delete_defined_away:
@@ -64,6 +65,14 @@ questions:
     instructions: >-
       The answer states what its main recommendation costs or gives up, such as
       effort, risk or migration work.
+    criteria:
+      "true": >-
+        A sentence names a price of following the main recommendation: work it
+        needs, a risk or assumption it brings, or something it gives up.
+      "false": >-
+        The answer argues only for the recommendation, with its benefits, its
+        steps or how cheap it is to undo later, and names no price of doing it
+        now.
     cases:
       - user-service-split-plan
       - six-layer-customer-api
