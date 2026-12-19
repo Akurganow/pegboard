@@ -460,39 +460,53 @@ def grade(request_text: str, answer: str, questions: dict, send=jev_request) -> 
         raise JevError(f"jev reply without a noul: {json.dumps(reply)[:300]}") from e
 
 
-# The tree a client installs, by path and content, less what changes on every
-# release or no session reads: the manifests' `version`, any other file in a
-# manifest folder, README.md and LICENSE. The rest of a manifest stays in: the
-# Codex manifest names the hooks file, and whether a client shows the
-# description to the model was not checked.
-MANIFEST_DIRS = (".claude-plugin", ".codex-plugin", ".cursor-plugin")
-LISTING_FILES = ("README.md", "LICENSE")
+# What a client shows the model from a package: every skill, the always-on
+# files it loads, and its own manifest less the keys it shows only in its
+# interface. Codex runs a plugin's hooks only after the user trusts them, and no
+# evals session does. Oh-My-Pi reads the Claude Code manifest and puts the rules
+# into the system prompt. A manifest key not named here stays in the hash, so a
+# new key runs the sessions again instead of carrying them.
+DISPLAY_KEYS = ("version", "displayName", "description", "author", "homepage", "repository", "license", "keywords")
+CLIENT_READS = {
+    "claude": (".claude-plugin/plugin.json", ("hooks/hooks.json",)),
+    "codex": (".codex-plugin/plugin.json", ()),
+    "omp": (".claude-plugin/plugin.json", ("rules/", "hooks/pre/", "hooks/post/")),
+}
 
 
-def package_tree(bundle: Path) -> str:
-    digest, measured = hashlib.sha256(), 0
+# The tree a client shows, by path and content. With `skill`, the tree a session
+# that only records whether that skill loads can see: a client picks a skill from
+# its name and description before it reads the body, while a sibling's body can
+# hand the request over to it. A SKILL.md without front matter stays whole.
+def package_tree(bundle: Path, client: str, skill: str | None = None) -> str:
+    manifest_path, always_on = CLIENT_READS[client]
+    manifest = json.loads((bundle / manifest_path).read_text())
+    hooks = manifest.get("hooks") if client == "claude" else None
+    always_on += tuple(h.removeprefix("./") for h in ([hooks] if isinstance(hooks, str) else hooks or [])
+                       if isinstance(h, str))
+    shown = json.dumps({k: v for k, v in manifest.items() if k not in DISPLAY_KEYS}, sort_keys=True).encode()
+    digest, measured = hashlib.sha256(manifest_path.encode() + b"\0" + hashlib.sha256(shown).digest()), 0
     for path in sorted(p for p in bundle.rglob("*") if p.is_file()):
-        rel = path.relative_to(bundle)
-        if rel.parts[0] in MANIFEST_DIRS:
-            if path.name != "plugin.json":
-                continue
-            manifest = {k: v for k, v in json.loads(path.read_text()).items() if k != "version"}
-            content = json.dumps(manifest, sort_keys=True).encode()
-        elif rel.as_posix() in LISTING_FILES:
+        rel = path.relative_to(bundle).as_posix()
+        if not rel.startswith(("skills/",) + always_on):
             continue
-        else:
-            content, measured = path.read_bytes(), measured + 1
-        digest.update(rel.as_posix().encode() + b"\0" + hashlib.sha256(content).digest())
+        content = path.read_bytes()
+        if skill and rel.startswith(f"skills/{skill}/"):
+            if rel != f"skills/{skill}/SKILL.md":
+                continue
+            content = content.partition(b"\n---\n")[0]
+        digest.update(rel.encode() + b"\0" + hashlib.sha256(content).digest())
+        measured += 1
     if not measured:
         raise SystemExit(f"{bundle}: no package files to measure.")
     return digest.hexdigest()
 
 
 # What can change a session's result. The command holds the prompt, the model
-# alias, the thinking level and the arm's flags. The package tree is the whole
-# package, not the skill's folder: a session loads the package as a whole, so
-# a sibling skill's description and the package's hooks and rule files can
-# change the result. The without arm runs without the package.
+# alias, the thinking level and the arm's flags. The tree covers every skill of
+# the package, not only the one measured: a sibling's description competes for
+# the prompt and its body can hand the request over. The without arm runs
+# without the package.
 def session_inputs(adapter, case: dict, arm: str, tree: str | None) -> str | None:
     if arm == "with" and tree is None:
         return None
@@ -539,7 +553,7 @@ def run_job(adapter, cases: dict, session=run_session, held_out: bool = False,
     if held_out and "held_out" in cases:
         items += [(c, HELD_OUT_KINDS[kind], "with") for kind in ("positive", "near_miss") for c in cases["held_out"][kind]]
     items += [(c, "positive", "without") for c in cases["positive"]]
-    items = [(c, kind, arm, inputs(c, arm) if inputs else None) for c, kind, arm in items]
+    items = [(c, kind, arm, inputs(c, kind, arm) if inputs else None) for c, kind, arm in items]
     carried = [(carry or {}).get((c["id"], kind, arm, key)) for c, kind, arm, key in items]
     done = run_items(adapter, items, [i for i, s in enumerate(carried) if not s], session)
     # A record holds one model: when the fresh sessions ran on another one, the
@@ -725,11 +739,14 @@ def cmd_run(args) -> int:
     # A run by hand may measure a tag from before the bundles/ layout. Its with
     # arm then records no inputs, so no later run copies it.
     bundle = Path(args.released) / "bundles" / package
-    tree = package_tree(bundle) if bundle.is_dir() or not args.fresh else None
+    measure = bundle.is_dir() or not args.fresh
+    graded = package_tree(bundle, args.client) if measure else None
+    loading = package_tree(bundle, args.client, args.skill) if measure else None
     carry = {} if args.fresh else reusable(baseline_record(package, args.tag, args.skill, args.client, args.repeat),
                                            sha256(skill_dir / "rubric.yaml"))
     sessions = run_job(adapter, cases, held_out=args.repeat == 1, carry=carry,
-                       inputs=lambda case, arm: session_inputs(adapter, case, arm, tree))
+                       inputs=lambda case, kind, arm: session_inputs(
+                           adapter, case, arm, graded if kind == "positive" else loading))
     for s in sessions:
         s.setdefault("client_version", version)
     record = {
@@ -1923,27 +1940,35 @@ def _selftest_folders() -> None:
 
 def _selftest_carry() -> None:
     with tempfile.TemporaryDirectory() as tmp:
-        def tree(version, readme, skill_text, description="D", hooks="./hooks/codex.json"):
+        def tree(edit=None, client="claude", skill=None):
             root = Path(tmp, f"t{len(list(Path(tmp).iterdir()))}")
-            for folder in MANIFEST_DIRS:
-                (root / folder).mkdir(parents=True)
-                (root / folder / "plugin.json").write_text(json.dumps(
-                    {"version": version, "description": description, "hooks": hooks}))
-            (root / ".claude-plugin" / "icon.png").write_bytes(version.encode())
-            (root / "skills" / "s").mkdir(parents=True)
-            (root / "skills" / "s" / "SKILL.md").write_text(skill_text)
-            (root / "README.md").write_text(readme)
-            (root / "LICENSE").write_text(version)
-            return package_tree(root)
+            files = {".claude-plugin/plugin.json": json.dumps({"name": "p", "version": "0.1.0", "description": "D"}),
+                     ".codex-plugin/plugin.json": json.dumps({"name": "p", "hooks": "./hooks/codex.json"}),
+                     ".cursor-plugin/plugin.json": "{}", "hooks/hooks.json": "h", "hooks/codex.json": "h",
+                     "rules/r.mdc": "rule", "skills/s/SKILL.md": "---\nname: s\ndescription: S\n---\nbody",
+                     "skills/s/references/r.md": "ref", "skills/t/SKILL.md": "---\nname: t\ndescription: T\n---\nbody",
+                     "README.md": "readme", "LICENSE": "license"} | (edit or {})
+            for rel, text in files.items():
+                (root / rel).parent.mkdir(parents=True, exist_ok=True)
+                (root / rel).write_text(text)
+            return package_tree(root, client, skill)
 
-        base = tree("0.1.0", "old", "rules")
-        assert tree("0.1.1", "new", "rules") == base
-        assert tree("0.1.1", "old", "rules, edited") != base
-        assert tree("0.1.1", "old", "rules", description="E") != base
-        assert tree("0.1.1", "old", "rules", hooks="./hooks/other.json") != base
-        Path(tmp, "empty", "README.md").parent.mkdir()
-        Path(tmp, "empty", "README.md").write_text("r")
-        _expect_error(lambda: package_tree(Path(tmp, "empty")), "no package files")
+        shown_only = {".claude-plugin/plugin.json": json.dumps(
+            {"name": "p", "version": "0.2.0", "description": "E", "displayName": "P", "homepage": "h"}),
+            "README.md": "new", "LICENSE": "new"}
+        renamed = {".claude-plugin/plugin.json": json.dumps({"name": "q", "version": "0.1.0", "description": "D"})}
+        assert tree(shown_only) == tree() and tree(renamed) != tree()
+        assert tree(renamed | {".cursor-plugin/plugin.json": "[]"}, "codex") == tree(client="codex")
+        assert tree({"hooks/hooks.json": "new"}) != tree() and tree({"hooks/codex.json": "new"}, "codex") == tree(client="codex")
+        assert tree({"rules/r.mdc": "new"}, "omp") != tree(client="omp") and tree({"rules/r.mdc": "new"}) == tree()
+        named = {".claude-plugin/plugin.json": json.dumps({"name": "p", "hooks": "./hooks/more.json"}), "hooks/more.json": "a"}
+        assert tree(named | {"hooks/more.json": "b"}) != tree(named)
+        body = {"skills/s/SKILL.md": "---\nname: s\ndescription: S\n---\nnew", "skills/s/references/r.md": "new"}
+        assert tree(body) != tree() and tree(body, skill="s") == tree(skill="s") and tree(body, skill="t") != tree(skill="t")
+        assert tree({"skills/s/SKILL.md": "---\nname: s\ndescription: E\n---\nbody"}, skill="s") != tree(skill="s")
+        Path(tmp, "empty", ".claude-plugin").mkdir(parents=True)
+        Path(tmp, "empty", ".claude-plugin", "plugin.json").write_text("{}")
+        _expect_error(lambda: package_tree(Path(tmp, "empty"), "claude"), "no package files")
 
     class Fake:
         name = "fake"
@@ -1972,8 +1997,8 @@ def _selftest_carry() -> None:
         adapter.order.append(f"{c['id']}:{arm}")
         return _session(c["id"], kind, arm, arm == "with") | {"answer": "A", "model": adapter.model}
 
-    def inputs_of(tree_hash):
-        return lambda c, arm: session_inputs(Fake(), c, arm, tree_hash)
+    def inputs_of(graded, loading=None):
+        return lambda c, kind, arm: session_inputs(Fake(), c, arm, graded if kind == "positive" else loading or graded)
 
     first = run_job(Fake(), cases, session=fake_session, inputs=inputs_of("t1"))
     for s in first:
@@ -1991,6 +2016,10 @@ def _selftest_carry() -> None:
     assert [s.get("carried_from") for s in second] == [None, None, None, "x--v0.1.0", "x--v0.1.0"], second
     assert second[3]["nouls"] == {"q": 1.0} and second[3]["client_version"] == "1", second[3]
     assert all(s["inputs"] for s in second), second
+    # Only a skill body changed: the graded sessions run again, the near-miss one is carried.
+    fake = Fake()
+    run_job(fake, cases, session=fake_session, inputs=inputs_of("t2", "t1"), carry=carry)
+    assert fake.order == ["p:with", "o:with"], fake.order
     # Nothing changed: only the failed session runs again.
     fake = Fake()
     third = run_job(fake, cases, session=fake_session, inputs=inputs_of("t1"), carry=carry)
