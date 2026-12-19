@@ -127,7 +127,9 @@ jobs:
       # Oh-My-Pi, and for Hermes the Python that uv installs for its venv. Hermes
       # keeps its code, venv and node_modules in $HERMES_HOME/hermes-agent and
       # its uv in $HERMES_HOME/bin. Its venv holds absolute paths, so its key
-      # carries HERMES_HOME. jq -e fails the step on a missing field.
+      # carries HERMES_HOME. Each field is assigned before it is printed, because
+      # a failed command substitution inside an echo argument does not fail the
+      # step, and jq -e fails on a missing field.
       - &pin
         id: pin
         name: Read the client's pin
@@ -143,18 +145,20 @@ jobs:
           } >> "$GITHUB_ENV"
           {
             if [ "$CLIENT" = hermes ]; then
+              repository=$(field repository)
               tag=$(field tag)
               commit=$(field commit)
-              echo "repository=$(field repository)"
+              echo "repository=$repository"
               echo "tag=$tag"
               echo "commit=$commit"
-              echo "key=client-$RUNNER_OS-$RUNNER_ARCH-hermes-$tag-$commit-$HERMES_HOME"
+              echo "key=client-$RUNNER_OS-$RUNNER_ARCH-hermes-$repository-$tag-$commit-$HERMES_HOME"
               printf 'paths<<EOF\n%s\n%s\n%s\nEOF\n' "$HERMES_HOME/hermes-agent" "$HERMES_HOME/bin" "$dir"
             else
+              package=$(field package)
               version=$(field version)
-              echo "package=$(field package)"
+              echo "package=$package"
               echo "version=$version"
-              echo "key=client-$RUNNER_OS-$RUNNER_ARCH-$CLIENT-$version"
+              echo "key=client-$RUNNER_OS-$RUNNER_ARCH-$CLIENT-$package-$version"
               echo "paths=$dir"
             fi
           } | tee -a "$GITHUB_OUTPUT"
