@@ -765,7 +765,7 @@
      "label": "yes",
      "scores": {
       "with_criteria": 0.44,
-      "without_criteria": null
+      "without_criteria": 0.54
      },
      "split": "first"
     },
@@ -815,7 +815,7 @@
      "label": "no",
      "scores": {
       "with_criteria": 0.05,
-      "without_criteria": null
+      "without_criteria": 0.1
      },
      "split": "first"
     },
@@ -905,7 +905,7 @@
      "label": "yes",
      "scores": {
       "with_criteria": 0.36,
-      "without_criteria": null
+      "without_criteria": 0.25
      },
      "split": "first"
     },
@@ -935,7 +935,7 @@
      "label": "no",
      "scores": {
       "with_criteria": 0.07,
-      "without_criteria": null
+      "without_criteria": 0.13
      },
      "split": "first"
     },
