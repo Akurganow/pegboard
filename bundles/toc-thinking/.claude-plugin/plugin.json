@@ -1,10 +1,14 @@
 {
   "name": "toc-thinking",
+  "displayName": "Toc Thinking",
   "version": "0.4.4",
   "description": "Applies Goldratt's Thinking Processes to software: finds the core problem behind many symptoms, resolves the conflict that sustains it, and plans the change.",
   "author": {
-    "name": "Alexander Kurganov"
+    "name": "Alexander Kurganov",
+    "url": "https://github.com/Akurganow"
   },
+  "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/toc-thinking",
+  "repository": "https://github.com/Akurganow/pegboard",
   "license": "MIT",
   "keywords": [
     "toc",

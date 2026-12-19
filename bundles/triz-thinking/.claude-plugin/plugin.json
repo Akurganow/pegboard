@@ -1,10 +1,14 @@
 {
   "name": "triz-thinking",
+  "displayName": "Triz Thinking",
   "version": "0.4.4",
   "description": "Resolves software trade-offs with TRIZ: the contradiction matrix and 40 inventive principles, the separation principles, and ARIZ-85C walked part by part.",
   "author": {
-    "name": "Alexander Kurganov"
+    "name": "Alexander Kurganov",
+    "url": "https://github.com/Akurganow"
   },
+  "homepage": "https://github.com/Akurganow/pegboard/tree/main/plugins/triz-thinking",
+  "repository": "https://github.com/Akurganow/pegboard",
   "license": "MIT",
   "keywords": [
     "triz",
