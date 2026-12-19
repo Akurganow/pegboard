@@ -70,7 +70,8 @@ NOT_APPLICABLE_ALWAYS_ON = ("trigger_hit", "compliance")
 # when its change over the sessions of all repeats, with a 95% interval
 # clustered by prompt, lies wholly below zero and is at least MIN_DROP at the
 # two decimals the summary shows.
-# trigger_hit and false_fire keep the range rule in `regressed`.
+# trigger_hit and false_fire keep the range rule in `regressed`, and so does a
+# score that fewer than two prompts give a figure for.
 SCORED_METRICS = ("compliance", "improvement")
 MIN_DROP = 0.05
 # The 0.975 quantile of Student's t for 1 to 30 degrees of freedom, which makes
@@ -712,10 +713,12 @@ def compare(old_runs: list[dict], new_runs: list[dict]) -> dict:
         # A comparison needs every repeat on both sides.
         if len(old) != REPEATS or len(new) != REPEATS:
             continue
-        if metric in SCORED_METRICS:
-            change = pooled_change(metric, old_runs, new_runs)
-            if change and change["interval"][1] < 0 and round(-change["change"], 2) >= MIN_DROP:
+        change = pooled_change(metric, old_runs, new_runs) if metric in SCORED_METRICS else None
+        if change:
+            if change["interval"][1] < 0 and round(-change["change"], 2) >= MIN_DROP:
                 found[metric] = {"old": old, "new": new, **change}
+        # A rate, or a score with no interval because fewer than two prompts
+        # give a figure, keeps the range rule.
         elif regressed(metric, old, new):
             found[metric] = {"old": old, "new": new}
     return {"comparable": True, "regressed": found}
@@ -1508,6 +1511,9 @@ def _selftest_core() -> None:
     # Better answers without the package lower improvement, and compliance reads only fired sessions.
     assert set(compare(scored(base), scored(base, without=0.8))["regressed"]) == {"improvement"}
     assert "compliance" not in compare(scored(base), scored(base, unfired=0.0))["regressed"]
+    # With one prompt there is no interval, so the range rule decides.
+    lone = {"p0": [0.9, 0.901, 0.902]}
+    assert "compliance" in compare(scored(lone), scored({"p0": [v - 0.5 for v in lone["p0"]]}))["regressed"]
     found = compare(scored(base), scored(lower))["regressed"]["compliance"]
     assert round(found["change"], 2) == -0.10 and found["interval"][1] < 0, found
 

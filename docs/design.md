@@ -474,7 +474,7 @@ Their block leaves out the skill-loaded column and the loads per positive prompt
 
 The run publishes each repeat's record to `ghcr.io/akurganow/pegboard-evals` as an immutable OCI artifact tagged `<tag>_<skill>_<client>_<stamp>a<attempt>_r<repeat>`.
 A metric is compared when every repeat of this release and of the package's previous release has a value for it.
-`trigger_hit` and `false_fire` regress when the two sets of repeat values do not overlap and the new ones are worse.
+`trigger_hit` and `false_fire` regress when the two sets of repeat values do not overlap and the new ones are worse, and so does a score that fewer than two prompts give a figure for.
 `compliance` and `improvement` regress when their change over the sessions of all repeats, with a 95% interval clustered by prompt, lies wholly below zero and reaches `MIN_DROP` in `tools/evals.py`, because the repeats of one release move together on these two.
 For each skill and client, `previous_results` selects the package's newest earlier complete run: every repeat, none broken, with one `client_version`.
 Where no such run exists, nothing is compared.

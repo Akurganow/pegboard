@@ -114,7 +114,8 @@ alternative says so.
    - the without arm removes a different set in each client.
 
    A claim of fact inside a reason is still judged against the tree.
-8. A change that `compare` does not call a regression.
+8. A change between comparable runs that `compare` does not call a
+   regression.
 9. `calibration.json` as recorded evidence. An edit that makes it stale is a
    cost of that edit, stated in the finding that proposes the edit.
 10. A held-out prompt's existence, its count and its being left out of
