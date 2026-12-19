@@ -1,7 +1,7 @@
 {
   "claude": {
     "package": "@anthropic-ai/claude-code",
-    "version": "2.1.341"
+    "version": "2.1.349"
   },
   "codex": {
     "package": "@openai/codex",
