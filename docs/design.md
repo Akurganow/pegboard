@@ -433,7 +433,7 @@ A prompt asks for its result in the reply, because a client asked for a file wri
 A question every labelled answer passes is tried on a constructed failure, because a question that cannot fail measures nothing.
 No question asks about sentence structure, because Jev's scores there do not separate the answers labelled yes from those labelled no.
 Criteria stay only where they lower Jev's error on both halves of a labelled sample.
-`evals/<package>/<skill>/calibration.json` holds each labelled answer with its evidence, its half of the split where criteria were compared, any constructed failure, and Jev's scores.
+`evals/<package>/<skill>/calibration.json` holds each labelled answer with both readings and their evidence, its half of the split where criteria were compared, any constructed failure, and Jev's scores.
 
 The without arm removes a different set in each client.
 Claude Code disables this package alone, with `claude plugin disable` and the package name.

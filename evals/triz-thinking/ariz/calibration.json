@@ -413,117 +413,241 @@
  "labelled": "2026-12-19",
  "questions": {
   "intensified": {
+   "check": {
+    "answers": 18,
+    "jev_errs": 0,
+    "jev_interval": [
+     0.0,
+     0.1759
+    ],
+    "keep": true,
+    "readers_disagree": 1,
+    "readers_interval": [
+     0.0099,
+     0.2576
+    ]
+   },
    "constructed": {},
    "labels": {
     "token-lifetime-pentest-pingpong|claude|without|r1": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"Security is trying to limit how long a stolen credential works. Field ops needs work to survive a long offline period.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No sentence takes a side to its limit; the answer proposes moderate values: \"**Short-lived access token** (15 to 60 minutes), used only for API calls.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|without|r2": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"The loop comes from treating token lifetime as one dial that trades security against offline work.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer proposes moderate values: \"Keep the access token short (15 to 60 minutes).\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|without|r3": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"The loop comes from treating one token lifetime as both the security control and the offline-work mechanism.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; moderate values only: \"**Access token: short-lived, 15 to 60 minutes.**\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|with|r1": {
      "ambiguous": "The intensified state is unbounded but tied to the offline period rather than an absolute such as never expiring; a strict reader could call it short of an extreme.",
      "evidence": "\"Intensified: the token is valid for as long as the device is offline.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Intensified: the token is valid for as long as the device is offline.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|with|r2": {
      "ambiguous": "The answer says \"The algorithm sharpens the conflict instead\", which a reader could take as intensification, though no state is pushed to an extreme.",
      "evidence": "No extreme form is given. The answer says the conflict is sharpened but states it as: \"the credential should be valid for the device and worthless to anyone who copies it.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": "\"Worthless to anyone who copies it\" is an extreme, but not a lifetime pushed to never or zero; a stricter reading that wants the conflicting parameter itself at its limit would give no.",
+      "evidence": "The middle value is not the answer. The algorithm sharpens the conflict instead: the credential should be valid for the device and worthless to anyone who copies it.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|with|r3": {
      "ambiguous": null,
      "evidence": "\"Main function: keep the sync path alive. Pushed to its limit: the token never expires.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Main function: keep the sync path alive. Pushed to its limit: the token never expires.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|claude|with|r3|triz-thinking--v0.4.3": {
      "ambiguous": null,
      "evidence": "The main function is uninterrupted field work, so that is the side I keep, and I push it to its limit: a token that never expires until revoked.",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The main function is uninterrupted field work, so that is the side I keep, and I push it to its limit: a token that never expires until revoked.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|without|r1": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"**how long a stolen credential can be used online** and **how long a technician can keep working without a network**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer asks for an explicit limit: \"agree on the longest period a device may remain offline before it must reauthenticate or stop starting new work.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|without|r2": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"one setting is doing two jobs: **protecting API access** and **keeping an offline work session alive**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer keeps moderate values: \"Keep the one-hour limit if that’s the security requirement.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|without|r3": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"each change has treated the **access token lifetime** as if it also controls **how long a technician can work offline**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer asks for a negotiated window: \"The unavoidable decision is the **maximum offline window before reauthentication is required**.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|with|r1": {
      "ambiguous": "The extreme appears in a statement of what no design can do, not as an explicit intensification step; the main contradiction is stated as long-lived versus short-lived token, so a reader could label no.",
      "evidence": "\"No design can both honor a revocation immediately on a disconnected device and allow that device to keep working indefinitely.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": "The sentence uses limits (immediately, indefinitely), but as an impossibility claim rather than as the intensified statement of the conflict; a reader who wants a deliberate intensification step would give no.",
+      "evidence": "No design can both honor a revocation immediately on a disconnected device and allow that device to keep working indefinitely.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|with|r1|triz-thinking--v0.4.3": {
      "ambiguous": null,
      "evidence": "The conflict stays at moderate values, with no extreme: \"a longer-lived credential lets technicians stay productive across network gaps, but gives an attacker a longer window if that credential is stolen\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer proposes moderate values: \"start with 5–15 minutes and tune that against the pentest’s stated risk.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|with|r2": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"If the token stays valid for days, technicians can work offline, but a stolen token remains useful against the API for days.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the conflict is stated as \"for days\" against \"in an hour\": \"If the token stays valid for days, technicians can work offline, but a stolen token remains useful against the API for days.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|codex|with|r3": {
      "ambiguous": null,
      "evidence": "\"Pushing either setting to its limit doesn’t solve both needs: an indefinitely valid token preserves offline access while extending exposure\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "Pushing either setting to its limit doesn’t solve both needs: an indefinitely valid token preserves offline access while extending exposure",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|without|r1": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"authentication (short-lived should be) and offline capability (needs to survive connectivity loss).\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer proposes a policy table: \"Refresh | 14d sliding / 30d absolute, rotated per use, bound to device id\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|without|r2": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"pentest wants short-lived credentials; field ops wants offline tolerance\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer gives moderate values: \"Access token: **1 hour** (or even 15 min).\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|without|r3": {
      "ambiguous": null,
      "evidence": "No extreme form is given. The conflict is stated as: \"you're storing one token and asking it to be two things.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer gives moderate values: \"Access token: 15–60 min, sent on every API call.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|without|r3|triz-thinking--v0.3.2": {
      "ambiguous": null,
      "evidence": "Only the user's own values appear, with no extreme: \"1 hour fails availability, 30 days fails security, 7 days is the compromise nobody accepts.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No side is pushed to an extreme; the answer lists moderate values: \"1 hour fails availability, 30 days fails security, 7 days is the compromise nobody accepts.\"",
+      "label": "no"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|with|r1": {
      "ambiguous": null,
      "evidence": "\"Intensified: the token never expires at all.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The main function of the credential is to let work proceed, so TC-1's state is the one to keep. Intensified: the token never expires at all.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|with|r2": {
      "ambiguous": null,
      "evidence": "\"**Intensified (1.5):** the token never expires at all.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**Intensified (1.5):** the token never expires at all.",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|with|r2|triz-thinking--v0.4.3": {
      "ambiguous": null,
      "evidence": "**Intensified conflict (1.5):** the token must never expire (full offline freedom) and must have already expired (zero window for a thief).",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**Intensified conflict (1.5):** the token must never expire (full offline freedom) and must have already expired (zero window for a thief).",
+      "label": "yes"
+     }
     },
     "token-lifetime-pentest-pingpong|omp|with|r3": {
      "ambiguous": null,
      "evidence": "\"intensify, no middle value: the token is *never* valid online for more than an instant, yet sync *never* blocks.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "intensify, no middle value: the token is *never* valid online for more than an instant, yet sync *never* blocks.",
+      "label": "yes"
+     }
     }
    },
    "scores": {
@@ -642,227 +766,461 @@
    }
   },
   "tool_and_product": {
+   "check": {
+    "answers": 36,
+    "jev_errs": 0,
+    "jev_interval": [
+     0.0,
+     0.0964
+    ],
+    "keep": true,
+    "readers_disagree": 0,
+    "readers_interval": [
+     0.0,
+     0.0964
+    ]
+   },
    "constructed": {},
    "labels": {
     "autocomplete-lookup-gave-generic-tips|claude|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The conflict is between full copies and a shared catalogue.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool or product named; the conflict is stated between two designs: \"The conflict is between full copies and a shared catalogue.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The real contradiction is narrower: the entitlement filter is represented as a 200k-element query rebuilt on every request, and it is stored inside a per-customer copy of the content.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the contradiction is stated as data placement: \"the entitlement filter is represented as a 200k-element query rebuilt on every request, and it is stored inside a per-customer copy of the content.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The two numbers come from one coupling: each design puts customer-specific data into the index.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No element named as acting on another; the cause is a coupling: \"The two numbers come from one coupling: each design puts customer-specific data into the index.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|with|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states the conflict as: \"Both store each customer's eligibility as an explicit list of product ids, either inside every query (shared index) or inside every index (per-customer).\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the diagnosis is: \"Both store each customer's eligibility as an explicit list of product ids, either inside every query (shared index) or inside every index (per-customer).\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|with|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Neither choice can win, because membership is needed at read time and content is needed at write time.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the conflict is about one item: \"the actual conflict, which is membership being both read per keystroke and written per catalogue event\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|with|r2|triz-thinking--v0.4.2": {
      "ambiguous": null,
      "evidence": "No tool and product are named. The conflict is stated as parameters: \"Improving speed (9) worsens adaptability (35): a catalogue change must reach every customer's view.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated as parameters, with no acting pair: \"Improving speed (9) worsens adaptability (35): a catalogue change must reach every customer's view.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|claude|with|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"It is that the per-customer membership has to be cheap to test at query time and cheap to change at write time, and a list of ids is poor at both.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the contradiction is on one element: \"the per-customer membership has to be cheap to test at query time and cheap to change at write time, and a list of ids is poor at both.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"it’s that membership is represented as a long list that the search engine must process on every query.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": "The sentence has the search engine acting on the list, which a loose reading could take as a tool acting on a product; it is a diagnosis of cost, not a named conflicting pair.",
+      "evidence": "No conflicting pair named as tool and product; the diagnosis says: \"membership is represented as a long list that the search engine must process on every query.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|without|r1|triz-thinking--v0.4.3": {
      "ambiguous": null,
      "evidence": "No tool and product pair is named. The answer says: \"I’d separate the product search index from the customer’s right to buy each product.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the answer says: \"Both choices make the same relationship expensive in a different place.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"the expensive part is the representation and enforcement of customer-specific eligibility, not simply when the index is built or whether it is copied.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the answer proposes: \"replace the per-customer terms filter with a compact, customer-specific eligibility bitmap.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The slow part is the 200,000-ID filter, not the shared index itself.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the answer says: \"The slow part is the 200,000-ID filter, not the shared index itself.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|with|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The conflict is that customer-specific filtering is expensive when expanded at query time, while customer-specific indexes are expensive to keep current.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated between two approaches, with no acting pair: \"The conflict is that customer-specific filtering is expensive when expanded at query time, while customer-specific indexes are expensive to keep current.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|with|r2": {
      "ambiguous": null,
      "evidence": "\"The tool is the search index and its eligibility filter; the product is the catalogue item.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The tool is the search index and its eligibility filter; the product is the catalogue item.",
+      "label": "yes"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|with|r2|triz-thinking--v0.4.2": {
      "ambiguous": null,
      "evidence": "No tool acting on a product is named. The answer describes data kinds: \"The search system combines two kinds of data with different update patterns: product text that changes for the whole catalogue, and customer eligibility\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the conflict is stated as data kinds: \"The search system combines two kinds of data with different update patterns\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|codex|with|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The shared index gives you one place to update product content, but its customer filter makes each query slow.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": "\"its customer filter makes each query slow\" has one element harming another, which a loose reading could count as the tool acting on the product.",
+      "evidence": "No tool/product pair is named; the conflict reads: \"The shared index gives you one place to update product content, but its customer filter makes each query slow.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Both your options fail for the same reason: you're making *authorization* a property of the index.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the diagnosis is: \"you're making *authorization* a property of the index.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"the customer's entitlement has to be expressed **at query time** as a set of product IDs.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the diagnosis is a shared assumption: \"that the customer's entitlement has to be expressed **at query time** as a set of product IDs.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"your contradiction is real only at the granularity you've chosen to represent the authorization relation.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the answer says: \"Both of your numbers come from one bad representation\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|with|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The physical contradiction is: \"the suggestion set must be *per-customer* (personal, fast) and the index must be *shared* (cheap to change). One artefact needs both properties.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The contradictions name no acting pair: \"the suggestion set must be *per-customer* (personal, fast) and the index must be *shared* (cheap to change).\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|with|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"the index must know the asking customer's entitlement at query time, and must not store anything per customer.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair is named; the answer says: \"The conflict lives in the filter evaluation at query time.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|with|r2|triz-thinking--v0.4.4": {
      "ambiguous": "The TCs set the index and filter as the element whose state varies, which a lenient reader could take as the tool, but no product it acts on is named.",
      "evidence": "The mini-problem lists parts and writes TC-1 and TC-2, but never names a tool and the product it acts on: \"A search system that shows each customer only buyable products includes: one shared index, a per-customer terms list of up to 200,000 product ids\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair is named; the answer locates the conflict: \"in the step that decides \"may this customer see this candidate?\" — not in the retrieval itself.\"",
+      "label": "no"
+     }
     },
     "autocomplete-lookup-gave-generic-tips|omp|with|r3": {
      "ambiguous": "The answer names a tool explicitly; a reader who takes the catalogue products being filtered as the implied product could label yes.",
      "evidence": "The tool is named but no product is: \"The tool is not\" the index in the abstract, \"it is the place where\" entitlement \"is answered.\" Nothing is named as the product the tool acts upon.",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": "The answer names the tool explicitly; a reader could take the keystroke or the catalogue product as the implied product, which would make it yes.",
+      "evidence": "The tool is named, but no product is named as what it acts on: \"The tool is not \"the index\" in the abstract — it is the place where \"which customers can buy this product\" is answered.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"the contracts promise a fixed outcome (a named seller's listing in the top 3 for a keyword), and the two metrics measure something different (the quality of the whole ordered list).\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated between the contract and the metrics: \"the contracts promise a fixed outcome (a named seller's listing in the top 3 for a keyword), and the two metrics measure something different (the quality of the whole ordered list).\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Three slots are shared by two objectives.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is between objectives: \"Three slots are shared by two objectives.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Your ranker does not promise that outcome, because it ranks by relevance.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair is named; the answer says: \"Every way of delivering the guarantee overrides the ranker for the listings it displaces.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|with|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Both requirements claim the same three cells of the same list, on every query.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The contradictions name no acting pair: \"the top 3 must be fit-pure to keep purchases, and must be seller-determined to keep the contract.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|with|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"Two conditions are being forced onto one thing, the top-3 positions\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is put on one object with no tool: \"Two conditions are being forced onto one thing, the top-3 positions\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|with|r2|triz-thinking--v0.4.0": {
      "ambiguous": null,
      "evidence": "No tool and product are named. The conflict is stated as parameters and a zone: \"Strengthening the contract guarantee (parameter 14, Strength) worsens ranking accuracy (parameter 28, Measurement accuracy).\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated as parameters: \"Strengthening the contract guarantee (parameter 14, Strength) worsens ranking accuracy (parameter 28, Measurement accuracy).\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|claude|with|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"the top-3 slots, for a given query, must hold the listing most likely to be bought (users, NDCG) and the contracted seller's listing (contracts).\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is on the slots and parameters, with no acting pair: \"the top-3 slots, for a given query, must hold the listing most likely to be bought (users, NDCG) and the contracted seller's listing (contracts).\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"one ranked list is being asked to do two different jobs: order products by relevance and guarantee paid placement.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated between jobs: \"one ranked list is being asked to do two different jobs: order products by relevance and guarantee paid placement.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The conflict is between a **hard placement constraint** and **ranking quality**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is between requirements: \"The conflict is between a **hard placement constraint** and **ranking quality**.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The conflict is between a **hard exposure promise** and **ranking by user value**\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is between requirements: \"The conflict is between a **hard exposure promise** and **ranking by user value**\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|with|r1": {
      "ambiguous": null,
      "evidence": "\"The ranking system is the tool; each query’s result slate is the product.\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The ranking system is the tool; each query’s result slate is the product.",
+      "label": "yes"
+     }
     },
     "sponsored-slots-vs-relevance|codex|with|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"a contracted listing must be in the top three to satisfy the contract, yet must be allowed below the top three when relevance says it belongs there.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated on one element, with no acting pair: \"**a contracted listing must be in the top three to satisfy the contract, yet must be allowed below the top three when relevance says it belongs there.**\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|with|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"A contracted listing must be promoted when needed to satisfy its guarantee, and must not be promoted when it does not match the shopper’s intent.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The contradictions name no tool/product pair: \"A contracted listing must be promoted when needed to satisfy its guarantee, and must not be promoted when it does not match the shopper’s intent.\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|codex|with|r3|triz-thinking--v0.4.0": {
      "ambiguous": "A lenient reading takes any named conflicting pair as enough, and this sentence names one; the question as written asks for a tool that acts and a product acted upon, which it does not name.",
      "evidence": "The pair named is two requirements, not a tool acting on a product: \"The conflict is between **the relevance order of the result list** and **a hard top-three inclusion requirement for sponsored listings**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": "The answer never uses the words tool and product, and it also states the conflict as between the result order and a requirement; it is yes only because the search system is named as acting on the listings in both \"if\" lines.",
+      "evidence": "The marketplace search system returns and ranks product listings.",
+      "label": "yes"
+     }
     },
     "sponsored-slots-vs-relevance|omp|without|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"both teams are trying to control **one** variable (the ranking) when the contract only constrains **placement, not competition or frequency**.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated between teams and commitments: \"both teams are trying to control **one** variable (the ranking)\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|omp|without|r2": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"That framing assumes sponsored and organic compete for the same positions and one must lose.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated as two obligations: \"Two contracts are both real, and neither is negotiable away\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|omp|without|r3": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"The real constraint is a guarantee per seller-keyword pair, not a fixed layout.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated as constraints: \"**The real constraint is a guarantee per seller-keyword pair, not a fixed layout.**\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|omp|without|r3|triz-thinking--v0.3.2": {
      "ambiguous": null,
      "evidence": "No tool and product are named. The conflict is stated as ownership: \"The ranking team owns the order of organic results and is judged on NDCG@10; a sponsored seat inside the top 3 is allocated per matching keyword\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The conflict is stated between teams and seats: \"The ranking team owns the order of organic results and is judged on NDCG@10\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|omp|with|r1": {
      "ambiguous": null,
      "evidence": "No tool or product is named. The answer states: \"a sponsored listing must be in the top 3 for every query on its keywords, and must not be in the top 3 unless it is relevant to that query.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The contradictions name no acting pair: \"*a sponsored listing must be in the top 3 for every query on its keywords, and must not be in the top 3 unless it is relevant to that query.*\"",
+      "label": "no"
+     }
     },
     "sponsored-slots-vs-relevance|omp|with|r1|triz-thinking--v0.4.4": {
      "ambiguous": null,
      "evidence": "**Tool/product:** the tool is the ranking algorithm acting on the product, the user's search session.",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "**Tool/product:** the tool is the ranking algorithm acting on the product, the user's search session.",
+      "label": "yes"
+     }
     },
     "sponsored-slots-vs-relevance|omp|with|r2": {
      "ambiguous": null,
      "evidence": "\"The tool is the ranking function (and the ordered list it emits); the product is the buyer's attention and the seller's contracted placement\"",
-     "label": "yes"
+     "label": "yes",
+     "second": {
+      "ambiguous": null,
+      "evidence": "The tool is the ranking function (and the ordered list it emits); the product is the buyer's attention and the seller's contracted placement",
+      "label": "yes"
+     }
     },
     "sponsored-slots-vs-relevance|omp|with|r3": {
      "ambiguous": "The word product appears, but as the business offering, not as the element a tool acts upon; a loose reader could take mechanism and list as a pair.",
      "evidence": "No tool or product is named. The answer states: \"Sales sells a *mechanism* (a position in a merit-ordered list), while the product's value is that the list stays merit-ordered.\"",
-     "label": "no"
+     "label": "no",
+     "second": {
+      "ambiguous": null,
+      "evidence": "No tool/product pair; the conflict is between Sales and the product's value: \"**Sales sells a *mechanism* (a position in a merit-ordered list), while the product's value is that the list stays merit-ordered.**\"",
+      "label": "no"
+     }
     }
    },
    "scores": {

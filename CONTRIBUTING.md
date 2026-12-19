@@ -349,11 +349,15 @@ Jev. The reasons for the other rules are in
 - **Labelled answers before a question is merged.** Label the latest
   release's recorded answers to the prompts in the question's `cases`, with
   and without the package, by reading: yes or no, with the sentence that
-  decides it. Keep the question when no answer labelled scores above 0.7
-  against a no, or below 0.3 against a yes. A score between 0.3 and 0.7 leaves
-  that answer unsettled, and `calibration.json` records it with its label. A
-  question for a new prompt is labelled on its first release's answers and
-  fixed in the next change. A change of wording repeats the check.
+  decides it. Two readers label each answer without seeing Jev's score, and
+  an answer they disagree on is unsettled. Jev errs on an answer when it scores
+  above 0.7 against a no or below 0.3 against a yes, and a score between 0.3
+  and 0.7 leaves the answer unsettled. Keep the question unless the 95% Wilson
+  interval of the share of answers Jev errs on lies wholly above the interval
+  of the share the two readers disagree on. `calibration.json` records both
+  readings and every score. A question for a new prompt is labelled on its
+  first release's answers and fixed in the next change. A change of wording
+  repeats the check.
 - **A constructed failure for a question every answer passes.** Edit one
   recorded answer so that it breaks the question: insert a sentence that
   breaks a rule of absence, or delete the sentences that meet a rule of
@@ -370,10 +374,11 @@ Jev. The reasons for the other rules are in
   two, by the kind of sentence and not by one test answer. Keep criteria only
   where they lower Jev's mean error against the labels on a second set of
   answers as well as the first.
-- **`calibration.json` holds the check.** It holds each labelled answer, its
-  label with the evidence, its half of the split where criteria were compared,
-  any constructed failure, and Jev's scores. A change to `rubric.yaml` redoes
-  the check for the questions it changes and records the new `rubric_sha256`.
+- **`calibration.json` holds the check.** It holds each labelled answer, both
+  readings with their evidence, its half of the split where criteria were
+  compared, any constructed failure, and Jev's scores. A change to
+  `rubric.yaml` redoes the check for the questions it changes and records the
+  new `rubric_sha256`.
 - **No checks of sentence structure.** A question about semicolons, dashes or
   one thought per sentence stays out, because Jev's answers to such questions
   do not follow the labels.
