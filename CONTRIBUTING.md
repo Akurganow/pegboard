@@ -240,6 +240,16 @@ the Agent Skills and Hermes validators on `plugins/<name>`. It installs every
 package into each client that
 [`integration.yml`](.github/workflows/integration.yml) lists.
 
+Each of those jobs restores its client from a cache whose key holds the pin in
+`.github/clients.json`, and the job's "Read the client's pin" step prints the
+key. A cache is never overwritten under its key, so a client that a runner
+image update breaks fails on every run until the pin changes. Delete that
+cache, then rerun the job:
+
+```
+gh cache delete <key>
+```
+
 ## Propose a new package
 
 1. Open a **New package** issue before you write the package.
