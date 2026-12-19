@@ -55,10 +55,10 @@ how a case behaved against real clients. `tools/evals.py` writes them
   both recorded the same `model`. `compare` applies the same rule. A record
   measures the folder at the analysed commit when its hashes equal the
   `sha256` of `cases.yaml` and `rubric.yaml` there.
-- **The unit is the metric range over the repeats** of one complete run
-  of one skill on one client. `docs/design.md`, "Behavioural evals run after
-  each release", says the spread between repeats is the tolerance. A swing
-  inside the spread is no exhibit.
+- **The unit is one complete run** of one skill on one client, compared as
+  `compare` does it (`docs/design.md`, "Behavioural evals run after each
+  release"). A rate inside the range of its repeats, or a score whose
+  interval reaches zero, is no exhibit.
 - **A per-prompt load count is a lead.** A prompt has one session per repeat
   on each client, so its count can move from none to all with nothing changed.
 - **A claim that a test is unstable** needs three things. They are two
@@ -114,7 +114,8 @@ changes. The alternative counts that work in its price.
    - the without arm removes a different set in each client.
 
    A claim of fact inside a reason is still judged against the tree.
-8. Spread between repeats that stays inside the spread.
+8. A change between comparable runs that `compare` does not call a
+   regression.
 9. `calibration.json` as recorded evidence. An edit that makes it stale is a
    cost of that edit, stated in the finding that proposes the edit.
 10. A held-out prompt's existence, its count and its being left out of
