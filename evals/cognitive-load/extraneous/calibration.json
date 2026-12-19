@@ -768,7 +768,7 @@
      "label": "no"
     },
     "export-view-review-chain|omp|with|r2": {
-     "ambiguous": "The list item 'Decimal → `str().replace(\".\", \",\")`, else `super()`' shows the early return; read alone it could support yes.",
+     "ambiguous": "A second reader labels it yes: the type of the *value* decides which level answers.",
      "evidence": "Lists \"Decimal → ..., else `super()`\" but then says quoting is checked for the decimal string, so it does not say the parent logic is skipped: \"EMEA's decimal string contains no `\";\"`, so quoting never fires for it — but that's only provable by knowing both level 3 and level 4 rules at once.\"",
      "label": "no"
     },
