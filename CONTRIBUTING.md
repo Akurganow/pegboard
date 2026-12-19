@@ -183,8 +183,8 @@ vendored schema in `tools/schemas/`, and each `src/<name>/source.json` against
 - what skill front matter says
 - that no symlink sits under `bundles/` or `plugins/`
 
-CI runs it on a pull request or a push to `main` that changes a path it reads,
-as [`conformance.yml`](.github/workflows/conformance.yml) defines.
+CI runs it on every push to `main`, and on a pull request that changes a path
+it reads, as [`conformance.yml`](.github/workflows/conformance.yml) defines.
 
 The check needs the Python packages `jsonschema` and `pyyaml`. Install the
 versions that [`conformance.yml`](.github/workflows/conformance.yml) pins,
