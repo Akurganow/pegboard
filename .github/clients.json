@@ -1,0 +1,19 @@
+{
+  "claude": {
+    "package": "@anthropic-ai/claude-code",
+    "version": "2.1.341"
+  },
+  "codex": {
+    "package": "@openai/codex",
+    "version": "0.155.1"
+  },
+  "omp": {
+    "package": "@oh-my-pi/pi-coding-agent",
+    "version": "18.2.8"
+  },
+  "hermes": {
+    "repository": "NousResearch/hermes-agent",
+    "tag": "v2026.9.24",
+    "commit": "f97608f178d1ffeca59860195ab7da295f7c8e5f"
+  }
+}

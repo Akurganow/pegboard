@@ -22,11 +22,11 @@ contract_version: 4
 
 ## Fence
 
-- The conformance check (`python tools/check-conformance.py`), the evals runner selftest and folder check (`python tools/evals.py selftest`, `python tools/evals.py validate`), the builder (`bash tools/build.sh`, with its limits on the prose-discipline short form) and the regeneration diff of the hand-written files (`bash tools/regenerate.sh`) run on a pull request or a push to main that changes a path the workflow reads, in the `check` job: .github/workflows/conformance.yml
+- The conformance check (`python tools/check-conformance.py`), the evals runner selftest and folder check (`python tools/evals.py selftest`, `python tools/evals.py validate`), the builder (`bash tools/build.sh`, with its limits on the prose-discipline short form) and the regeneration diff of the hand-written files (`bash tools/regenerate.sh`) run on every push to main and on a pull request that changes a path the workflow reads, in the `check` job: .github/workflows/conformance.yml
 - A pull request commit that touches src/ must be a conventional commit, in the `commits` job: .github/workflows/commits.yml
 - No pull request commit changes bundles/, plugins/ or a catalogue, which the release writes: .github/workflows/commits.yml
-- The client validators run on a build made in the job, on a pull request or a push to main that changes a path the workflow reads: `claude plugin validate` on each bundles/<name> and on .claude-plugin/marketplace.json, and `skills-ref validate`, `hermes plugins validate` and `hermes plugins doctor --ci` on each plugins/<name>: .github/workflows/integration.yml
-- Every package, built in the job, installs into Claude Code, Codex and Oh-My-Pi on Linux, macOS and Windows, and into Hermes on Linux and macOS, on a pull request or a push to main that changes a path the workflow reads: .github/workflows/integration.yml
+- The client validators run on a build made in the job, on every push to main and on a pull request that changes a path the workflow reads: `claude plugin validate` on each bundles/<name> and on .claude-plugin/marketplace.json, and `skills-ref validate`, `hermes plugins validate` and `hermes plugins doctor --ci` on each plugins/<name>: .github/workflows/integration.yml
+- Every package, built in the job, installs into Claude Code, Codex and Oh-My-Pi on Linux, macOS and Windows, and into Hermes on Linux and macOS, on every push to main and on a pull request that changes a path the workflow reads: .github/workflows/integration.yml
 - The fence does not run a skill against a model on a pull request. .github/workflows/evals.yml runs after a release or by hand.
 - The fence does not lint, type check or scan for unused code. A dead function in tools/ passes it.
 - The fence does not exercise .github/workflows/release.yml on a pull request. A break in the release job passes it.

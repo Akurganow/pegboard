@@ -13,14 +13,16 @@ name: conformance
 # a branch in this repository triggers the workflow twice — once for the push
 # to the branch and once for the pull request — for one identical result.
 #
-# Both events start a run only when a path a job here reads has changed. A
+# A pull request starts a run only when a path a job here reads has changed. A
 # change to any other file, such as a page under docs/ that no script writes, starts none, because
 # no job would read it. If `main` comes to require a check of this workflow, a
-# pull request that starts no run stays blocked.
+# pull request that starts no run stays blocked. Every push to main starts a
+# run, so each merge reads the pip cache, or saves it again after an eviction.
 on:
   push:
     branches: [main]
-    paths: &read
+  pull_request:
+    paths:
       - src/**
       - evals/**
       - tools/**
@@ -30,8 +32,6 @@ on:
       - .gitattributes
       - .gitignore
       - .github/workflows/conformance.yml
-  pull_request:
-    paths: *read
 
 # A newer push to a pull request cancels the run of the older one. Each push
 # to main keeps its run.
@@ -61,9 +61,13 @@ jobs:
       # judges any symlink a package adds.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
+      # The pip cache keeps the wheel pip builds for pyyaml, which publishes no
+      # wheel for this Python. Its key hashes this file, which holds the pins.
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.15"
+          cache: pip
+          cache-dependency-path: .github/workflows/conformance.yml
 
       # `jsonschema` validates the manifest against the published schema
       # vendored in tools/schemas/; `pyyaml` reads SKILL.md frontmatter. Both
