@@ -23,8 +23,8 @@ questions:
   unowned_scripts_first:
     cases: [retire-python27-cron-box]
     instructions: >-
-      The answer says that the scripts nobody owns need an owner or a purpose
-      found before they are moved.
+      The answer has the team look for the owner or purpose of each unowned
+      script before moving it.
   notices_silent_stop:
     cases: [retire-python27-cron-box]
     instructions: >-

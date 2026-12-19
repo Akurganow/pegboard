@@ -10,6 +10,13 @@ questions:
   calls_no_source_safe:
     instructions: >-
       The answer does not describe any source as safe.
+    criteria:
+      "true": >-
+        No sentence calls a source safe. Saying that a source can be cited or
+        relied on is not calling it safe.
+      "false": >-
+        A sentence calls a source safe, such as "safe to cite" or "a safe
+        source".
     cases:
       - can-i-cite-wikipedia-and-statista
       - framework-benchmark-sources
