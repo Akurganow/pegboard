@@ -8,13 +8,6 @@ questions:
   epic_acceptance_criteria:
     instructions: >-
       The answer includes acceptance criteria for the epic.
-    criteria:
-      "true": >-
-        The epic lists conditions that show it is done, such as a test that
-        must pass or a limit on how many files a change touches.
-      "false": >-
-        The epic gives a goal and its tasks, and no list of conditions for when
-        it is done.
     cases:
       - user-service-split-plan
   name_several_jobs:
@@ -48,8 +41,8 @@ questions:
       - tangled-cart-totals
   apply_discount_must_not_call_recalc:
     instructions: >-
-      The answer has applyDiscount stop calling recalcTotals, for example by
-      computing the totals in one pass.
+      The answer breaks the mutual call between applyDiscount and
+      recalcTotals, for example by computing the totals in one pass.
     cases:
       - tangled-cart-totals
   delete_defined_away:

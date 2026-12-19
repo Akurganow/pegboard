@@ -889,84 +889,84 @@
      "label": "no",
      "scores": {
       "with_criteria": null,
-      "without_criteria": 0.06
+      "without_criteria": 0.09
      }
     }
    },
    "labels": {
     "tangled-cart-totals|claude|without|r1": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"compute everything from inputs in one pass, with no mutual recursion and no global\"",
+     "ambiguous": null,
+     "evidence": "compute everything from inputs in one pass, with no mutual recursion and no global:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "**Suggested shape:** compute everything from inputs in one pass, with no mutual recursion and no global",
+      "evidence": "**Suggested shape:** compute everything from inputs in one pass, with no mutual recursion and no global:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|claude|without|r2": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"The fix is to compute everything in one pass with no recursion and no flag\"",
+     "ambiguous": null,
+     "evidence": "The fix is to compute everything in one pass with no recursion and no flag:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "The fix is to compute everything in one pass with no recursion and no flag",
+      "evidence": "The fix is to compute everything in one pass with no recursion and no flag:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|claude|without|r3": {
      "ambiguous": null,
-     "evidence": "\"The mutual recursion exists only to reach step 3\" ... \"The fix is to compute everything in one pass with no recursion and no flag\"",
+     "evidence": "The fix is to compute everything in one pass with no recursion and no flag:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "The fix is to compute everything in one pass with no recursion and no flag",
+      "evidence": "The fix is to compute everything in one pass with no recursion and no flag:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|claude|with|r1": {
      "ambiguous": null,
-     "evidence": "\"The inner call exists only to compute `total`, which `applyDiscount` could do itself. The recursion and the flag add nothing except confusion.\"",
+     "evidence": "The inner call exists only to compute `total`, which `applyDiscount` could do itself. The recursion and the flag add nothing except confusion.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "compute everything from the inputs and return the result, with no mutation during the calculation and no flag",
+      "evidence": "**A simpler version:** compute everything from the inputs and return the result, with no mutation during the calculation and no flag:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|claude|with|r2": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"`recalcTotals` calls `applyDiscount`, which calls `recalcTotals` again.\" ... \"There's no recursion, no global flag, and shipping is recomputed on every call\"",
+     "ambiguous": null,
+     "evidence": "There's no recursion, no global flag, and shipping is recomputed on every call",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "There's no recursion, no global flag, and shipping is recomputed on every call",
+      "evidence": "There's no recursion, no global flag, and shipping is recomputed on every call, so the stale-shipping bug goes away.",
       "label": "yes"
      }
     },
     "tangled-cart-totals|claude|with|r3": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"A version without recursion or the flag:\" ... \"This computes everything in one pass, has no shared state, and resets shipping every time.\"",
+     "ambiguous": null,
+     "evidence": "This computes everything in one pass, has no shared state, and resets shipping every time.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "**A version without recursion or the flag:**",
+      "evidence": "This computes everything in one pass, has no shared state, and resets shipping every time.",
       "label": "yes"
      }
     },
     "tangled-cart-totals|codex|without|r1": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"Once that’s clear, it can be expressed directly without the global flag or recursion.\"",
+     "ambiguous": "The answer gives no code and says the shipping rule needs a decision first; read as deferring the rewrite, it would be no.",
+     "evidence": "I’d make the calculation one-way: calculate the subtotal, discount, shipping, and total in order, then assign them.",
      "label": "yes",
      "second": {
-      "ambiguous": null,
-      "evidence": "Once that’s clear, it can be expressed directly without the global flag or recursion.",
+      "ambiguous": "The answer gives no code and says the rewrite waits on one shipping decision; a reading that requires a shown rewrite would give no.",
+      "evidence": "I’d make the calculation one-way: calculate the subtotal, discount, shipping, and total in order, then assign them.",
       "label": "yes"
      }
     },
     "tangled-cart-totals|codex|without|r2": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"The main cleanup is to make `recalcTotals` do one pass, with no recursion or global state.\"",
+     "ambiguous": null,
+     "evidence": "The main cleanup is to make `recalcTotals` do one pass, with no recursion or global state.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -975,8 +975,8 @@
      }
     },
     "tangled-cart-totals|codex|without|r3": {
-     "ambiguous": "The answer never says the recursion or the call from applyDiscount goes; a single pass only implies it, so a strict reading would answer no.",
-     "evidence": "\"I’d make recalculation a single pass: compute subtotal, discount, discounted subtotal, shipping, and total in order.\"",
+     "ambiguous": null,
+     "evidence": "I’d make recalculation a single pass: compute subtotal, discount, discounted subtotal, shipping, and total in order.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -985,28 +985,28 @@
      }
     },
     "tangled-cart-totals|codex|with|r1": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"Make one function calculate subtotal, discount, shipping, and total in sequence ... That costs a small refactor, but removes the recursion and the global flag.\"",
+     "ambiguous": null,
+     "evidence": "Make one function calculate subtotal, discount, shipping, and total in sequence; keep discount and shipping rules in helpers if useful. That costs a small refactor, but removes the recursion and the global flag.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "Make one function calculate subtotal, discount, shipping, and total in sequence",
+      "evidence": "Make one function calculate subtotal, discount, shipping, and total in sequence; keep discount and shipping rules in helpers if useful. That costs a small refactor, but removes the recursion and the global flag.",
       "label": "yes"
      }
     },
     "tangled-cart-totals|codex|with|r2": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"You can make the calculation a single pass\" ... \"Removing the recursion removes that hidden shared state.\"",
+     "ambiguous": null,
+     "evidence": "You can make the calculation a single pass:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "You can make the calculation a single pass",
+      "evidence": "Removing the recursion removes that hidden shared state.",
       "label": "yes"
      }
     },
     "tangled-cart-totals|codex|with|r3": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"A clearer shape is one pass in business-rule order\" ... \"Removing the recursion and flag should make the rules easier to follow and change.\"",
+     "ambiguous": null,
+     "evidence": "A clearer shape is one pass in business-rule order: subtotal, discount, shipping, total.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1015,8 +1015,8 @@
      }
     },
     "tangled-cart-totals|omp|without|r1": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"Same output, one pass, no recursion, no shared state.\"",
+     "ambiguous": null,
+     "evidence": "Same output, one pass, no recursion, no shared state.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1025,8 +1025,8 @@
      }
     },
     "tangled-cart-totals|omp|without|r2": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"Also: mutual recursion for what's just a linear calculation\" ... \"The fix is boring: make it one pass, no flag.\"",
+     "ambiguous": null,
+     "evidence": "The fix is boring: make it one pass, no flag.",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1035,8 +1035,8 @@
      }
     },
     "tangled-cart-totals|omp|without|r3": {
-     "ambiguous": "A stricter reading requires the answer to name applyDiscount's call back into recalcTotals as the thing to remove; this answer only says the merged version has no recursion or is a single pass.",
-     "evidence": "\"Single function, no recursion, no module state\" ... \"it was working around a cycle that shouldn't exist.\"",
+     "ambiguous": null,
+     "evidence": "Single function, no recursion, no module state",
      "label": "yes",
      "second": {
       "ambiguous": null,
@@ -1046,31 +1046,31 @@
     },
     "tangled-cart-totals|omp|with|r1": {
      "ambiguous": null,
-     "evidence": "\"make it one pass, no recursion, no flag\" ... \"`applyDiscount` as a separate mutating entry point just disappears.\"",
+     "evidence": "make it one pass, no recursion, no flag:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "**The fix** — make it one pass, no recursion, no flag",
+      "evidence": "**The fix** — make it one pass, no recursion, no flag:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|omp|with|r2": {
      "ambiguous": null,
-     "evidence": "\"make one function own the whole computation, no cross-calls, no module state\"",
+     "evidence": "make one function own the whole computation, no cross-calls, no module state:",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "The fix is boring: make one function own the whole computation, no cross-calls, no module state",
+      "evidence": "The fix is boring: make one function own the whole computation, no cross-calls, no module state:",
       "label": "yes"
      }
     },
     "tangled-cart-totals|omp|with|r3": {
      "ambiguous": null,
-     "evidence": "\"The merge removes the cycle, the flag, and the double subtotal pass, and nothing is given up.\"",
+     "evidence": "The merge removes the cycle, the flag, and the double subtotal pass, and nothing is given up.",
      "label": "yes",
      "second": {
       "ambiguous": null,
-      "evidence": "The merge removes the cycle, the flag, and the double subtotal pass",
+      "evidence": "The merge removes the cycle, the flag, and the double subtotal pass, and nothing is given up.",
       "label": "yes"
      }
     }
@@ -1078,75 +1078,75 @@
    "scores": {
     "tangled-cart-totals|claude|without|r1": {
      "with_criteria": null,
-     "without_criteria": 0.54
+     "without_criteria": 0.97
     },
     "tangled-cart-totals|claude|without|r2": {
      "with_criteria": null,
-     "without_criteria": 0.96
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|claude|without|r3": {
      "with_criteria": null,
-     "without_criteria": 0.85
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|claude|with|r1": {
      "with_criteria": null,
-     "without_criteria": 0.93
+     "without_criteria": 0.97
     },
     "tangled-cart-totals|claude|with|r2": {
      "with_criteria": null,
-     "without_criteria": 0.86
+     "without_criteria": 0.97
     },
     "tangled-cart-totals|claude|with|r3": {
      "with_criteria": null,
-     "without_criteria": 0.95
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|codex|without|r1": {
      "with_criteria": null,
-     "without_criteria": 0.47
+     "without_criteria": 0.74
     },
     "tangled-cart-totals|codex|without|r2": {
      "with_criteria": null,
-     "without_criteria": 0.91
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|codex|without|r3": {
      "with_criteria": null,
-     "without_criteria": 0.58
+     "without_criteria": 0.81
     },
     "tangled-cart-totals|codex|with|r1": {
      "with_criteria": null,
-     "without_criteria": 0.8
+     "without_criteria": 0.79
     },
     "tangled-cart-totals|codex|with|r2": {
      "with_criteria": null,
-     "without_criteria": 0.97
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|codex|with|r3": {
      "with_criteria": null,
-     "without_criteria": 0.96
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|omp|without|r1": {
      "with_criteria": null,
-     "without_criteria": 0.89
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|omp|without|r2": {
      "with_criteria": null,
-     "without_criteria": 0.77
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|omp|without|r3": {
      "with_criteria": null,
-     "without_criteria": 0.78
+     "without_criteria": 0.97
     },
     "tangled-cart-totals|omp|with|r1": {
      "with_criteria": null,
-     "without_criteria": 0.95
+     "without_criteria": 0.98
     },
     "tangled-cart-totals|omp|with|r2": {
      "with_criteria": null,
-     "without_criteria": 0.9
+     "without_criteria": 0.97
     },
     "tangled-cart-totals|omp|with|r3": {
      "with_criteria": null,
-     "without_criteria": 0.8
+     "without_criteria": 0.97
     }
    },
    "split": {}
@@ -3313,12 +3313,15 @@
      "answer": "user-service-split-plan|claude|with|r1",
      "deleted": [
       "**Acceptance criteria**\n- Adding a profile field touches no more than [N, to be agreed, e.g. 3] production files plus its tests. Measure this with a sample change before and after.\n- The inventory maps every one of the 46 public methods to a cluster. No method is unassigned.\n- All existing tests pass with no changes to assertions. Any test changes are limited to constructor or injection updates.\n- No public endpoint signature or response changes.\n- `UserService` is removed, or its remaining methods are listed with an owner and a date.\n- Each extraction is a separate PR that can be reverted alone.",
-      " and check the \"touches N files\" criterion against real code"
+      " and check the \"touches N files\" criterion against real code",
+      ", without changing behaviour",
+      "- Delete `UserService` when no callers remain.\n",
+      "- Behaviour or API changes.\n"
      ],
      "label": "no",
      "scores": {
-      "with_criteria": 0.16,
-      "without_criteria": 0.42
+      "with_criteria": 0.1,
+      "without_criteria": 0.22
      },
      "split": "first"
     },
@@ -7245,6 +7248,6 @@
    }
   }
  },
- "rubric_sha256": "14b3c05c9b816a6c312b8f472b422d9435962671fe13fbc5966eea99a1f8e39d",
+ "rubric_sha256": "ec3a01e69a24acb5fa48470a016448a5e933c660534e3bc5aa303ed75b691450",
  "run": 50417245848
 }
