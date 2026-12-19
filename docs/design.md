@@ -400,9 +400,12 @@ The guide's ten of each kind would cost more on every release, and positive sess
 A release runs only the sessions its changes can affect.
 `run` copies a session from the latest complete run of the same skill, client and repeat when the session's inputs are equal and it did not fail.
 The inputs of a session without the package are the client command, which holds the prompt, the model and the flags.
-A session with the package adds the package tree the client installs, less the manifests' `version`, README and LICENSE.
-The tree covers the whole package, because a session loads the package as a whole: the description of every skill in it competes for the prompt, and its hooks and rule files apply to the session.
-So a release that changed only a README runs no session, and a skill edit reruns the sessions with the package of every skill in its package.
+A session with the package adds what its client shows the model from the package: every skill, the hooks and rules that client loads, and its own manifest less the keys it shows only in its interface, such as `version`, `description` and `homepage`.
+The tree covers every skill, because the description of each competes for the prompt and a sibling's body can hand the request over.
+A near-miss or held-out session measures only whether the skill loaded, and a client picks a skill by its name and description before it reads the body.
+So the tree of such a session keeps the measured skill's front matter and leaves out its body and references.
+A release that changed only a README or a manifest's display keys therefore changes no session's inputs.
+An edit to a skill's body reruns the graded sessions with the package of every skill in its package, and the near-miss and held-out sessions of its siblings.
 The sessions without the package rerun when their prompt or the client command changes, or when the last run's session failed.
 When the fresh sessions ran on another model than the copied ones, the copied ones run again, so a record holds one model.
 Jev's scores of a copied answer stay while the rubric and the Jev model are the same, and otherwise Jev grades the answer again.
@@ -493,8 +496,8 @@ Every session makes model calls billed to its key, and so does every Jev request
 No session has a time or cost limit, because no measurement shows that a limit would prevent a failure.
 GitHub terminates a hosted job at six hours of execution, and that is the only bound.
 A session or a grade that errors does not fail its job.
-A run job fails when the client does not install or every session errors.
-The grading step fails when every grade of a run errors, and that run is left out of the published records.
+A run job fails when the client does not install, when every session errors, or when no positive prompt gets an answer with the package.
+The grading step fails when every grade of a run errors, or every grade of its answers with the package, and that run is left out of the published records.
 `conformance.yml` runs `python tools/evals.py selftest`, which checks the event parsers and the arithmetic without a model.
 How each client shows a loaded skill is written beside its parser in `tools/evals.py`.
 

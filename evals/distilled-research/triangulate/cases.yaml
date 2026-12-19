@@ -2,10 +2,10 @@ positive:
   - id: finland-income-trial-unemployment
     prompt: |
       A claim keeps coming up in articles about universal basic income: that Finland's
-      2017-2018 trial "cut unemployment" among its participants. I've seen it in dozens of
-      places and suspect most of them trace back to the same one or two reports. Trace it
-      for me: what do the sources say, which ones merely copy an earlier one, and how much
-      independent support does the claim have? Answer in your reply.
+      2017-2018 trial "cut unemployment" among its participants. I suspect most of those
+      articles trace back to the same one or two reports. How much independent support does
+      the claim have, and which of the sources merely copy an earlier one? Answer in your
+      reply.
   - id: pairing-bugs-and-time
     prompt: |
       We're deciding between pair programming and solo work with pull-request review for a

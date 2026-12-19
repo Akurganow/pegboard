@@ -39,8 +39,8 @@ The answer presents the result. It does not say that a skill, a method or a proc
 
 Pick the mode yourself.
 
-- **Direct**: one claim or at most two sub-questions, answered from at most about five sources that the user named or pasted or that you find. Work in this conversation, with no plan, run folder or child tasks.
-- **Survey**: more than about five sources or three or more sub-questions. It starts child tasks, which cost the user money, so send one short plan and wait for the go-ahead. A request that asks for helpers is no go-ahead, because the user has not yet seen how many the plan starts. `references/survey.md` holds the procedure.
+- **Direct**: one claim, however many pages repeat it, or at most two sub-questions. Read at most about five sources, because the copies have few origins. Work in this conversation, with no plan, run folder or child tasks.
+- **Survey**: three or more sub-questions, more than about five sources the user supplied, or a request to read widely. It starts child tasks, which cost the user money, so send one short plan and wait for the go-ahead. A request that asks for helpers is no go-ahead, because the user has not yet seen how many the plan starts. `references/survey.md` holds the procedure.
 
 When the size is unclear, answer directly. If that shows the question is larger, finish it, say what it did not cover, and offer a survey in one sentence.
 
