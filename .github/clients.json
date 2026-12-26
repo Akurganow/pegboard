@@ -9,7 +9,7 @@
   },
   "omp": {
     "package": "@oh-my-pi/pi-coding-agent",
-    "version": "18.2.8"
+    "version": "19.8.11"
   },
   "hermes": {
     "repository": "NousResearch/hermes-agent",
