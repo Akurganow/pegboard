@@ -51,10 +51,10 @@ Every package gets both, including those without hooks, so the catalogues and th
 The builder branches on one package only: it writes the hooks and the rule of `prose-discipline`.
 
 Codex is the reason for two.
-It looks for a root `plugin.json` in Agent Plugins format before any manifest folder, and a package in that format loads no hooks ([Codex](clients.md#codex)).
-`prose-discipline` needs Codex hooks, so its bundle has no such manifest.
+It looks for a root `plugin.json` in Agent Plugins format before any manifest folder, and a package in that format loads only the hooks its root manifest declares ([Codex](clients.md#codex)).
+`prose-discipline` declares its Codex hooks in `.codex-plugin/plugin.json`, so its bundle has no root manifest to outrank that file.
 Hermes needs the opposite: it loads a package only from a root `plugin.json` with the exact 1.0.0 `$schema`, and it skips `.claude-plugin` and other vendor folders ([Hermes](clients.md#hermes)).
-A bundle therefore cannot serve Hermes, and the Agent Plugins build cannot serve Codex's hooks.
+A bundle therefore cannot serve Hermes, and the Agent Plugins build, which holds nothing vendor-specific, declares no Codex hooks.
 Kiro's documentation says Powers follow the Agent Plugins specification, and `plugins/<name>/plugin.json` carries the fields it requires ([Kiro](clients.md#kiro)).
 
 Each client picks one manifest folder and ignores the rest.
@@ -115,7 +115,7 @@ A hand-drawn PNG as the source would make every change invisible in a diff and n
 Claude Code, Codex and Hermes prefix a plugin skill with a namespace ([Claude Code](clients.md#claude-code), [Codex](clients.md#codex), [Hermes](clients.md#hermes)).
 So a skill named after its plugin reads `/triz-thinking:triz-thinking` in Claude Code.
 Claude Code also answers a bare `/<skill>` while no other command uses that name ([Claude Code](clients.md#claude-code)).
-Oh-My-Pi shows the bare name, keeps the first skill of each name, and drops the rest ([Oh-My-Pi](clients.md#oh-my-pi)).
+Oh-My-Pi shows the bare name, and lists a later, different skill of the same name as `<plugin>/<skill>` ([Oh-My-Pi](clients.md#oh-my-pi)).
 A generic name such as `review` collides in Oh-My-Pi with any other source that ships one.
 
 A skill name is therefore distinctive without the plugin prefix, and never repeats the plugin name.
@@ -250,7 +250,7 @@ The risk is that `SubagentStart` prints nothing there.
 ## Codex declares its hooks in its own manifest
 
 Codex documents plugin hooks under `extensions.com.openai` in a root `plugin.json` ([Codex](clients.md#codex)).
-Its loader returns no hooks for a package in Agent Plugins format ([Codex](clients.md#codex)).
+For a package in that format, its loader reads only hooks declared there, and does not discover `hooks/hooks.json` ([Codex](clients.md#codex)).
 A root manifest in that format also outranks every manifest folder ([Codex](clients.md#codex)).
 
 Codex documents `.codex-plugin/plugin.json` as a compatibility fallback, and says legacy packages can declare `hooks` there ([Codex](clients.md#codex)).

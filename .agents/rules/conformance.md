@@ -100,8 +100,9 @@ The rules that decide whether a client loads a package at all:
   `.claude-plugin/`, `.codex-plugin/` and `.cursor-plugin/`. It has no root
   `plugin.json`, and that is why the second build exists. Codex looks for a
   root manifest in the Agent Plugins format before any manifest folder, and
-  loads no hooks for a package in that format. The bundle carries
-  prose-discipline's hooks, so it holds no such manifest. A `hooks` entry
+  loads for a package in that format only the hooks its root manifest
+  declares. The bundle declares prose-discipline's hooks in the Codex
+  manifest, so it holds no root manifest. A `hooks` entry
   declared in the Codex manifest replaces the default `hooks/hooks.json`.
   Codex therefore reads its own hooks file and never the one Claude Code
   reads.

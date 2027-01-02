@@ -277,8 +277,8 @@ The seed tag carries the version in the package's `source.json`.
 while a `cog.toml` package has no such tag reachable from `main`.
 
 Name each skill so that it stays distinct without the plugin name. Never
-repeat the plugin name in it. Oh-My-Pi shows the bare skill name and drops a
-later skill with the same name.
+repeat the plugin name in it. Oh-My-Pi shows the bare skill name and
+renames a later, different skill with the same name.
 
 ### Write a skill's evals cases
 
