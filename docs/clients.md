@@ -146,7 +146,8 @@ The reasons built on these facts are in [About this repository's design](design.
 - Plain `SessionStart` stdout becomes model context, recorded as a developer-role message.
 - An unknown top-level key in `hooks.json` fails the parse.
   The parser ignores an unknown key inside a handler.
-- The loader returns no hooks for a package in Agent Plugins format, against the documentation above.
+- For a package in Agent Plugins format, the loader reads only the `hooks` value under `extensions.com.openai`.
+  It does not discover `hooks/hooks.json`, against the documentation above.
 - `plugin_hooks` is a removed compatibility flag for plugin-bundled hooks.
   The config parser skips a `plugin_hooks` toggle.
 
@@ -175,7 +176,7 @@ The reasons built on these facts are in [About this repository's design](design.
 
 - A manifest that is not in Agent Plugins format loads hooks from its declared `hooks` entries, and otherwise from the default `hooks/hooks.json`.
   A declared entry replaces the default.
-  A package in Agent Plugins format loads none.
+  A package in Agent Plugins format loads none from either place.
 - The documentation says legacy packages can declare `hooks` directly in `.codex-plugin/plugin.json`, and that existing `.codex-plugin/plugin.json` files remain supported as a compatibility fallback.
 - On Windows, Codex runs the program in `COMSPEC`, or `cmd.exe`, with `/C`.
 - `commandWindows` is the optional Windows-only override of `command`.
@@ -192,7 +193,7 @@ The reasons built on these facts are in [About this repository's design](design.
 
 - Codex adds this marketplace and every package on Ubuntu, macOS and Windows.
 - `codex debug prompt-input` lists each skill as `- <plugin>:<skill>: `.
-  The Codex that `.github/clients.json` pins follows it with the description, because that version lists descriptions by default.
+  CI matches that text alone, so it passes whether the description or the path of the skill's file follows.
 - CI runs the installed hook commands outside Codex, so it shows what they print and not that Codex delivers it.
 
 ## Oh-My-Pi
@@ -211,8 +212,9 @@ The reasons built on these facts are in [About this repository's design](design.
 
 - A skill keeps its bare name, with no plugin prefix.
 - Providers are sorted by priority, higher first: `agent-plugins` has 75, and `claude-plugins` and `codex` have 70.
-- The dedup key is the skill name, and the first item with that name wins.
-- The dropped duplicate gets a `name collision` warning.
+- Of several skills with one name, the first keeps the bare name.
+  An identical copy is dropped, and a different skill is listed as `<plugin>/<skill>` with a `name collision` warning.
+  Whatever the order, a skill from a custom skill directory takes the bare name, and one that `omp skill install` added gives it up.
 - Users invoke a skill with `/skill:<name>`.
 
 ### Always-on instructions
