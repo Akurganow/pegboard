@@ -253,34 +253,36 @@ The reasons built on these facts are in [About this repository's design](design.
 - Discovery skips `.claude-plugin` and other vendor manifest directories.
 - `hermes plugins install` resolves the identifier to a git URL and clones that repository with depth one.
 - An identifier of the form `owner/repo/subdir` resolves to that GitHub repository and a subdirectory.
+  Hermes then downloads and checks out the files of that subdirectory only.
 - The desktop app turns a `hermes://plugin/install?repo=owner/repo` link into a `plugins.manage` install request with that identifier.
 - The server hands that request to `dashboard_install_plugin`.
   It and `hermes plugins install` both call `_install_plugin_core`, so the link takes the same identifiers.
 - The desktop's own repository probe also reads `owner/repo` with an optional subdirectory.
-- On Windows, `install.ps1` clones a branch and then checks out the pinned commit.
+- Hermes's own installers, `install.sh` and `install.ps1`, refuse a `--commit` that is not on the branch they clone, `main` by default.
 - Hermes reads no per-repository catalogue.
-  It installs a package by identifier, and its community index is `NousResearch/hermes-plugin-index`.
+  It installs a package by identifier, or by name from the curated catalogue in its own repository, `plugin-catalog/`.
 - Installed with `--no-enable`, a package stays disabled until `hermes plugins enable <name>` runs.
 - In the desktop app, a `hermes://plugin/install?repo=owner/repo` link installs a plugin after a confirmation dialog.
   An agent-plugin install from that link goes through the same install-time security scanning as `hermes plugins install`.
 - Hermes scans a package when it installs it.
-  A `caution` verdict shows the findings and asks `Install anyway? [y/N]`.
+  A `caution` verdict shows the findings and asks whether to install anyway, and without a terminal the answer is no.
   A `dangerous` verdict blocks the install, and `--force` does not override it.
 
 ### Skills
 
-- A package skill has the qualified name `agent-plugin-<slug>-<hash>:<skill>`.
-- The hash is the first eight hex digits of the SHA-256 of the key.
-  For a package directly under a plugins root, the key is `plugin.json`'s `name`.
-  `hermes plugins install` installs a package there under the manifest `name`.
+- A package skill has the qualified name `<slug>:<skill>`.
 - The slug is the manifest `name` in lower case, with each character other than an ASCII letter, digit, `_` or `-` turned into `-`.
   Hermes then strips leading and trailing `-` and `_`.
-- Hermes leaves plugin skills out of the system prompt's `<available_skills>` index.
+- The form `agent-plugin-<slug>-<hash>:<skill>` still resolves to the same skill.
+  The hash is the first eight hex digits of the SHA-256 of the plugin key, which is `plugin.json`'s `name` for a package directly under a plugins root.
+- When two plugins register the same qualified name, Hermes skips the second skill with a warning.
+- The system prompt's `<available_skills>` index lists each skill of an enabled package by its qualified name.
+  It cuts the description to 60 characters by default.
 - The agent's `skills_list` tool shows the qualified name.
-- A package skill gets no slash command, because Hermes builds slash commands from skill directories only.
+- A package skill gets the slash command `/<slug>:<skill>` in the CLI, the TUI and the desktop app, and none in messaging apps.
   The agent loads a package skill with the `skill_view` tool and its qualified name.
 - Neither `hermes plugins show`, `hermes plugins list --json` nor `hermes skills list` prints a portable package's skill names.
-  `hermes plugins show` prints name, version, description, `Status`, `Source`, `Key`, `Emits` and `Listens`.
+  `hermes plugins show` prints name, version, description, `Status`, `Source`, `Key`, `Runs in`, `Emits` and `Listens`.
 - `hermes plugins list --json` carries `name`, `status`, `version`, `description`, `source` and `removed`.
   `hermes skills list` reads skill directories only.
   The `skills_list` tool adds plugin skills after that scan.
@@ -301,8 +303,7 @@ The reasons built on these facts are in [About this repository's design](design.
 - Hermes installs on Ubuntu and macOS, and every package installs and is enabled.
   `hermes plugins show <name>` prints `Key: <name>` and `Status: enabled` for each package.
 - `hermes plugins validate` prints `✓ security scan — safe` for every package.
-- On Windows, the installer clones a branch before it checks out the pinned commit, and the checkout can fail with `Your local changes to the following files would be overwritten by checkout`.
-- The integration matrix excludes Hermes on the windows-latest runner.
+- The integration matrix excludes Hermes on the windows-latest runner, because the workflow runs `install.sh` and not `install.ps1`.
 
 ## Cursor
 

@@ -167,7 +167,7 @@ It states facts, as Claude Code advises for hook text ([Claude Code](clients.md#
 
 Hermes loads no hooks and no `rules/` from a package ([Hermes](clients.md#hermes)).
 So `skills/house-style/SKILL.md` carries the full rules in a generated region.
-`docs/get-a-plugin.md` shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` computes from the manifest `name`.
+`docs/get-a-plugin.md` shows the `skills.auto_load` entry, with the qualified name `tools/regenerate.sh` writes from the manifest `name`.
 
 A Hermes native plugin could add a system-prompt section, but it needs `plugin.yaml` and an `__init__.py` ([Hermes](clients.md#hermes)).
 When a directory holds both manifests, Hermes loads the native one and skips the portable `plugin.json`.
@@ -175,7 +175,7 @@ A native half would stop Hermes from loading the package as Agent Plugins.
 
 In Claude Code, Cursor and Oh-My-Pi, invoking `house-style` puts the rules in context a second time.
 The skill body stays anyway, because it is the only carrier Hermes loads.
-In Hermes, the user adds one config entry, and nothing else loads the rules.
+In Hermes, the user adds one config entry, and nothing else loads the rules in every session.
 In Codex, the user trusts the hook once, and again after each release ([Codex](clients.md#codex)).
 
 ## No hook blocks the agent
@@ -355,15 +355,16 @@ Claude Code, Codex and Oh-My-Pi must list every skill after the install.
 Hermes cells check that each package is installed and enabled, and no more.
 Hermes has no model-free command that prints a portable package's skills ([Hermes](clients.md#hermes)).
 The matrix leaves out Hermes on Windows.
-There the installer clones a branch before it checks out the pinned commit, so the install depends on that branch at run time ([Hermes](clients.md#hermes)).
+Hermes installs there through its own `install.ps1`, and the workflow runs `install.sh` only.
 Every client installs on the hosted runners with no account signed in ([How each client loads a package](clients.md)).
 `.github/clients.json` pins each client: an npm version for Claude Code, Codex and Oh-My-Pi, and a release tag with its commit for Hermes.
 Renovate updates the pins through `customManagers` in `renovate.json`, and for Hermes it takes only tags of the form `vX.Y.Z`, because upstream also tags daily builds.
-The Hermes installer clones the pinned tag at depth one and skips the setup wizard, Playwright and the Computer Use driver.
-Each job caches a client's program files under a key of the runner's system and architecture, the client and its pin, and for Hermes also its home directory, because its venv holds absolute paths.
+The Hermes installer clones `main`, checks out the pinned commit, and skips the setup wizard, the browser and the Computer Use driver.
+It takes the commit and not the tag, because it refuses a commit that is not on the branch it cloned, and a clone of a tag has no branch.
+Each job caches a client's program files under a key of the runner's system and architecture, the client and its pin, and for Hermes also its home directory, because its launcher and venvs hold absolute paths.
 A cache holds no marketplace, no installed package and no config that a plugin command writes, so every assertion runs on a client state made in the job.
-On a cache hit the Hermes installer does not run, because over an existing checkout it resets to upstream `main` and ignores the pinned commit.
-Its own path and config stages then write the launchers and the files of its home.
+On a cache hit the Hermes installer does not run, because over an existing checkout it moves to upstream `main` first and builds everything again.
+Its own config stage then writes the config files of its home.
 GitHub scopes a cache saved by a pull request run to that pull request, so every push to `main` runs the workflow and refreshes the caches that pull requests read.
 For `prose-discipline`, the Claude Code and Codex cells also run the installed hook commands, `sh -c` on every runner and `cmd /C` for Codex's `commandWindows` on Windows.
 They compare what the commands print with the short form in `src/`.
@@ -505,14 +506,14 @@ How each client shows a loaded skill is written beside its parser in `tools/eval
 Hermes is not measured.
 The runner reads skill loads from a client's JSON event stream.
 Hermes's stream, `--format stream-json`, implies one-shot mode.
-Hermes leaves plugin skills out of the system prompt's skill index, and its `skills_list` tool shows them ([Hermes](clients.md#hermes)).
-In one-shot mode the system prompt's skills section is loading guidance followed by that index, which lists each skill as its name and description.
-So the one-shot prompt shows the description of no plugin skill.
+In one-shot mode the system prompt's skills section is loading guidance followed by the skill index.
+The index lists a plugin skill by its name and the start of its description, cut to 60 characters by default ([Hermes](clients.md#hermes)).
+So the one-shot prompt shows no list of the situations that a description here covers.
 The guidance tells the model to load a skill only for knowledge it lacks, such as an API, a tool's commands or a project's conventions.
 It names testing, debugging and review methodology as general process skills not to load for work the model knows how to do.
 Apart from `house-style`, the skills here are process skills of that kind.
 So for them a Hermes trigger rate would measure Hermes's prompt, not the description.
-For `house-style` that conclusion rests on the index fact alone, because the one-shot prompt shows no plugin skill's description.
+For `house-style` that conclusion rests on the cut description alone.
 
 The runner is this repository's own.
 `claude plugin eval` writes the final reply only as the evidence of an LLM grader, which runs a judge model of its own.

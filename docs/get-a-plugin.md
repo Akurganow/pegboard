@@ -58,7 +58,7 @@ Keep the `plugins/<name>` suffix: without it Hermes copies the whole repository,
 
 CI installs it on Ubuntu and macOS.
 
-Hermes lists no plugin skill in its system prompt.
+Hermes lists each skill of an enabled plugin in its system prompt, and the agent decides when to load it.
 To keep `prose-discipline` active in every session, merge these lines into the `skills:` block of `config.yaml`:
 
 <!-- hermes-auto-load:start -->
@@ -66,7 +66,7 @@ To keep `prose-discipline` active in every session, merge these lines into the `
 ```yaml
 skills:
   auto_load:
-    - agent-plugin-prose-discipline-cf518319:house-style
+    - prose-discipline:house-style
 ```
 
 <!-- hermes-auto-load:end -->

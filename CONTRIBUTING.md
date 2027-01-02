@@ -137,9 +137,9 @@ git restore bundles plugins .claude-plugin .agents/plugins .omp-plugin .cursor-p
 git clean -fdq bundles plugins
 ```
 
-The regeneration script needs `jq`, Node.js with `npm`, and `shasum` or
-`sha256sum`. It installs doctoc from `tools/package-lock.json` when
-`tools/node_modules` does not match it. That install needs the npm registry.
+The regeneration script needs `jq` and Node.js with `npm`. It installs doctoc
+from `tools/package-lock.json` when `tools/node_modules` does not match it.
+That install needs the npm registry.
 The builder needs `jq` and POSIX tools.
 
 Each package's listing icon is `src/<name>/icon.svg`, and no build ships it.
