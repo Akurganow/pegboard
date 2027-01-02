@@ -64,11 +64,8 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
         client: [claude, codex, omp, hermes]
         exclude:
-          # Hermes's installer can fail on the windows-latest image.
-          # scripts/install.ps1 clones upstream main before checking out the
-          # pinned commit, and the checkout can then stop with "Your local
-          # changes to the following files would be overwritten by checkout".
-          # The result depends on upstream at run time.
+          # Hermes installs on Windows through scripts/install.ps1, and the
+          # "Install the client" step below runs scripts/install.sh only.
           - os: windows-latest
             client: hermes
     runs-on: ${{ matrix.os }}
@@ -124,10 +121,11 @@ jobs:
 
       # The client's program files go to their own directory, CLIENT_DIR: npm's
       # --prefix for Claude Code and Codex, bun's global and bin directories for
-      # Oh-My-Pi, and for Hermes the Python that uv installs for its venv. Hermes
-      # keeps its code, venv and node_modules in $HERMES_HOME/hermes-agent and
-      # its uv in $HERMES_HOME/bin. Its venv holds absolute paths, so its key
-      # carries HERMES_HOME. Each field is assigned before it is printed, because
+      # Oh-My-Pi, and for Hermes the Python that uv installs to start the
+      # installer. Hermes keeps its code and node_modules in
+      # $HERMES_HOME/hermes-agent, its Python, Node.js and uv in
+      # $HERMES_HOME/tools and its venvs in $HERMES_HOME/installs. Its launcher
+      # and venvs hold absolute paths, so its key carries HERMES_HOME. Each field is assigned before it is printed, because
       # a failed command substitution inside an echo argument does not fail the
       # step, and jq -e fails on a missing field.
       - &pin
@@ -149,10 +147,9 @@ jobs:
               tag=$(field tag)
               commit=$(field commit)
               echo "repository=$repository"
-              echo "tag=$tag"
               echo "commit=$commit"
               echo "key=client-$RUNNER_OS-$RUNNER_ARCH-hermes-$repository-$tag-$commit-$HERMES_HOME"
-              printf 'paths<<EOF\n%s\n%s\n%s\nEOF\n' "$HERMES_HOME/hermes-agent" "$HERMES_HOME/bin" "$dir"
+              printf 'paths<<EOF\n%s\n%s\n%s\n%s\nEOF\n' "$HERMES_HOME/hermes-agent" "$HERMES_HOME/tools" "$HERMES_HOME/installs" "$dir"
             else
               package=$(field package)
               version=$(field version)
@@ -173,13 +170,15 @@ jobs:
           key: ${{ steps.pin.outputs.key }}
 
       # Runs on a cache miss only. The Hermes installer must never run over a
-      # restored tree: with an existing .git it resets to upstream main and then
-      # ignores --commit. --branch clones the pinned tag at depth one, so the
-      # installer finds the commit and fetches no history. --force-commit checks
-      # out the commit even if the tag has moved past it. --skip-setup,
-      # --skip-browser and --skip-computer-use skip the wizard, Playwright and
-      # the Computer Use driver. UV_MANAGED_PYTHON makes uv install the venv's
-      # Python into CLIENT_DIR instead of reusing one of the runner image.
+      # restored tree: with an existing .git it moves the checkout to upstream main
+      # before it checks out the commit, and then builds everything again. The
+      # installer refuses a commit that is not on origin/<--branch>, and a clone
+      # of a tag has no such branch, so --branch names main, which holds the
+      # release commits. It clones without file contents and checks out the
+      # commit alone. --skip-setup, --skip-browser and --skip-computer-use skip
+      # the wizard, the browser and the Computer Use driver. UV_MANAGED_PYTHON
+      # makes uv install the first Python into CLIENT_DIR instead of reusing one
+      # of the runner image.
       - &install
         name: Install the client
         if: steps.restore.outputs.cache-hit != 'true'
@@ -187,7 +186,6 @@ jobs:
           PACKAGE: ${{ steps.pin.outputs.package }}
           VERSION: ${{ steps.pin.outputs.version }}
           REPOSITORY: ${{ steps.pin.outputs.repository }}
-          TAG: ${{ steps.pin.outputs.tag }}
           COMMIT: ${{ steps.pin.outputs.commit }}
         run: |
           case "$CLIENT" in
@@ -196,12 +194,13 @@ jobs:
             hermes)
               curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors "https://raw.githubusercontent.com/$REPOSITORY/$COMMIT/scripts/install.sh" \
                 | UV_MANAGED_PYTHON=1 UV_PYTHON_INSTALL_DIR="$CLIENT_DIR/python" bash -s -- \
-                  --branch "$TAG" --commit "$COMMIT" --force-commit \
+                  --branch main --commit "$COMMIT" \
                   --skip-setup --skip-browser --skip-computer-use --hermes-home "$HERMES_HOME" ;;
           esac
 
       # npm links a global command into {prefix}/bin on Unix and into {prefix}
-      # itself on Windows. The Hermes launchers go to ~/.local/bin.
+      # itself on Windows. The Hermes launcher sits in the cached tree, and the
+      # installer's ~/.local/bin/hermes only calls it.
       - &client-path
         name: Put the client on PATH
         run: |
@@ -209,23 +208,20 @@ jobs:
             claude|codex)
               if [ "$RUNNER_OS" = Windows ]; then echo "$CLIENT_DIR"; else echo "$CLIENT_DIR/bin"; fi ;;
             omp) echo "$BUN_INSTALL_BIN" ;;
-            hermes) echo "$HOME/.local/bin" ;;
+            hermes) echo "$HERMES_HOME/hermes-agent/.hermes/bin" ;;
           esac >> "$GITHUB_PATH"
 
-      # On a cache hit, the installer's own path and config stages write what
-      # it writes outside the cached tree: the launchers in ~/.local/bin, and
-      # .env, config.yaml, SOUL.md and the bundled skills in HERMES_HOME. They
-      # clone nothing and install nothing.
+      # On a cache hit, the installer's own config stage writes .env and
+      # config.yaml in HERMES_HOME, outside the cached paths. It clones nothing
+      # and installs nothing.
       - &hermes-stages
-        name: Write the Hermes launchers and config from the restored tree
+        name: Write the Hermes config from the restored tree
         if: env.CLIENT == 'hermes' && steps.restore.outputs.cache-hit == 'true'
         run: |
-          for stage in path config; do
-            bash "$HERMES_HOME/hermes-agent/scripts/install.sh" --stage "$stage" --hermes-home "$HERMES_HOME"
-          done
+          bash "$HERMES_HOME/hermes-agent/scripts/install.sh" --stage config --hermes-home "$HERMES_HOME"
 
-      # In a depth-one clone `hermes --version` names no commit, so the Hermes
-      # check compares the checkout's HEAD with the pinned commit.
+      # `hermes --version` shortens the commit, so the Hermes check compares the
+      # checkout's HEAD with the pinned commit.
       - &client-version
         name: Check the client version
         env:
@@ -330,10 +326,10 @@ jobs:
 
       # The pinned Hermes has no command that prints a portable package's skills
       # without a model call, so this checks install and enable only.
-      # plugins show prints name, version, description, Status, Source, Key, Emits and Listens.
+      # plugins show prints name, version, description, Status, Source, Key, Runs in, Emits and Listens.
       # plugins list --json carries name, status, version, description, source and removed.
       # skills list reads skill directories only, never the plugin-skill registry.
-      # Only its model-facing skills_list tool returns agent-plugin-<slug>-<sha256[:8]>:<skill>.
+      # Only its model-facing skills_list tool and its system prompt name <package>:<skill>.
       - name: Assert every package is installed and enabled (Hermes)
         if: matrix.client == 'hermes'
         run: |
