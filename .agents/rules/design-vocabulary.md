@@ -162,9 +162,6 @@ commit.
   `release.yml`, and also runs by hand through `workflow_dispatch`. The records
   are the comment above the `evals` job in `release.yml` and `docs/design.md`,
   "Behavioural evals run after each release".
-- **A hash in a shell function.** `hermes_namespace` in `tools/regenerate.sh`
-  computes a namespace, and its comment gives the form. The record is
-  `docs/design.md`, "One rules file, one documented route per client".
 - **Ready-made tools in the regeneration script.** `jq` and `doctoc` do work a
   shell function could write. The record is `docs/design.md`, "One source for
   every copy". `run_doctoc` pins `doctoc` through `tools/package-lock.json`.

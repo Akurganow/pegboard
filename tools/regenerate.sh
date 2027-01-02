@@ -19,17 +19,10 @@ die() {
 
 [ "$#" -eq 0 ] || die "takes no arguments"
 
-for tool in jq node npm awk sed grep find sort wc cut tr cmp cat mktemp dirname; do
+for tool in jq node npm awk sed grep find sort wc cut cmp cat mktemp dirname; do
   command -v "$tool" >/dev/null 2>&1 ||
     die "$tool is not installed; install it and re-run bash tools/regenerate.sh"
 done
-if command -v shasum >/dev/null 2>&1; then
-  sha256() { shasum -a 256; }
-elif command -v sha256sum >/dev/null 2>&1; then
-  sha256() { sha256sum; }
-else
-  die "neither shasum nor sha256sum is installed; install one and re-run bash tools/regenerate.sh"
-fi
 
 . "$(dirname "$0")/regions.sh" || die "cannot read regions.sh next to $0"
 
@@ -37,17 +30,6 @@ cd "$(dirname "$0")/.." || die "cannot enter the repository root above $0"
 
 WORK=$(mktemp -d) || die "mktemp -d failed; check the temporary directory is writable"
 trap 'rm -rf "$WORK"' EXIT
-
-# hermes_namespace NAME: the skill namespace a package placed by
-# `hermes plugins install` gets from the Hermes that integration.yml pins,
-# `agent-plugin-<slug>-<first 8 hex of sha256(NAME)>`.
-hermes_namespace() {
-  local slug digest
-  slug=$(printf '%s' "$1" | tr 'A-Z' 'a-z' | sed -e 's/[^a-z0-9_-]/-/g' -e 's/^[-_]*//' -e 's/[-_]*$//') ||
-    die "tr or sed failed on the package name '$1'"
-  digest=$(printf '%s' "$1" | sha256 | cut -c1-8) || die "sha256 failed on the package name '$1'"
-  printf 'agent-plugin-%s-%s\n' "${slug:-plugin}" "$digest"
-}
 
 # doctoc_install_is_stale: true when tools/node_modules does not hold what
 # tools/package-lock.json pins. npm ci records its install in
@@ -116,7 +98,7 @@ fi
 
 # 4. prose-discipline: the full rules in the house-style skill, because Hermes
 #    loads nothing else from the package. Then the Hermes auto_load lines, in
-#    Get a plugin.
+#    Get a plugin. Hermes names a package skill <package>:<skill>.
 rules=src/prose-discipline/rules/prose-discipline.md
 full_text "$rules" >"$WORK/full-rules.md"
 strip_front_matter "$WORK/full-rules.md" >"$WORK/rules.md" ||
@@ -124,8 +106,7 @@ strip_front_matter "$WORK/full-rules.md" >"$WORK/rules.md" ||
 replace_region src/prose-discipline/skills/house-style/SKILL.md rules "$WORK/rules.md"
 pd_name=$(jq -r .name src/prose-discipline/source.json) ||
   die "jq cannot read .name from src/prose-discipline/source.json; fix its JSON"
-namespace=$(hermes_namespace "$pd_name")
-printf '```yaml\nskills:\n  auto_load:\n    - %s:house-style\n```\n' "$namespace" >"$WORK/auto-load.md" ||
+printf '```yaml\nskills:\n  auto_load:\n    - %s:house-style\n```\n' "$pd_name" >"$WORK/auto-load.md" ||
   die "cannot write $WORK/auto-load.md"
 replace_region docs/get-a-plugin.md hermes-auto-load "$WORK/auto-load.md"
 
